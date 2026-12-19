@@ -1,1 +1,46 @@
-{"produtos":[]}
+{
+  "produtos": [
+    {
+      "nome": "Wanbo Cube 2 Pro",
+      "artigo": "projetor/melhor-projetor",
+      "link": "",
+      "foto": ""
+    },
+    {
+      "nome": "Epson PowerLite E24",
+      "artigo": "projetor/melhor-projetor",
+      "link": "",
+      "foto": ""
+    },
+    {
+      "nome": "Epson EF-30",
+      "artigo": "projetor/melhor-projetor",
+      "link": "",
+      "foto": ""
+    },
+    {
+      "nome": "Optoma HD146X",
+      "artigo": "projetor/melhor-projetor",
+      "link": "",
+      "foto": ""
+    },
+    {
+      "nome": "Magcubic HY300",
+      "artigo": "projetor/melhor-projetor",
+      "link": "",
+      "foto": ""
+    },
+    {
+      "nome": "Magcubic HY300 Pro+",
+      "artigo": "projetor/melhor-projetor",
+      "link": "",
+      "foto": ""
+    },
+    {
+      "nome": "Magcubic HY300 Ultra",
+      "artigo": "projetor/melhor-projetor",
+      "link": "",
+      "foto": ""
+    }
+  ]
+}
