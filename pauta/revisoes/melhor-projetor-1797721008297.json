@@ -1,0 +1,61 @@
+{
+ "slug": "melhor-projetor",
+ "keyword": "melhor projetor",
+ "status": "rascunho",
+ "nota": 68,
+ "motivo": "O artigo tem estrutura boa e é honesto sobre resolução nativa, mas traz recursos e produtos sem apoio no dossiê (LS-800, UHD38x, 80 polegadas), contradiz o dossiê em pontos como a escala 'sala clara' do E24 e a ficha do Optoma, é curto e a tabela traz muitos traços sem brilho com norma.",
+ "erros": [
+  "curto: 2498 palavras (mínimo 3200)",
+  "ficha de Optoma HD146X com número que não está na fonte: 4.0, 10.0",
+  "nota do revisor: 68 (O artigo tem estrutura boa e é honesto sobre resolução nativa, mas traz recursos e produtos sem apoio no dossiê (LS-800, UHD38x, 80 polegadas), contradiz o dossiê em pontos como a escala 'sala clara' do E24 e a ficha do Optoma, é curto e a tabela traz muitos traços sem brilho com norma.)"
+ ],
+ "avisos": [],
+ "palavras": 2498,
+ "faixa": {
+  "primeiro": 4501,
+  "min": 3200,
+  "max": 4000
+ },
+ "produtos": 7,
+ "fontes": 0,
+ "links": 5,
+ "trocas": 12,
+ "custo_usd": 0.1271,
+ "creditos_google": 45,
+ "capa": true,
+ "gerado": "2026-12-19T22:56:48.297Z",
+ "plano": {
+  "leitor": "Casal ou pessoa sozinha montando um cinema em casa barato, que também quer saber se dá para ver com a sala clara e se compensa mais que uma TV",
+  "angulo": "Escolha nº 1 que cabe no bolso e entrega imagem de verdade (Full HD nativo), separando promessa de anúncio de resolução nativa e brilho com norma, com 7 modelos do mini barato ao de sala clara",
+  "ganhos": [
+   "Conta de cabeça: tamanho de imagem e o que cada resolução nativa mostra de perto",
+   "Mapa de defeitos com como perceber cedo na primeira semana e se proteger",
+   "Guia de leitura de anúncio: 4K aceito vs 4K nativo e lúmens sem norma",
+   "Escolha por tipo de sala: escura, meia-luz, clara"
+  ],
+  "secoes": [
+   "Melhor projetor para casa em 2026: a escolha e os motivos",
+   "Comparativo dos melhores projetores para cinema em casa",
+   "Os 7 melhores projetores para casa em 2026",
+   "O que mais dá defeito nos projetores para casa",
+   "Outros projetores para casa que valem a pena",
+   "Como escolher o melhor projetor sem cair em anúncio exagerado",
+   "Como escolhemos os melhores projetores para casa"
+  ],
+  "capa": "home cinema projector"
+ },
+ "problemas": [
+  "Produtos fora do dossiê (Epson LS-800 e Optoma UHD38x) sem nenhuma ficha de apoio",
+  "Número 80 polegadas sem apoio no dossiê",
+  "Afirmação sobre 3.600 lúmens ausente; E24 recomendado para sala clara sem brilho com norma na ficha",
+  "Resposta do FAQ e abertura recomendam E24 como brilho alto de verdade sem norma",
+  "Intelbras citada na abertura sem ser da lista nem ter ficha",
+  "Ficha do Optoma não traz 'sem adaptador' nem tamanho por distância; conclusão de HDMI sem apoio e valores de distância focal",
+  "Distância focal do Optoma com números não confirmados na fonte",
+  "Opinião sobre atualização de Android sem apoio apresentada como fato",
+  "Afirmação de que o HY300 Ultra é o mais leve e de que tem mais brilho sem apoio; título contradiz ficha",
+  "Texto finge experiência: 'Eu escolheria'",
+  "Seção de lúmens repete a BenQ já citada no FAQ e em outro ponto; ideia duplicada",
+  "Garantia da Lifestudio atribuída ao E24 por associação sem base"
+ ]
+}
