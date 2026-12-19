@@ -1,0 +1,62 @@
+{
+ "slug": "melhor-projetor",
+ "keyword": "melhor projetor",
+ "status": "rascunho",
+ "nota": 76,
+ "motivo": "Há dados sem apoio no dossiê (contraste do Optoma, 'peças e suporte' da BenQ, '7 dias'), selos que sugerem sala clara ou 4K sem prova, citação de lúmens de anúncio e artigo curto (2791 palavras).",
+ "erros": [
+  "nota do revisor: 76 (Há dados sem apoio no dossiê (contraste do Optoma, 'peças e suporte' da BenQ, '7 dias'), selos que sugerem sala clara ou 4K sem prova, citação de lúmens de anúncio e artigo curto (2791 palavras).)"
+ ],
+ "avisos": [
+  "palavras gastas: sala 20x"
+ ],
+ "palavras": 2762,
+ "faixa": {
+  "primeiro": 4501,
+  "min": 3200,
+  "max": 4000
+ },
+ "produtos": 8,
+ "fontes": 0,
+ "links": 5,
+ "trocas": 12,
+ "custo_usd": 0.1274,
+ "creditos_google": 56,
+ "capa": true,
+ "gerado": "2026-12-19T23:24:33.766Z",
+ "plano": {
+  "leitor": "Casal ou pessoa sozinha montando cinema em casa barato, com olho também em quem quer substituir a TV e em quem é leigo e se confunde com anúncio de 4K e lúmens inflados",
+  "angulo": "Escolher o melhor projetor sem cair em promessa de anúncio: separar resolução nativa de resolução aceita, brilho com norma de brilho inventado, e dizer para cada modelo que tipo de sala e que tamanho de imagem esperar",
+  "ganhos": [
+   "Tabela de mapa de defeitos com como perceber cedo e se proteger",
+   "Conta de cabeça para saber se o anúncio de lúmens e 4K é crível",
+   "Guia de sala (escura, meia-luz, clara) por modelo com a honestidade de dizer quando a ficha não prova brilho",
+   "Regra de decisão: quando a TV grande compensa mais que o projetor"
+  ],
+  "secoes": [
+   "Qual é o melhor projetor em 2026? A escolha nº 1",
+   "Comparativo dos melhores projetores",
+   "Os 8 melhores projetores para ter em casa",
+   "O que mais dá defeito nos melhores projetores",
+   "Outros projetores que valem a pena e ficaram de fora",
+   "Como escolher o melhor projetor sem cair em promessa de anúncio",
+   "Projetor ou TV grande: o que compensa mais",
+   "Como escolhemos os melhores projetores"
+  ],
+  "capa": "home cinema projector"
+ },
+ "problemas": [
+  "Contraste do Optoma não está na fonte (já apontado pelo conferente)",
+  "Contraste do Optoma sem apoio no corpo do texto",
+  "Lúmens de anúncio repetidos como se fossem dado (resposta do FAQ)",
+  "Lúmens de anúncio no parágrafo de abertura",
+  "Resolução 1024 x 768 não está na ficha (só XGA)",
+  "Afirmação sem apoio sobre assistência da BenQ",
+  "Prazo de 7 dias e CDC sem apoio no dossiê, e relato mal escrito",
+  "Selo de 4K ligado a uso em tela grande sem brilho com norma; afirmação de sala",
+  "Contra do Magcubic HY300 Pro+ com frase truncada",
+  "Afirmação sem apoio: Epson E24 com assistência no Brasil e lâmpada 'dura anos'",
+  "Magcubic HY350GT: 'Full HD de verdade' no FAQ contradiz a cautela; superaquecimento em fórum virou aviso do aparelho",
+  "Comparação inventada de tela de tubo e 'fantasma de sombra', fragmento sem sentido"
+ ]
+}
