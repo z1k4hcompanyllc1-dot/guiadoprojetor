@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import CardArtigo from '../../components/CardArtigo.astro';
+import { SITE, AUTORES, type AutorId } from '../../data/site';
+import { publicados } from '../../lib';
+export function getStaticPaths() { return Object.keys(AUTORES).map((id) => ({ params: { id } })); }
+const id = Astro.params.id as AutorId;
+const a = AUTORES[id];
+const arts = (await publicados()).filter((e) => e.data.autor === id);
+const schema = [{ '@context': 'https://schema.org', '@type': 'ProfilePage', mainEntity: {
+  '@type': 'Person', name: a.nome, description: a.bio, image: SITE.url + a.foto, url: `${SITE.url}/autor/${id}/`, sameAs: a.links } }];
+---
+<Base title={a.nome} description={a.bio.slice(0, 155)} schema={schema}>
+  <section class="wrap read" style="padding-top:40px">
+    <img src={a.foto} alt={a.nome} width="120" height="120" style="border-radius:50%" />
+    <h1>{a.nome}</h1>
+    <p style="font-size:1.1rem">{a.bio}</p>
+  </section>
+  {arts.length > 0 && <section class="wrap"><div class="section-title"><h2>Artigos</h2></div><div class="grid">{arts.map((e) => <CardArtigo e={e} />)}</div></section>}
+</Base>

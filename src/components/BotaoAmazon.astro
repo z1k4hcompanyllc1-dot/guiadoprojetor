@@ -1,0 +1,8 @@
+---
+import { amazonUrl } from '../data/site';
+interface Props { asin?: string; busca?: string; texto?: string; ghost?: boolean }
+const { asin = '', busca, texto = 'Ver preço na Amazon', ghost = false } = Astro.props;
+---
+<a class:list={['btn', 'btn-amazon', { ghost }]} href={amazonUrl(asin, busca)} rel="sponsored nofollow noopener" target="_blank">
+  {texto} <span aria-hidden="true">↗</span>
+</a>

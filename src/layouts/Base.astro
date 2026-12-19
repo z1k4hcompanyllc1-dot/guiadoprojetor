@@ -1,0 +1,107 @@
+---
+import '../styles/global.css';
+import { SITE, SILOS, FERRAMENTAS } from '../data/site';
+
+interface Props {
+  title: string;
+  description: string;
+  image?: string;
+  type?: 'website' | 'article';
+  noindex?: boolean;
+  schema?: object[];
+}
+const { title, description, image, type = 'website', noindex = false, schema = [] } = Astro.props;
+const canonical = new URL(Astro.url.pathname, SITE.url).href;
+const fullTitle = title.includes(SITE.name) ? title : `${title} | ${SITE.name}`;
+const ogImage = new URL(image ?? '/og-default.png', SITE.url).href;
+const baseSchema = [
+  {
+    '@context': 'https://schema.org', '@type': 'Organization', '@id': `${SITE.url}/#org`,
+    name: SITE.name, url: SITE.url, logo: `${SITE.url}/favicon.svg`,
+    sameAs: Object.values(SITE.social).filter(Boolean),
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${SITE.url}/#site`,
+    name: SITE.name, url: SITE.url, inLanguage: 'pt-BR', publisher: { '@id': `${SITE.url}/#org` },
+  },
+];
+const path = Astro.url.pathname;
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex ? <meta name="robots" content="noindex, follow" /> : <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />}
+    <meta name="theme-color" content="#0b1022" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:locale" content={SITE.locale} />
+    <meta property="og:type" content={type} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    {[...baseSchema, ...schema].map((s) => (
+      <script type="application/ld+json" set:html={JSON.stringify(s)} />
+    ))}
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="logo" href="/" aria-label={`${SITE.name}, página inicial`}>
+          <svg class="logo-proj" viewBox="0 0 30 22" aria-hidden="true"><path d="M14 9 L30 1 L30 21 L14 13Z" fill="#fbbf2455"/><rect x="0" y="5" width="16" height="12" rx="3" fill="#fbbf24"/><circle cx="11" cy="11" r="3.2" fill="#0b1022"/><circle cx="11" cy="11" r="1.4" fill="#fde68a"/></svg>
+          Guia do <b>Projetor</b>
+        </a>
+        <nav class="nav" aria-label="Categorias">
+          {Object.entries(SILOS).map(([id, s]) => (
+            <a href={`/${id}/`} aria-current={path.startsWith(`/${id}/`) ? 'page' : undefined}>{s.curto}</a>
+          ))}
+          <a href="/tabela-de-projetores/" aria-current={path.startsWith('/tabela-de-projetores/') ? 'page' : undefined}>Tabela</a>
+        </nav>
+      </div>
+    </header>
+    <main id="conteudo">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="cols">
+          <div>
+            <a class="logo" href="/" style="display:flex">Guia do <b>Projetor</b></a>
+            <p style="margin-top:10px">{SITE.tagline}</p>
+            <p style="font-size:.82rem">Como participante do Programa de Associados da Amazon, o {SITE.name} é remunerado pelas compras qualificadas feitas pelos links do site, sem custo extra para você.</p>
+          </div>
+          <div>
+            <h4>Categorias</h4>
+            {Object.entries(SILOS).map(([id, s]) => <a href={`/${id}/`}>{s.nome}</a>)}
+          </div>
+          <div>
+            <h4>Ferramentas</h4>
+            {FERRAMENTAS.map((f) => <a href={f.href}>{f.titulo}</a>)}
+            <h4 style="margin-top:16px">O site</h4>
+            <a href="/sobre/">Sobre</a>
+            <a href="/como-avaliamos/">Como avaliamos</a>
+            <a href="/politica-de-afiliados/">Política de afiliados</a>
+            <a href="/privacidade/">Privacidade</a>
+            <a href="/termos/">Termos de uso</a>
+            <a href="/contato/">Contato</a>
+          </div>
+        </div>
+        <p style="margin-top:30px;font-size:.8rem">© {new Date().getFullYear()} {SITE.name}. Preços e disponibilidade mudam; confira sempre na loja.</p>
+      </div>
+    </footer>
+    <script is:inline>
+(()=>{const io='IntersectionObserver'in window&&new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.card,.section-title,article h2').forEach(el=>{if(io){el.classList.add('revela');io.observe(el)}});
+const b=document.getElementById('progresso');if(b)addEventListener('scroll',()=>{const h=document.documentElement;b.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});})();
+    </script>
+  </body>
+</html>

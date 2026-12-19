@@ -1,0 +1,22 @@
+---
+import { render } from 'astro:content';
+import Artigo from '../../layouts/Artigo.astro';
+import { publicados, slugOf, hrefOf, minutosLeitura } from '../../lib';
+export async function getStaticPaths() {
+  const arts = await publicados();
+  return arts.map((entry) => {
+    const palavras = new Set(entry.data.title.toLowerCase().split(/\W+/).filter((w) => w.length > 3));
+    const relacionados = arts
+      .filter((o) => o.id !== entry.id && o.data.silo === entry.data.silo)
+      .map((o) => ({ o, s: o.data.title.toLowerCase().split(/\W+/).filter((w) => palavras.has(w)).length + (o.data.tipo === 'top' ? 0.5 : 0) }))
+      .sort((a, b) => b.s - a.s).slice(0, 4)
+      .map(({ o }) => ({ href: hrefOf(o), title: o.data.title }));
+    return { params: { silo: entry.data.silo, slug: slugOf(entry) }, props: { entry, relacionados } };
+  });
+}
+const { entry, relacionados } = Astro.props;
+const { Content, headings } = await render(entry);
+---
+<Artigo entry={entry} headings={headings} minutos={minutosLeitura(entry.body)} relacionados={relacionados}>
+  <Content />
+</Artigo>

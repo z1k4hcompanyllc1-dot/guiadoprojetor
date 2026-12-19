@@ -1,0 +1,41 @@
+---
+import Base from '../../layouts/Base.astro';
+import CardArtigo from '../../components/CardArtigo.astro';
+import { SITE, SILOS, FERRAMENTAS, type SiloId } from '../../data/site';
+import { publicados } from '../../lib';
+export function getStaticPaths() {
+  return Object.keys(SILOS).map((silo) => ({ params: { silo } }));
+}
+const silo = Astro.params.silo as SiloId;
+const s = SILOS[silo];
+const arts = (await publicados()).filter((a) => a.data.silo === silo);
+const grupos = [
+  ['top', 'Os melhores'], ['vs', 'Comparativos'], ['review', 'Reviews'], ['guia', 'Guias e dicas'],
+] as const;
+const schema = [{
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Início', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: s.nome, item: `${SITE.url}/${silo}/` },
+  ],
+}];
+---
+<Base title={`${s.nome}: melhores modelos, reviews e guias`} description={s.desc} schema={schema}>
+  <section class="wrap">
+    <nav class="breadcrumbs" aria-label="Trilha"><a href="/">Início</a><span aria-hidden="true">›</span><span>{s.nome}</span></nav>
+    <span class="kicker">{s.emoji} Categoria</span>
+    <h1>{s.nome}</h1>
+    <p class="muted" style="max-width:60ch;font-size:1.1rem">{s.desc}</p>
+    <div class="grid" style="margin:18px 0">{FERRAMENTAS.slice(0, silo === 'duvidas' || silo === 'tela' ? 4 : 2).map((f) => <a class="card ferr" href={f.href}><span class="ic" aria-hidden="true">{f.icone}</span><h3>{f.titulo}</h3><p>{f.desc}</p></a>)}</div>
+    {arts.length === 0 && <p class="muted">Os primeiros guias desta categoria estão chegando.</p>}
+    {grupos.map(([tipo, nome]) => {
+      const lista = arts.filter((a) => a.data.tipo === tipo);
+      return lista.length > 0 && (
+        <>
+          <div class="section-title"><h2>{nome}</h2></div>
+          <div class="grid">{lista.map((e) => <CardArtigo e={e} />)}</div>
+        </>
+      );
+    })}
+  </section>
+</Base>

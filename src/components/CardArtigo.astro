@@ -1,0 +1,14 @@
+---
+import { Image } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import { SILOS } from '../data/site';
+import { hrefOf } from '../lib';
+interface Props { e: CollectionEntry<'artigos'> }
+const { e } = Astro.props;
+---
+<a class="card" href={hrefOf(e)}>
+  {e.data.hero && <Image src={e.data.hero} alt="" widths={[400, 640]} sizes="(max-width:760px) 100vw, 360px" />}
+  <span class="silo-chip">{SILOS[e.data.silo].emoji} {SILOS[e.data.silo].nome}</span>
+  <h3>{e.data.title}</h3>
+  <p>{e.data.description}</p>
+</a>

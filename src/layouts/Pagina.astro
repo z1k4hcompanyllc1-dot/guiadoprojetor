@@ -1,0 +1,13 @@
+---
+import Base from './Base.astro';
+interface Props { title?: string; description?: string; atualizado?: string; frontmatter?: { title: string; description: string; atualizado?: string } }
+const { title, description, atualizado } = { ...Astro.props, ...(Astro.props.frontmatter ?? {}) } as { title: string; description: string; atualizado?: string };
+---
+<Base title={title} description={description}>
+  <section class="wrap read prose" style="padding-top:30px">
+    <nav class="breadcrumbs" aria-label="Trilha"><a href="/">Início</a><span aria-hidden="true">›</span><span>{title}</span></nav>
+    <h1>{title}</h1>
+    {atualizado && <p class="muted" style="font-size:.9rem">Última atualização: {atualizado}</p>}
+    <slot />
+  </section>
+</Base>

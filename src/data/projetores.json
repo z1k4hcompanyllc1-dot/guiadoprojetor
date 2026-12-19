@@ -1,0 +1,23 @@
+{
+  "atualizado": "2026-12-18",
+  "nota": "Dados da ficha técnica de cada fabricante. 'brilho' só tem número quando o fabricante informa a norma (ANSI ou ISO 21118). null = o fabricante não informa. throw = razão de projeção (distância ÷ largura da imagem).",
+  "modelos": [
+    { "modelo": "Epson Home Cinema 2350", "marca": "Epson", "tipo": "casa", "nativa": "1920x1080", "aceita4k": true, "pixelShift": true, "brilho": 2800, "norma": "ISO 21118", "throw": [1.32, 2.15], "fonte": "https://epson.com/" },
+    { "modelo": "Epson Home Cinema 880", "marca": "Epson", "tipo": "casa", "nativa": "1920x1080", "aceita4k": false, "pixelShift": false, "brilho": 3300, "norma": "ISO 21118", "throw": null, "fonte": "https://epson.com/" },
+    { "modelo": "Epson PowerLite W49", "marca": "Epson", "tipo": "escritório", "nativa": "1280x800", "aceita4k": false, "pixelShift": false, "brilho": 3800, "norma": "ISO 21118", "throw": null, "fonte": "https://epson.com.br/" },
+    { "modelo": "Epson PowerLite E20", "marca": "Epson", "tipo": "escritório", "nativa": "1024x768", "aceita4k": false, "pixelShift": false, "brilho": 3400, "norma": "ISO 21118", "throw": null, "fonte": "https://epson.com.br/" },
+    { "modelo": "Epson CO-W01", "marca": "Epson", "tipo": "escritório", "nativa": "1280x800", "aceita4k": false, "pixelShift": false, "brilho": 3000, "norma": "ISO 21118", "throw": null, "fonte": "https://epson.com.br/" },
+    { "modelo": "Epson EpiqVision Mini EF12", "marca": "Epson", "tipo": "casa", "nativa": "1920x1080", "aceita4k": false, "pixelShift": false, "brilho": 1000, "norma": "ISO 21118", "throw": null, "fonte": "https://epson.com/" },
+    { "modelo": "BenQ TK700STi", "marca": "BenQ", "tipo": "curta distância", "nativa": "3840x2160 (XPR)", "aceita4k": true, "pixelShift": true, "brilho": 3000, "norma": "ANSI", "throw": [0.69, 0.69], "fonte": "https://www.benq.com/" },
+    { "modelo": "BenQ W1800", "marca": "BenQ", "tipo": "casa", "nativa": "3840x2160 (XPR)", "aceita4k": true, "pixelShift": true, "brilho": 2000, "norma": "ANSI", "throw": null, "fonte": "https://www.benq.com/" },
+    { "modelo": "LG CineBeam HU70LS", "marca": "LG", "tipo": "casa", "nativa": "3840x2160 (XPR)", "aceita4k": true, "pixelShift": true, "brilho": 1500, "norma": "ANSI", "throw": null, "fonte": "https://www.lg.com/br/" },
+    { "modelo": "LG CineBeam PF50KS", "marca": "LG", "tipo": "portátil", "nativa": "1920x1080", "aceita4k": false, "pixelShift": false, "brilho": 600, "norma": "ANSI", "throw": null, "fonte": "https://www.lg.com/br/" },
+    { "modelo": "Samsung The Freestyle 2ª geração", "marca": "Samsung", "tipo": "mini", "nativa": "1920x1080", "aceita4k": false, "pixelShift": false, "brilho": 230, "norma": "ANSI", "throw": null, "fonte": "https://www.samsung.com/br/" },
+    { "modelo": "XGIMI Halo+", "marca": "XGIMI", "tipo": "portátil", "nativa": "1920x1080", "aceita4k": true, "pixelShift": false, "brilho": 700, "norma": "ANSI", "throw": [1.2, 1.2], "fonte": "https://www.xgimi.com/" },
+    { "modelo": "XGIMI MoGo 2 Pro", "marca": "XGIMI", "tipo": "mini", "nativa": "1920x1080", "aceita4k": true, "pixelShift": false, "brilho": 400, "norma": "ISO", "throw": null, "fonte": "https://www.xgimi.com/" },
+    { "modelo": "Nebula Capsule 3 Laser", "marca": "Anker Nebula", "tipo": "mini", "nativa": "1920x1080", "aceita4k": true, "pixelShift": false, "brilho": 300, "norma": "ANSI", "throw": null, "fonte": "https://seenebula.com/" },
+    { "modelo": "Nebula Mars 3 Air", "marca": "Anker Nebula", "tipo": "portátil", "nativa": "1920x1080", "aceita4k": true, "pixelShift": false, "brilho": 400, "norma": "ANSI", "throw": null, "fonte": "https://seenebula.com/" },
+    { "modelo": "Magcubic HY300", "marca": "Magcubic", "tipo": "mini", "nativa": "1280x720", "aceita4k": true, "pixelShift": false, "brilho": null, "norma": null, "throw": null, "fonte": null },
+    { "modelo": "Magcubic HY320", "marca": "Magcubic", "tipo": "mini", "nativa": "1920x1080", "aceita4k": true, "pixelShift": false, "brilho": null, "norma": null, "throw": null, "fonte": null }
+  ]
+}

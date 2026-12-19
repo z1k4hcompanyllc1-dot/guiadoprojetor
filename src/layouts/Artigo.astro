@@ -1,0 +1,96 @@
+---
+import Base from './Base.astro';
+import { Image } from 'astro:assets';
+import { SITE, SILOS, AUTORES, type AutorId } from '../data/site';
+import type { CollectionEntry } from 'astro:content';
+import type { MarkdownHeading } from 'astro';
+
+interface Props { entry: CollectionEntry<'artigos'>; headings: MarkdownHeading[]; minutos: number; relacionados?: { href: string; title: string }[]; }
+const { entry, headings, minutos } = Astro.props;
+const d = entry.data;
+const silo = SILOS[d.silo];
+const autor = AUTORES[(d.autor as AutorId)] ?? AUTORES.felipe;
+const url = new URL(`/${d.silo}/${entry.id.split('/').pop()}/`, SITE.url).href;
+const fmt = (dt: Date) => dt.toLocaleDateString('pt-BR', { day: '2-digit', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const atualizado = d.updated ?? d.pubDate;
+const h2s = headings.filter((h) => h.depth === 2);
+
+const schema: object[] = [
+  {
+    '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.description,
+    datePublished: d.pubDate.toISOString(), dateModified: atualizado.toISOString(),
+    author: { '@type': 'Person', name: autor.nome, url: `${SITE.url}/autor/${d.autor}/` },
+    publisher: { '@id': `${SITE.url}/#org` }, mainEntityOfPage: url, inLanguage: 'pt-BR',
+    ...(d.hero ? { image: new URL(d.hero.src, SITE.url).href } : {}),
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Início', item: SITE.url + '/' },
+      { '@type': 'ListItem', position: 2, name: silo.nome, item: `${SITE.url}/${d.silo}/` },
+      { '@type': 'ListItem', position: 3, name: d.title, item: url },
+    ],
+  },
+];
+const itens = d.tipo === 'top' ? [...(entry.body ?? '').matchAll(/<Produto\s+posicao=\{(\d+)\}\s+nome="([^"]+)"/g)].map((m) => ({ pos: +m[1], nome: m[2] })).sort((x, y) => x.pos - y.pos) : [];
+if (itens.length >= 3) schema.push({
+  '@context': 'https://schema.org', '@type': 'ItemList', name: d.title, numberOfItems: itens.length,
+  itemListElement: itens.map((i) => ({ '@type': 'ListItem', position: i.pos, name: i.nome })),
+});
+if (d.faq.length) schema.push({
+  '@context': 'https://schema.org', '@type': 'FAQPage',
+  mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+});
+---
+<Base title={d.seoTitle ?? d.title} description={d.description} type="article" schema={schema} image={d.hero?.src}>
+  <div id="progresso" aria-hidden="true"></div>
+  <meta slot="head" property="article:published_time" content={d.pubDate.toISOString()} />
+  <meta slot="head" property="article:modified_time" content={atualizado.toISOString()} />
+  <article class="wrap">
+    <div class="read">
+      <nav class="breadcrumbs" aria-label="Trilha">
+        <a href="/">Início</a><span aria-hidden="true">›</span>
+        <a href={`/${d.silo}/`}>{silo.nome}</a><span aria-hidden="true">›</span>
+        <span>{d.title}</span>
+      </nav>
+      <h1>{d.title}</h1>
+      <div class="meta">
+        <img src={autor.foto} alt="" width="28" height="28" />
+        <span>Por <a href={`/autor/${d.autor}/`}>{autor.nome}</a></span>
+        <span>Atualizado em <time datetime={atualizado.toISOString()}>{fmt(atualizado)}</time></span>
+        <span>{minutos} min de leitura</span>
+      </div>
+      <p class="disclosure">💡 O Guia do Projetor pode ganhar uma comissão quando você compra pelos nossos links, sem custo extra pra você. Isso não muda nossa opinião. <a href="/politica-de-afiliados/">Saiba mais</a>.</p>
+      {d.hero && (
+        <figure class="hero-img">
+          <Image src={d.hero} alt={d.heroAlt ?? ''} loading="eager" fetchpriority="high" widths={[480, 720, 1200]} sizes="(max-width: 760px) 100vw, 720px" format="webp" />
+          {d.heroCredito && <figcaption>Foto: {d.heroCreditoUrl ? <a href={d.heroCreditoUrl} rel="nofollow noopener" target="_blank">{d.heroCredito}</a> : d.heroCredito}</figcaption>}
+        </figure>
+      )}
+      {h2s.length > 2 && (
+        <details class="toc" open>
+          <summary>Neste guia</summary>
+          <ol>{h2s.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+        </details>
+      )}
+      <div class="prose"><slot /></div>
+      {d.faq.length > 0 && (
+        <section class="prose">
+          <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
+          {d.faq.map((f) => (<><h3>{f.q}</h3><p>{f.a}</p></>))}
+        </section>
+      )}
+      {Astro.props.relacionados?.length > 0 && (
+        <nav class="prose leia-tambem" aria-label="Leia também">
+          <h2>Leia também</h2>
+          <ul>{Astro.props.relacionados.map((r) => <li><a href={r.href}>{r.title}</a></li>)}</ul>
+          <p><a href={`/${d.silo}/`}>Ver todos os guias de {(SILOS as any)[d.silo]?.nome.toLowerCase() ?? d.silo}</a></p>
+        </nav>
+      )}
+      <aside class="card" style="margin-top:40px;flex-direction:row;align-items:center;gap:16px">
+        <img src={autor.foto} alt={autor.nome} width="64" height="64" style="width:64px;height:64px;border-radius:50%;margin:0" />
+        <div><strong>{autor.nome}</strong><p>{autor.bio}</p></div>
+      </aside>
+    </div>
+  </article>
+</Base>

@@ -1,0 +1,52 @@
+---
+import Ferramenta from '../layouts/Ferramenta.astro';
+import dados from '../data/projetores.json';
+const faq = [
+  { q: 'O que é "4K falso" em projetor?', a: 'É quando o anúncio diz "4K" mas o projetor só aceita receber um sinal 4K e mostra a imagem em resolução menor, como 720p ou 1080p. O que vale é a resolução nativa, que aparece na ficha técnica (às vezes em letra miúda).' },
+  { q: 'Pixel shift é 4K falso?', a: 'Não é falso, mas também não é 4K nativo. O pixel shift (como o XPR da Texas Instruments e o 4K PRO-UHD da Epson) desloca os pixels muito rápido para mostrar mais detalhe. Fica bem melhor que 1080p comum, e muito melhor que um 720p "4K suportado".' },
+  { q: 'Lúmens, lúmens ANSI e lúmens ISO são a mesma coisa?', a: 'Não. ANSI e ISO 21118 são normas de medição: dá para comparar um modelo com outro. "Lúmens" sem norma ou "lúmens LED" é um número do vendedor, sem método conhecido, e não pode ser comparado.' },
+];
+---
+<Ferramenta title="Detector de 4K falso e lúmens inflados em projetor" description="Descubra se o projetor do anúncio é 4K de verdade e se o brilho prometido faz sentido. Digite o modelo ou o que o anúncio promete e veja o veredito." h1="Detector de 4K falso e lúmens inflados" intro="Digite o modelo, ou copie o que o anúncio promete. Em segundos você vê se é 4K de verdade e se o brilho é comparável." faq={faq}>
+  <div class="tool" id="det">
+    <label for="modelo">1. Modelo do projetor (opcional)</label>
+    <input id="modelo" list="lista" placeholder="Ex.: HY300, Freestyle, Halo+" autocomplete="off" />
+    <datalist id="lista">{dados.modelos.map((m) => <option value={m.modelo} />)}</datalist>
+    <p class="muted" style="font-size:.85rem;margin:6px 0 0">Se o modelo estiver na nossa tabela, mostramos a ficha oficial. Se não, preencha o que o anúncio diz:</p>
+    <div class="linha">
+      <div><label for="promete">2. O anúncio diz "4K"?</label><select id="promete"><option value="sim">Sim</option><option value="nao">Não</option></select></div>
+      <div><label for="nativa">3. Resolução nativa na ficha</label><select id="nativa"><option value="?">Não informa / não achei</option><option value="480">480p ou menos</option><option value="720">720p (1280×720)</option><option value="1080">1080p (1920×1080)</option><option value="shift">4K com pixel shift (XPR, PRO-UHD)</option><option value="4k">4K nativo (3840×2160 ou 4096×2160)</option></select></div>
+    </div>
+    <div class="linha">
+      <div><label for="lm">4. Brilho anunciado (número)</label><input id="lm" type="number" min="0" placeholder="Ex.: 9000" /></div>
+      <div><label for="norma">5. Esse número vem com qual nome?</label><select id="norma"><option value="nada">Só "lúmens"</option><option value="led">"Lúmens LED" ou "lux"</option><option value="ansi">"ANSI lúmens"</option><option value="iso">"ISO 21118" / "lúmens ISO"</option></select></div>
+      <div><label for="tam">6. Tamanho do aparelho</label><select id="tam"><option value="mini">Cabe na mão (mini)</option><option value="medio">Tamanho de caixa de sapato</option><option value="grande">Grande, de sala</option></select></div>
+    </div>
+    <div class="res-box" aria-live="polite" id="saida"><span class="sub">Preencha acima para ver o veredito.</span></div>
+  </div>
+  <Fragment slot="texto">
+    <h2>Por que o detector de 4K falso existe</h2>
+    <p>Boa parte dos projetores baratos vendidos no Brasil diz "4K" e "9.000 lúmens" no título. Na ficha, a resolução nativa é 720p ou 1080p, e o brilho não tem norma. O detector separa as duas coisas: <strong>o que o projetor aceita receber</strong> e <strong>o que ele realmente mostra</strong>.</p>
+    <h2>Como achar a resolução nativa no anúncio</h2>
+    <p>Procure na ficha por "resolução nativa", "native resolution" ou "resolução física". Frases como "suporta 4K", "4K decodificado" ou "compatível com 4K" falam do sinal de entrada, não da imagem. Se só aparece "suporta 4K", desconfie.</p>
+    <h2>O detector mede o brilho?</h2>
+    <p>Não. Ninguém mede brilho por foto de anúncio. O detector só diz se o número <strong>pode ser comparado</strong> (ANSI ou ISO) e se ele bate com os modelos da <a href="/tabela-de-projetores/">nossa tabela</a>, onde o brilho vem da ficha do fabricante.</p>
+  </Fragment>
+  <script is:inline define:vars={{ modelos: dados.modelos }}>
+(()=>{const $=i=>document.getElementById(i),norm=s=>(s||'').toLowerCase().replace(/[^a-z0-9+]/g,'');
+const maxMini=Math.max(...modelos.filter(m=>m.tipo==='mini'&&m.brilho).map(m=>m.brilho));
+const selo=(c,t)=>`<span class="selo-${c}">${t}</span>`;
+function go(){const q=norm($('modelo').value);const m=q.length>2?modelos.find(x=>norm(x.modelo).includes(q)||q.includes(norm(x.modelo).replace(/^(magcubic|samsung|xgimi|nebula|epson|benq|lg)/,''))):null;let h='';
+if(m){const nat=m.nativa,quatro=/3840|4096/.test(nat);h+=`<p style="margin:0 0 8px">Achei na tabela: <b>${m.modelo}</b></p>`;
+h+=`<p>${quatro?selo('ok',m.pixelShift?'4K com pixel shift':'4K nativo'):m.aceita4k?selo('ruim','4K só na entrada'):selo('alerta','Não é 4K')} Resolução nativa: <b>${nat.replace('x','×')}</b>${!quatro&&m.aceita4k?'. Ele aceita sinal 4K, mas mostra a imagem nessa resolução.':'.'}</p>`;
+h+=`<p>${m.brilho?selo('ok','Brilho com norma')+` <b>${m.brilho.toLocaleString('pt-BR')} lúmens ${m.norma}</b>, segundo o fabricante.`:selo('alerta','Brilho sem norma')+' O fabricante não informa brilho ANSI ou ISO. Qualquer número de anúncio não é comparável.'}</p>`;
+h+=`<p class="sub">Fonte: ${m.fonte?`<a href="${m.fonte}" rel="nofollow noopener" target="_blank" style="color:#fde68a">site do fabricante</a>`:'ficha do anúncio (não achamos ficha oficial da marca)'} · <a href="/tabela-de-projetores/" style="color:#fde68a">ver na tabela</a></p>`;$('saida').innerHTML=h;return}
+const p=$('promete').value,n=$('nativa').value,lm=+$('lm').value||0,no=$('norma').value,t=$('tam').value;
+if(p==='sim'){if(n==='4k')h+=`<p>${selo('ok','4K nativo')} Raro e caro. Confira se a ficha diz 3840×2160 como resolução <i>nativa</i>.</p>`;else if(n==='shift')h+=`<p>${selo('ok','4K com pixel shift')} Não é nativo, mas mostra bem mais detalhe que 1080p. É o "4K" honesto da maioria dos projetores de sala.</p>`;else if(n==='?')h+=`<p>${selo('ruim','Provável 4K falso')} O anúncio diz 4K mas não mostra a resolução nativa. Na prática, isso quase sempre quer dizer que o 4K é só o sinal aceito.</p>`;else h+=`<p>${selo('ruim','4K falso')} Ele aceita sinal 4K, mas a imagem sai em <b>${n}p</b>. É isso que você vai ver na parede.</p>`}
+else h+=`<p>${n==='?'?selo('alerta','Resolução desconhecida')+' Peça ao vendedor a resolução nativa antes de comprar.':selo('ok','Sem promessa de 4K')+` Resolução nativa: ${n==='shift'?'4K com pixel shift':n==='4k'?'4K':n+'p'}.`}</p>`;
+if(lm){if(no==='ansi'||no==='iso'){h+=`<p>${selo(t==='mini'&&lm>maxMini*1.5?'alerta':'ok',t==='mini'&&lm>maxMini*1.5?'Brilho alto para o tamanho':'Brilho comparável')} ${lm.toLocaleString('pt-BR')} lúmens ${no.toUpperCase()}.${t==='mini'&&lm>maxMini*1.5?` O mini projetor mais forte da nossa tabela informa ${maxMini} lúmens. Peça a ficha oficial.`:' Pode comparar com a tabela.'}</p>`}
+else h+=`<p>${selo('ruim','Lúmens sem norma')} "${lm.toLocaleString('pt-BR')} ${no==='led'?'lúmens LED':'lúmens'}" não segue ANSI nem ISO, então não dá para comparar. ${t==='mini'?`Para ter ideia: o mini projetor mais forte da nossa tabela informa ${maxMini} lúmens com norma.`:'Procure o número com "ANSI" ou "ISO 21118" na ficha.'}</p>`}
+h+=`<p class="sub">Regra prática, não medição. Na dúvida, compare só modelos com brilho ANSI/ISO e resolução nativa informados.</p>`;$('saida').innerHTML=h}
+['modelo','promete','nativa','lm','norma','tam'].forEach(i=>$(i).addEventListener('input',go))})();
+  </script>
+</Ferramenta>

@@ -1,0 +1,51 @@
+---
+import Ferramenta from '../layouts/Ferramenta.astro';
+import dados from '../data/projetores.json';
+const comBrilho = dados.modelos.filter((m) => m.brilho);
+const faq = [
+  { q: 'Projetor funciona em sala clara?', a: 'Funciona se o brilho for alto o bastante para o tamanho da imagem. Luz ambiente cai na tela junto com a imagem e apaga o preto. Por isso, de dia, um projetor fraco mostra uma imagem "lavada", sem contraste.' },
+  { q: 'Quantos lúmens preciso para usar com a luz acesa?', a: 'Depende do tamanho da imagem e da luz. Use o simulador: ele calcula o brilho na tela em nits e o contraste que sobra com a luz que você escolher.' },
+  { q: 'De onde vêm as contas do simulador?', a: 'Brilho na tela (nits) = lúmens × ganho da tela ÷ (π × área da imagem em m²). A luz da sala vira nits pela mesma regra. A referência de cinema é a norma SMPTE de 14 foot-lamberts, cerca de 48 nits, numa sala escura.' },
+];
+---
+<Ferramenta title="Simulador de projetor em sala clara e escura" description="Veja como a imagem do projetor fica com a luz apagada, acesa ou de dia. Coloque os lúmens ANSI e o tamanho da tela e veja brilho e contraste." h1="Simulador de sala clara e escura" intro="Escolha o projetor (ou digite o brilho ANSI), o tamanho da imagem e a luz da sala. A cena mostra a diferença na hora." faq={faq}>
+  <div class="tool" id="sim">
+    <div class="linha">
+      <div><label for="mod">Projetor</label><select id="mod"><option value="">Digitar o brilho</option>{comBrilho.map((m) => <option value={m.brilho}>{m.modelo} ({m.brilho} {m.norma})</option>)}</select></div>
+      <div><label for="lm">Brilho ANSI/ISO (lúmens)</label><input id="lm" type="number" min="50" max="6000" value="400" /></div>
+      <div><label for="pol">Tamanho da imagem (polegadas)</label><input id="pol" type="range" min="40" max="150" value="90" /><span id="polv" class="muted"></span></div>
+    </div>
+    <div class="linha">
+      <div><label for="luz">Luz na sala</label><select id="luz"><option value="1">Escuro total (filme à noite)</option><option value="20">Abajur ou TV de outro cômodo</option><option value="100">Luz do teto acesa</option><option value="300">Dia, cortina aberta</option></select></div>
+      <div><label for="gan">Onde projeta</label><select id="gan"><option value="0.8">Parede branca comum</option><option value="1">Tela branca (ganho 1,0)</option><option value="1.3">Tela de ganho 1,3</option></select></div>
+    </div>
+    <svg viewBox="0 0 600 300" style="width:100%;margin-top:16px;border-radius:14px" role="img" aria-label="Prévia da imagem projetada com a luz escolhida">
+      <rect width="600" height="300" fill="#151b33" id="sala"/>
+      <g id="img">
+        <rect x="60" y="30" width="480" height="240" fill="#1a2a4a"/>
+        <circle cx="430" cy="100" r="34" fill="#ffe9a8"/>
+        <path d="M60 270 L170 150 L240 210 L330 120 L430 220 L540 160 L540 270Z" fill="#2f4d6e"/>
+        <path d="M60 270 L150 225 L260 250 L360 215 L470 255 L540 230 L540 270Z" fill="#0c1424"/>
+        <text x="80" y="62" fill="#fff" font-size="18" font-weight="700">Cena noturna: o preto mostra o contraste</text>
+      </g>
+      <rect id="lavar" x="60" y="30" width="480" height="240" fill="#ffffff" opacity="0"/>
+    </svg>
+    <div class="res-box" aria-live="polite"><strong id="r1">–</strong><span class="sub" id="r2"></span></div>
+  </div>
+  <Fragment slot="texto">
+    <h2>Como ler o resultado do simulador de sala clara</h2>
+    <p>O número em <strong>nits</strong> é o brilho da imagem na tela. A referência de cinema (norma SMPTE) é cerca de 48 nits num ambiente escuro. O <strong>contraste com a luz</strong> mostra quantas vezes a parte clara da imagem é mais forte que a luz da sala batendo na tela. Abaixo de uns 10:1 a imagem começa a parecer lavada; abaixo de 3:1 fica difícil de assistir.</p>
+    <p>A prévia é uma simulação simples para comparar cenários. Ela não substitui uma medição, e a sua parede, a cor do teto e a posição das janelas mudam bastante o resultado.</p>
+    <h2>Três jeitos de melhorar a imagem em sala clara</h2>
+    <ul><li>Diminuir o tamanho da imagem: metade da largura dá quatro vezes mais brilho.</li><li>Fechar cortinas ou usar a luz atrás de quem assiste, nunca batendo na tela.</li><li>Escolher um projetor com mais brilho ANSI ou uma tela que rejeita luz ambiente.</li></ul>
+  </Fragment>
+  <script is:inline>
+(()=>{const $=i=>document.getElementById(i);
+function go(){if($('mod').value)$('lm').value=$('mod').value;const lm=+$('lm').value||0,pol=+$('pol').value,lux=+$('luz').value,g=+$('gan').value;$('polv').textContent=pol+'"';
+const d=pol*0.0254,w=d*16/Math.hypot(16,9),h=w*9/16,a=w*h,nits=lm*g/(Math.PI*a),amb=lux*g/Math.PI,c=(nits+amb)/amb;
+const lav=Math.min(.85,amb/(nits+amb)*1.1),fraco=Math.min(.7,Math.max(0,1-nits/48));$('lavar').setAttribute('opacity',lav.toFixed(2));$('img').style.filter=`brightness(${(1-fraco*.6).toFixed(2)})`;$('sala').setAttribute('fill',lux>=100?'#cfc8b6':lux>=20?'#3a3650':'#151b33');
+const vered=c>=50?'ótimo':c>=10?'bom':c>=3?'lavado':'quase não dá para ver';$('r1').textContent=`${Math.round(nits)} nits na tela · contraste com a luz ${c>=100?'100+':Math.round(c)}:1 (${vered})`;
+$('r2').textContent=`Imagem de ${w.toFixed(2).replace('.',',')} × ${h.toFixed(2).replace('.',',')} m.`+(nits<30?' Brilho abaixo do ideal mesmo no escuro: diminua a imagem.':'')}
+['mod','lm','pol','luz','gan'].forEach(i=>$(i).addEventListener('input',go));$('lm').addEventListener('input',()=>$('mod').value='');go()})();
+  </script>
+</Ferramenta>

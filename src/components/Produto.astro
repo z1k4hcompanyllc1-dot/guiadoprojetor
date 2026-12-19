@@ -1,0 +1,102 @@
+---
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import BotaoAmazon from './BotaoAmazon.astro';
+import { SITE, produtoInfo } from '../data/site';
+
+interface Props {
+  posicao?: number;
+  nome: string;
+  asin?: string;
+  selo?: string;              // ex: "Melhor custo-benefício"
+  imagem?: ImageMetadata;
+  imagemAlt?: string;
+  nota?: number;              // 0 a 10
+  faixaPreco?: string;        // ex: "R$ 450 a R$ 520 (dez/2026)"
+  specs?: Record<string, string>;
+  pros?: string[];
+  contras?: string[];
+  compreSe?: string;
+  fujaSe?: string;
+  fonte?: string;             // URL da ficha técnica
+  fontePreco?: string;        // URL onde o preço foi visto
+}
+const p = Astro.props;
+const fotoPainel = produtoInfo(p.nome)?.foto || '';
+const id = p.nome.toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g, '').trim().replace(/\s+/g, '-');
+const schema = {
+  '@context': 'https://schema.org', '@type': 'Product', name: p.nome,
+  ...(p.imagem ? { image: new URL(p.imagem.src, SITE.url).href } : {}),
+  ...(p.nota !== undefined ? {
+    review: {
+      '@type': 'Review', author: { '@type': 'Organization', name: SITE.name },
+      reviewRating: { '@type': 'Rating', ratingValue: p.nota, bestRating: 10, worstRating: 0 },
+      ...(p.pros?.length ? { positiveNotes: { '@type': 'ItemList', itemListElement: p.pros.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t })) } } : {}),
+      ...(p.contras?.length ? { negativeNotes: { '@type': 'ItemList', itemListElement: p.contras.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t })) } } : {}),
+    },
+  } : {}),
+};
+---
+<section class="produto" id={id}>
+  <header>
+    {p.posicao && <span class="pos">#{p.posicao}</span>}
+    <div>
+      {p.selo && <span class="selo">{p.selo}</span>}
+      <h3>{p.nome}</h3>
+    </div>
+    {p.nota !== undefined && <span class="nota" aria-label={`Nota ${p.nota} de 10`}>{p.nota.toFixed(1)}</span>}
+  </header>
+  <div class:list={["corpo", { "sem-foto": !p.imagem && !fotoPainel }]}>
+    {p.imagem && <Image src={p.imagem} alt={p.imagemAlt ?? p.nome} widths={[240, 400]} sizes="(max-width:760px) 60vw, 240px" class="foto" />}
+    {!p.imagem && fotoPainel && <img src={fotoPainel} alt={p.imagemAlt ?? p.nome} width="240" height="240" loading="lazy" decoding="async" class="foto" style="object-fit:contain;background:#fff" />}
+    <div>
+      {p.specs && (
+        <dl class="specs">
+          {Object.entries(p.specs).map(([k, v]) => (<div><dt>{k}</dt><dd>{v}</dd></div>))}
+        </dl>
+      )}
+      {p.faixaPreco && <p class="preco">Faixa de preço: <strong>{p.faixaPreco}</strong></p>}
+      <BotaoAmazon asin={p.asin} busca={p.nome} />
+    </div>
+  </div>
+  <div class="texto"><slot /></div>
+  {(p.pros?.length || p.contras?.length) && (
+    <div class="pc">
+      {p.pros?.length && <div class="pros"><h4>Pontos fortes</h4><ul>{p.pros.map((t) => <li>{t}</li>)}</ul></div>}
+      {p.contras?.length && <div class="contras"><h4>Pontos fracos</h4><ul>{p.contras.map((t) => <li>{t}</li>)}</ul></div>}
+    </div>
+  )}
+  {(p.compreSe || p.fujaSe) && (
+    <div class="veredito">
+      {p.compreSe && <p><strong>✅ Compre se:</strong> {p.compreSe}</p>}
+      {p.fujaSe && <p><strong>⛔ Fuja se:</strong> {p.fujaSe}</p>}
+    </div>
+  )}
+  {p.nota !== undefined && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
+</section>
+<style>
+  .produto { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; margin: 32px 0; scroll-margin-top: 80px; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+  header > div { flex: 1; }
+  h3 { margin: 2px 0 0; font-size: 1.3rem; }
+  .pos { font: 900 1.6rem/1 var(--mono); color: var(--accent); }
+  .selo { display: inline-block; font-size: .72rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; background: #a6ff3a22; color: var(--accent); padding: 4px 8px; border-radius: 6px; }
+  .nota { font: 900 1.3rem/1 var(--mono); background: var(--accent); color: var(--accent-ink); padding: 10px 12px; border-radius: 12px; }
+  .corpo { display: grid; grid-template-columns: 200px 1fr; gap: 20px; align-items: start; }
+  .corpo.sem-foto { grid-template-columns: 1fr; }
+  .foto { background: #fff; padding: 10px; aspect-ratio: 1; object-fit: contain; width: 100%; }
+  .specs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 16px; margin: 0 0 14px; font-size: .9rem; }
+  .specs div { border-bottom: 1px solid var(--line); padding: 4px 0; }
+  .specs dt { color: var(--muted); font-size: .78rem; }
+  .specs dd { margin: 0; font-weight: 600; }
+  .preco { font-size: .9rem; color: var(--muted); }
+  .texto { margin-top: 18px; }
+  .pc { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 10px; }
+  .pc > div { background: var(--surface-2); border-radius: 10px; padding: 12px 16px; }
+  .pc h4 { margin: 0 0 6px; font-size: .9rem; }
+  .pros h4 { color: var(--good); } .contras h4 { color: var(--bad); }
+  .pc ul { margin: 0; padding-left: 1.1em; font-size: .93rem; }
+  .veredito { margin-top: 14px; border-left: 3px solid var(--accent); padding: 4px 0 4px 14px; }
+  .veredito p { margin: 4px 0; }
+  @media (max-width: 640px) { .corpo, .pc { grid-template-columns: 1fr; } .foto { max-width: 220px; margin: 0 auto; display: block; } .corpo :global(.botao-amazon), .corpo :global(.btn-amazon) { display: flex; width: 100%; justify-content: center; text-align: center; } .specs { grid-template-columns: 1fr; } }
+</style>

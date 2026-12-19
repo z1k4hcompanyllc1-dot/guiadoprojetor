@@ -1,0 +1,37 @@
+---
+import Base from './Base.astro';
+import { SITE, FERRAMENTAS } from '../data/site';
+interface Props { title: string; description: string; h1: string; intro: string; faq?: { q: string; a: string }[] }
+const { title, description, h1, intro, faq = [] } = Astro.props;
+const url = new URL(Astro.url.pathname, SITE.url).href;
+const schema: object[] = [
+  { '@context': 'https://schema.org', '@type': 'WebApplication', name: h1, url, applicationCategory: 'UtilitiesApplication', operatingSystem: 'Qualquer navegador', offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' }, author: { '@type': 'Person', name: 'Felipe Alves', url: `${SITE.url}/autor/felipe/` } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Início', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: h1, item: url } ] },
+];
+if (faq.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
+const outras = FERRAMENTAS.filter((f) => f.href !== Astro.url.pathname);
+---
+<Base title={title} description={description} schema={schema}>
+  <section class="palco" style="padding:28px 0 34px">
+    <div class="wrap read">
+      <nav class="breadcrumbs" aria-label="Trilha" style="margin-top:0"><a href="/" style="color:#aab3d1">Início</a><span aria-hidden="true">›</span><span>Ferramentas</span></nav>
+      <span class="kicker">Ferramenta grátis</span>
+      <h1>{h1}</h1>
+      <p style="font-size:1.08rem">{intro}</p>
+    </div>
+  </section>
+  <section class="wrap read">
+    <slot />
+    <div class="prose"><slot name="texto" /></div>
+    {faq.length > 0 && (
+      <section class="prose">
+        <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
+        {faq.map((f) => (<><h3>{f.q}</h3><p>{f.a}</p></>))}
+      </section>
+    )}
+    <div class="section-title"><h2>Outras ferramentas</h2></div>
+    <div class="grid">{outras.map((f) => <a class="card ferr" href={f.href}><span class="ic" aria-hidden="true">{f.icone}</span><h3>{f.titulo}</h3><p>{f.desc}</p></a>)}</div>
+  </section>
+</Base>

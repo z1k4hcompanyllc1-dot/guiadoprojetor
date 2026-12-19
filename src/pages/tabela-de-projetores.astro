@@ -1,0 +1,52 @@
+---
+import Ferramenta from '../layouts/Ferramenta.astro';
+import dados from '../data/projetores.json';
+const fmt = (d: string) => new Date(d + 'T12:00:00').toLocaleDateString('pt-BR');
+const faq = [
+  { q: 'De onde vêm os dados da tabela de projetores?', a: 'Da ficha técnica de cada fabricante. Só mostramos brilho com número quando a marca informa a norma (ANSI ou ISO 21118). Se a marca não informa, a célula fica como "não informa".' },
+  { q: 'Por que o brilho de alguns projetores aparece como "não informa"?', a: 'Porque o fabricante não publica brilho com norma de medição. O número do anúncio, nesses casos, não é comparável com os outros e por isso não entra na tabela.' },
+  { q: 'Achei um erro. Como aviso?', a: 'Mande pela página de contato com o link da ficha oficial. A tabela é revisada e a data de atualização muda no topo.' },
+];
+---
+<Ferramenta title="Tabela de projetores: resolução nativa e brilho ANSI real" description="Tabela aberta de projetores com resolução nativa, brilho ANSI ou ISO e razão de projeção, segundo a ficha de cada fabricante. Filtre e ordene." h1="Tabela aberta de projetores" intro={`Resolução nativa, brilho com norma e distância de cada modelo, direto da ficha do fabricante. Atualizada em ${fmt(dados.atualizado)}.`} faq={faq}>
+  <div class="tool" style="padding:14px">
+    <div class="linha">
+      <div><label for="busca">Buscar</label><input id="busca" placeholder="Marca ou modelo" /></div>
+      <div><label for="ftipo">Tipo</label><select id="ftipo"><option value="">Todos</option>{[...new Set(dados.modelos.map((m) => m.tipo))].map((t) => <option>{t}</option>)}</select></div>
+      <div><label for="f4k">Resolução</label><select id="f4k"><option value="">Todas</option><option value="4k">4K (nativo ou pixel shift)</option><option value="1080">1080p nativo</option><option value="menos">Abaixo de 1080p</option></select></div>
+    </div>
+  </div>
+  <div class="rolagem">
+    <table class="tabela-proj" id="tab">
+      <thead><tr><th data-k="modelo">Modelo</th><th data-k="tipo">Tipo</th><th data-k="px">Resolução nativa</th><th data-k="brilho">Brilho (norma)</th><th data-k="throw">Razão de projeção</th><th>Fonte</th></tr></thead>
+      <tbody>
+        {dados.modelos.map((m) => {
+          const px = (m.nativa.match(/^(\d+)x(\d+)/) || []).slice(1).reduce((a, b) => a * +b, 1);
+          const quatro = /3840|4096/.test(m.nativa);
+          return (
+            <tr data-modelo={m.modelo.toLowerCase()} data-tipo={m.tipo} data-px={px} data-brilho={m.brilho ?? 0} data-throw={m.throw ? m.throw[0] : 99} data-res={quatro ? '4k' : px >= 1920 * 1080 ? '1080' : 'menos'}>
+              <td><b>{m.modelo}</b></td>
+              <td>{m.tipo}</td>
+              <td>{m.nativa.replace('x', '×')} {!quatro && m.aceita4k && <span class="selo-alerta" title="Aceita sinal 4K, mas mostra nesta resolução">aceita 4K</span>}</td>
+              <td>{m.brilho ? `${m.brilho.toLocaleString('pt-BR')} (${m.norma})` : <span class="selo-ruim">não informa</span>}</td>
+              <td>{m.throw ? (m.throw[0] === m.throw[1] ? String(m.throw[0]).replace('.', ',') : m.throw.join(' a ').replace(/\./g, ',')) : '–'}</td>
+              <td>{m.fonte ? <a href={m.fonte} rel="nofollow noopener" target="_blank">fabricante</a> : 'anúncio'}</td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+  <p class="muted" style="font-size:.85rem">Clique no título da coluna para ordenar. "Aceita 4K" = o projetor recebe sinal 4K, mas a imagem sai na resolução nativa. Quer saber a distância? Use a <a href="/calculadora-distancia-projetor/">calculadora</a>.</p>
+  <Fragment slot="texto">
+    <h2>Como usar a tabela de projetores</h2>
+    <p>Compare só o que é comparável: <strong>resolução nativa</strong> (não a "suportada") e <strong>brilho com norma</strong>. Um projetor 1080p nativo com 400 lúmens ANSI entrega uma imagem bem diferente de um "4K 9.000 lúmens" que é 720p sem norma.</p>
+    <p>{dados.nota}</p>
+  </Fragment>
+  <script is:inline>
+(()=>{const $=i=>document.getElementById(i),tb=document.querySelector('#tab tbody'),rows=[...tb.rows];let k='',dir=1;
+function f(){const q=$('busca').value.toLowerCase(),t=$('ftipo').value,r=$('f4k').value;rows.forEach(x=>{x.hidden=!(x.dataset.modelo.includes(q)&&(!t||x.dataset.tipo===t)&&(!r||x.dataset.res===r))})}
+document.querySelectorAll('#tab th[data-k]').forEach(th=>th.addEventListener('click',()=>{const nk=th.dataset.k;dir=nk===k?-dir:(nk==='modelo'||nk==='tipo'||nk==='throw'?1:-1);k=nk;rows.sort((a,b)=>{const x=a.dataset[k],y=b.dataset[k];return(isNaN(x)?x.localeCompare(y):x-y)*dir}).forEach(x=>tb.appendChild(x))}));
+['busca','ftipo','f4k'].forEach(i=>$(i).addEventListener('input',f))})();
+  </script>
+</Ferramenta>

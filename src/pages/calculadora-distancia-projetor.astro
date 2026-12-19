@@ -1,0 +1,42 @@
+---
+import Ferramenta from '../layouts/Ferramenta.astro';
+import dados from '../data/projetores.json';
+const comThrow = dados.modelos.filter((m) => m.throw).map((m) => ({ n: m.modelo, t: m.throw }));
+const faq = [
+  { q: 'Qual a distância para uma imagem de 100 polegadas?', a: 'Depende da razão de projeção (throw ratio) do projetor. Com razão 1,2, uma imagem 16:9 de 100 polegadas (2,21 m de largura) pede cerca de 2,66 m entre a lente e a parede. Com razão 1,5, pede cerca de 3,3 m.' },
+  { q: 'O que é razão de projeção (throw ratio)?', a: 'É a distância da lente até a tela dividida pela largura da imagem. Razão 1,2 significa que, a 1,2 m da parede, a imagem tem 1 m de largura. Ela vem na ficha técnica do fabricante.' },
+  { q: 'Imagem maior é sempre melhor?', a: 'Não. O mesmo brilho espalhado numa área maior fica mais fraco. Dobrar a largura da imagem divide o brilho na tela por quatro. Em sala com luz, uma imagem menor costuma ficar melhor.' },
+];
+---
+<Ferramenta title="Calculadora de distância do projetor e tamanho da tela" description="Calcule a distância do projetor até a parede para o tamanho de imagem que você quer, ou o tamanho da imagem a partir da distância. Grátis, com razão de projeção." h1="Calculadora de distância do projetor" intro="Diga a distância até a parede e veja o tamanho da imagem, ou escolha o tamanho e veja onde colocar o projetor." faq={faq}>
+  <div class="tool" id="calc">
+    <div class="linha">
+      <div><label for="modo">O que você quer saber?</label><select id="modo"><option value="tela">Tamanho da imagem (tenho a distância)</option><option value="dist">Distância (tenho o tamanho)</option></select></div>
+      <div><label for="mod">Projetor</label><select id="mod"><option value="1.2">Não sei (razão 1,2, comum em portáteis)</option>{comThrow.map((m) => <option value={m.t.join('-')}>{m.n} ({m.t[0] === m.t[1] ? m.t[0] : m.t.join(' a ')})</option>)}<option value="x">Digitar a razão de projeção</option></select></div>
+    </div>
+    <div class="linha">
+      <div id="caixa-x" hidden><label for="tr">Razão de projeção</label><input id="tr" type="number" step="0.01" min="0.2" max="3" value="1.2" /></div>
+      <div><label for="val" id="lval">Distância da lente até a parede (metros)</label><input id="val" type="number" step="0.1" min="0.3" max="15" value="2.5" /></div>
+      <div><label for="fmt">Formato</label><select id="fmt"><option value="16:9">16:9 (filme, TV, game)</option><option value="4:3">4:3 (apresentação antiga)</option></select></div>
+    </div>
+    <div class="res-box" aria-live="polite"><strong id="r1">–</strong><span class="sub" id="r2"></span></div>
+    <svg viewBox="0 0 600 160" style="width:100%;margin-top:14px" aria-hidden="true"><rect x="0" y="0" width="600" height="160" rx="12" fill="#eef2f7"/><rect id="sv-p" x="30" y="66" width="34" height="28" rx="6" fill="#0b1022"/><polygon id="sv-f" points="64,74 560,20 560,140 64,86" fill="#f59e0b33"/><rect x="560" y="10" width="8" height="140" fill="#94a3b8"/><text id="sv-t" x="300" y="152" text-anchor="middle" font-size="13" fill="#334155"></text></svg>
+  </div>
+  <Fragment slot="texto">
+    <h2>Como a calculadora de distância do projetor funciona</h2>
+    <p>A conta é simples: <strong>largura da imagem = distância ÷ razão de projeção</strong>. A diagonal em polegadas sai da largura e do formato (16:9 ou 4:3). Se o projetor tem zoom, ele tem duas razões (por exemplo 1,32 a 2,15), e a calculadora mostra a faixa inteira.</p>
+    <p>Mediu a parede? Lembre que a distância é da <strong>lente</strong>, não da parte de trás do aparelho. E deixe uns 10 cm de folga para cabos atrás.</p>
+    <h2>Projetor de curta distância muda a conta</h2>
+    <p>Modelos de curta distância (short throw) têm razão abaixo de 0,8 e fazem 100 polegadas a menos de 2 metros. São bons para quarto e apartamento pequeno, mas custam mais. Veja na <a href="/tabela-de-projetores/">tabela de projetores</a> quais informam a razão.</p>
+  </Fragment>
+  <script is:inline define:vars={{}}>
+(()=>{const $=i=>document.getElementById(i);const ids=['modo','mod','tr','val','fmt'];
+function go(){const modo=$('modo').value,m=$('mod').value;$('caixa-x').hidden=m!=='x';const t=m==='x'?[+$('tr').value||1.2,+$('tr').value||1.2]:m.split('-').map(Number);if(t.length===1)t[1]=t[0];
+const [a,b]=$('fmt').value.split(':').map(Number),k=Math.hypot(a,b)/a;$('lval').textContent=modo==='tela'?'Distância da lente até a parede (metros)':'Tamanho da imagem (polegadas)';
+const v=+$('val').value||0;const f=x=>x.toFixed(2).replace('.',',');let r1,r2,dist,w;
+if(modo==='tela'){const w1=v/t[1],w2=v/t[0];w=w2;dist=v;const p1=Math.round(w1*k/0.0254),p2=Math.round(w2*k/0.0254);r1=p1===p2?`${p2} polegadas`:`De ${p1} a ${p2} polegadas`;r2=`Largura da imagem: ${f(w1)}${p1===p2?'':' a '+f(w2)} m · altura: ${f(w2*b/a)} m`;}
+else{w=v*0.0254/k;const d1=w*t[0],d2=w*t[1];dist=d1;r1=d1.toFixed(2)===d2.toFixed(2)?`${f(d1)} m da parede`:`Entre ${f(d1)} e ${f(d2)} m da parede`;r2=`Imagem de ${f(w)} m × ${f(w*b/a)} m`;}
+$('r1').textContent=r1;$('r2').textContent=r2;const X=Math.max(90,Math.min(540,560-dist*80));$('sv-p').setAttribute('x',X-34);const h=Math.min(65,w*20);$('sv-f').setAttribute('points',`${X},74 560,${80-h} 560,${80+h} ${X},86`);$('sv-t').textContent=`${f(dist)} m`;}
+ids.forEach(i=>$(i).addEventListener('input',go));go()})();
+  </script>
+</Ferramenta>
