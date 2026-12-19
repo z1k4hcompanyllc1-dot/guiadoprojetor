@@ -5,8 +5,29 @@
       "silo": "projetor",
       "tipo": "top",
       "keyword": "melhor projetor",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "rascunho",
+      "lote": "mapa-18/12",
+      "title": "Melhor projetor 2026: 7 modelos para cinema em casa",
+      "nota": 68,
+      "erros": [
+        "curto: 2498 palavras (mínimo 3200)",
+        "ficha de Optoma HD146X com número que não está na fonte: 4.0, 10.0",
+        "nota do revisor: 68 (O artigo tem estrutura boa e é honesto sobre resolução nativa, mas traz recursos e produtos sem apoio no dossiê (LS-800, UHD38x, 80 polegadas), contradiz o dossiê em pontos como a escala 'sala clara' do E24 e a ficha do Optoma, é curto e a tabela traz muitos traços sem brilho com norma.)"
+      ],
+      "palavras": 2498,
+      "fontes": 0,
+      "custo_usd": 0.1271,
+      "gerado": "2026-12-19T22:56:48.297Z",
+      "h2s": [
+        "Comparativo dos melhores projetores para cinema em casa",
+        "Os 7 melhores projetores para casa em 2026",
+        "O que mais dá defeito nos projetores para casa",
+        "Outros projetores para casa que valem a pena",
+        "Como escolher o melhor projetor sem cair em anúncio exagerado",
+        "Como escolhemos os melhores projetores para casa"
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "imagem_id": 5069314
     },
     {
       "slug": "melhor-projetor-custo-beneficio",
