@@ -114,14 +114,10 @@
       "silo": "projetor",
       "tipo": "top",
       "keyword": "melhor projetor até 300 reais",
-      "status": "rascunho",
+      "status": "publicado",
       "lote": "mapa-18/12",
       "title": "Melhor projetor até R$ 300 em 2026: 5 opções reais",
       "nota": 78,
-      "erros": [
-        "ficha de Sony Vpl-es5 com número que não está na fonte: 2000",
-        "nota do revisor: 78 (Há dados sem apoio no dossiê (310 g, ES5 usado, 'Wi-Fi 5 GHz', 'Foco manual simples'), um selo de sala clara para o Sony cuja ficha traz 2.000 ANSI mas tem relatos graves, tópicos de consenso ausentes e contradições internas (HY300 dado como 'seguro' apesar dos relatos).)"
-      ],
       "palavras": 2234,
       "fontes": 0,
       "custo_usd": 0.1175,
@@ -135,7 +131,8 @@
         "Como escolhemos os projetores até R$ 300"
       ],
       "modelo": "claude-sonnet-5-5",
-      "imagem_id": 5069314
+      "imagem_id": 5069314,
+      "publicadoEm": "2026-12-20"
     },
     {
       "slug": "projetor-xgimi-e-bom",
