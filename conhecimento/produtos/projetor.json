@@ -233,7 +233,6 @@
  {
   "nome": "Dangbei DBOX02 Pro",
   "specs": {
-   "Brilho (norma)": "2.000 lúmens ISO",
    "Voltagem": "127/220V",
    "Peso": "4 kg",
    "Com Bluetooth": "Sim",
@@ -249,10 +248,7 @@
   ],
   "relatosEm": "2026-12-19",
   "origem": "loja",
-  "lidoEm": "2026-12-19",
-  "fonteNorma": "https://us.dangbei.com/blogs/newsroom/bright-living-room-projector-setup-buying-guide",
-  "oficialEm": "2026-12-20",
-  "oficialTent": 1
+  "lidoEm": "2026-12-19"
  },
  {
   "nome": "Epson Portátil",
@@ -318,7 +314,7 @@
  {
   "nome": "BenQ TH575",
   "specs": {
-   "Brilho (norma)": "Brightness (ANSI lumens). 3800",
+   "Brilho (norma)": "3.800 lúmens ANSI",
    "Melhor soundbar 5.1": "Top 10 bem avaliados",
    "Resolução nativa": "1920 x 1080 (Full HD)",
    "Contraste": "10.000: 1",
@@ -337,7 +333,6 @@
  {
   "nome": "Optoma ZW521",
   "specs": {
-   "Brilho (norma)": "6.000 lúmens ANSI",
    "Short Throw Lens": "Big Picture, Small Footprint - enables large-screen projection from as close as 5 ft. away from the wall.",
    "Native 4K UHD clarity": "True 4K resolution delivers lifelike clarity. Perfect for streaming movies, live sports, console gaming, and golf simulation.",
    "Maintenance-free laser": "DuraCore laser technology eliminates lamp replacements entirely. Consistent brightness across the full 30,000-hour lifespan.",
@@ -358,9 +353,6 @@
   ],
   "relatosEm": "2026-12-20",
   "origem": "fabricante",
-  "lidoEm": "2026-12-20",
-  "fonteNorma": "https://www.optomausa.com/products/projectors/home/laser1",
-  "oficialEm": "2026-12-20",
-  "oficialTent": 1
+  "lidoEm": "2026-12-20"
  }
 ]
