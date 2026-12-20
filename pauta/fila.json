@@ -173,9 +173,10 @@
       "silo": "projetor",
       "tipo": "top",
       "keyword": "melhor projetor até 400 reais",
-      "status": "pronto",
+      "status": "publicado",
       "lote": "mapa-18/12",
-      "imagem_id": 438408
+      "imagem_id": 438408,
+      "publicadoEm": "2026-12-20"
     },
     {
       "slug": "projetor-hy320-e-bom",
