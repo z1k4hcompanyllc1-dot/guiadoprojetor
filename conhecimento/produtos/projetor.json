@@ -2,6 +2,7 @@
  {
   "nome": "Epson PowerLite E24",
   "specs": {
+   "Brilho (norma)": "3.600 lúmens em branco (a Epson mede o brilho pelas normas ISO 21118 / IDMS 15.4)",
    "Visor LCD": "0,55 polegadas (C2 fine)",
    "Resolução nativa": "XGA",
    "Relação de contraste": "Até 15.000: 1",
@@ -22,7 +23,9 @@
   "relatosEm": "2026-12-19",
   "origem": "loja",
   "lidoEm": "2026-12-19",
-  "oficialEm": "2026-12-20"
+  "oficialEm": "2026-12-20",
+  "fonteNorma": "https://epson.com.br/Para-empresas/Projetores/Projetores-de-Salas-de-Aula/Projetor-Port%C3%A1til-PowerLite-E24/p/V11HB51021",
+  "oficialTent": 1
  },
  {
   "nome": "Magcubic HY300",
@@ -68,7 +71,8 @@
   "relatosEm": "2026-12-19",
   "origem": "loja",
   "lidoEm": "2026-12-19",
-  "oficialEm": "2026-12-20"
+  "oficialEm": "2026-12-20",
+  "oficialTent": 1
  },
  {
   "nome": "Magcubic HY300 Ultra",
@@ -84,7 +88,8 @@
   "relatosEm": "2026-12-19",
   "origem": "loja",
   "lidoEm": "2026-12-19",
-  "oficialEm": "2026-12-20"
+  "oficialEm": "2026-12-20",
+  "oficialTent": 1
  },
  {
   "nome": "Wanbo Cube 2 Pro",
@@ -169,11 +174,14 @@
   "relatos": [],
   "relatosEm": "2026-12-19",
   "origem": "loja",
-  "lidoEm": "2026-12-19"
+  "lidoEm": "2026-12-19",
+  "oficialEm": "2026-12-20",
+  "oficialTent": 1
  },
  {
   "nome": "BenQ eh600 3500-Lumen",
   "specs": {
+   "Brilho (norma)": "3.400 lúmens ANSI",
    "Relação de Contraste Dinâmico 10.000": "1",
    "Correção Keystone Vertical": "40",
    "Vida útil esperada da lâmpada Brilho total": "5.000 horas",
@@ -183,11 +191,15 @@
   "relatos": [],
   "relatosEm": "2026-12-19",
   "origem": "loja",
-  "lidoEm": "2026-12-19"
+  "lidoEm": "2026-12-19",
+  "fonteNorma": "https://www.benq.com/en-us/projector/business/eh600.html",
+  "oficialEm": "2026-12-20",
+  "oficialTent": 1
  },
  {
   "nome": "Benq MW550",
   "specs": {
+   "Brilho (norma)": "3.600 lúmens ANSI",
    "Tecnologia DLP": "Imagens nítidas, sem o efeito de \"arco-íris\" e com cores vibrantes.",
    "Contraste Elevado": "Profundidade de imagem que destaca cada detalhe.",
    "Projetor BenQ MW550 WXGA 3600 Lumens DLP": "preço, histórico e melhor momento para comprar"
@@ -195,11 +207,15 @@
   "relatos": [],
   "relatosEm": "2026-12-19",
   "origem": "loja",
-  "lidoEm": "2026-12-19"
+  "lidoEm": "2026-12-19",
+  "fonteNorma": "https://www.benq.com/en-ap/business/projector/mw550/specifications.html",
+  "oficialEm": "2026-12-20",
+  "oficialTent": 1
  },
  {
   "nome": "BenQ MW560",
   "specs": {
+   "Brilho (norma)": "4.000 lúmens ANSI",
    "Resolução nativa": "WXGA (1280 800)",
    "Contraste": "20.000: 1",
    "LampSave": "até 15.000 horas",
@@ -209,11 +225,15 @@
   "relatos": [],
   "relatosEm": "2026-12-19",
   "origem": "loja",
-  "lidoEm": "2026-12-19"
+  "lidoEm": "2026-12-19",
+  "fonteNorma": "https://www.benq.com/en-us/projector/business/mw560.html",
+  "oficialEm": "2026-12-20",
+  "oficialTent": 1
  },
  {
   "nome": "Dangbei DBOX02 Pro",
   "specs": {
+   "Brilho (norma)": "2.000 lúmens ISO",
    "Voltagem": "127/220V",
    "Peso": "4 kg",
    "Com Bluetooth": "Sim",
@@ -229,7 +249,10 @@
   ],
   "relatosEm": "2026-12-19",
   "origem": "loja",
-  "lidoEm": "2026-12-19"
+  "lidoEm": "2026-12-19",
+  "fonteNorma": "https://us.dangbei.com/blogs/newsroom/bright-living-room-projector-setup-buying-guide",
+  "oficialEm": "2026-12-20",
+  "oficialTent": 1
  },
  {
   "nome": "Epson Portátil",
@@ -310,5 +333,34 @@
   "lidoEm": "2026-12-20",
   "fonteNorma": "https://www.benq.com/en-us/projector/home-projectors/th575/spec.html",
   "oficialEm": "2026-12-20"
+ },
+ {
+  "nome": "Optoma ZW521",
+  "specs": {
+   "Brilho (norma)": "6.000 lúmens ANSI",
+   "Short Throw Lens": "Big Picture, Small Footprint - enables large-screen projection from as close as 5 ft. away from the wall.",
+   "Native 4K UHD clarity": "True 4K resolution delivers lifelike clarity. Perfect for streaming movies, live sports, console gaming, and golf simulation.",
+   "Maintenance-free laser": "DuraCore laser technology eliminates lamp replacements entirely. Consistent brightness across the full 30,000-hour lifespan.",
+   "DuraCore Laser": "Delivers 3,600 lumens* and up to 30,000 hours of maintenance-free operation.",
+   "3,600 Lumens": "Bright, readable images for classrooms and meeting rooms",
+   "DuraCore Laser Light Source": "Up to 30,000 hours of lamp-free operation",
+   "Short Throw Lens (0.52": "1): A large image from a short distance, with fewer shadows",
+   "Laser reliability": "Optoma’s DuraCore laser light source offers up to 30,000 hours of operation, with no need for maintenance or lamp replacements.",
+   "30,000 Hour Laser Life": "DuraCore laser ensures reliability and low TCO",
+   "Ultra Short Throw": "Mount it close to the screen for shadow-free viewing.",
+   "Tighter throw for smaller sim rooms": "The 0.496: 1 throw ratio is tighter than typical short throw designs, letting you mount the projector closer to the screen",
+   "Zero-maintenance laser": "DuraCore laser technology delivers consistent brightness across 30,000 hours with no lamp replacements",
+   "Golf Sim Short Throw Lens": "Keeps the projector closer to the impact screen, reducing shadows and minimizing the risk of club and ball interference"
+  },
+  "url": "https://www.optomausa.com/products/projectors/home/laser1",
+  "relatos": [
+   "Optoma ZW521 DuraCore Laser Projector, engineered for heavy-duty 24/7 reliability. Phone / WhatsApp: +92 333 1006162 Office Line: +92 321 ..."
+  ],
+  "relatosEm": "2026-12-20",
+  "origem": "fabricante",
+  "lidoEm": "2026-12-20",
+  "fonteNorma": "https://www.optomausa.com/products/projectors/home/laser1",
+  "oficialEm": "2026-12-20",
+  "oficialTent": 1
  }
 ]
