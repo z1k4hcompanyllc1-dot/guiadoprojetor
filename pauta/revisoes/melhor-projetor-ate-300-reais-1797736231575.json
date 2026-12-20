@@ -1,0 +1,59 @@
+{
+ "slug": "melhor-projetor-ate-300-reais",
+ "keyword": "melhor projetor até 300 reais",
+ "status": "rascunho",
+ "nota": 78,
+ "motivo": "Há dados sem apoio no dossiê (310 g, ES5 usado, 'Wi-Fi 5 GHz', 'Foco manual simples'), um selo de sala clara para o Sony cuja ficha traz 2.000 ANSI mas tem relatos graves, tópicos de consenso ausentes e contradições internas (HY300 dado como 'seguro' apesar dos relatos).",
+ "erros": [
+  "ficha de Sony Vpl-es5 com número que não está na fonte: 2000",
+  "nota do revisor: 78 (Há dados sem apoio no dossiê (310 g, ES5 usado, 'Wi-Fi 5 GHz', 'Foco manual simples'), um selo de sala clara para o Sony cuja ficha traz 2.000 ANSI mas tem relatos graves, tópicos de consenso ausentes e contradições internas (HY300 dado como 'seguro' apesar dos relatos).)"
+ ],
+ "avisos": [],
+ "palavras": 2234,
+ "faixa": {
+  "primeiro": 2236,
+  "min": 2460,
+  "max": 3075
+ },
+ "produtos": 5,
+ "fontes": 0,
+ "links": 4,
+ "trocas": 12,
+ "custo_usd": 0.1175,
+ "creditos_google": 63,
+ "capa": true,
+ "gerado": "2026-12-20T03:10:31.572Z",
+ "plano": {
+  "leitor": "Casal ou pessoa sozinha montando um cinema em casa barato, com orçamento fixo de até R$ 300, que se confunde com anúncios de 4K e lúmens inflados",
+  "angulo": "Com R$ 300 não existe projetor bom de verdade: existe o menos pior. Mostramos o que os modelos Magcubic entregam de fato (720p nativo, ANSI quando a ficha traz), o que aparece de defeito nos relatos públicos e quando é melhor juntar dinheiro. Inclui o Sony VPL-ES5, da ficha com ANSI claro, como referência de brilho com norma.",
+  "ganhos": [
+   "Tabela promessa da ficha x queixa dos relatos para cada modelo",
+   "Conta de cabeça: por que 260 ANSI pede sala escura e o que 'aceita 4K' significa em um 720p",
+   "Roteiro da primeira semana para testar e acionar a garantia legal de 90 dias"
+  ],
+  "secoes": [
+   "Melhor projetor até R$ 300: a resposta direta",
+   "Comparativo dos melhores projetores até R$ 300",
+   "Os 5 melhores projetores até R$ 300, do que mais entrega ao que mais economiza",
+   "O que mais dá defeito nos projetores até R$ 300",
+   "Outros projetores até R$ 300 que valem a pena",
+   "Como escolher um projetor até R$ 300 sem se arrepender",
+   "Como escolhemos os projetores até R$ 300"
+  ],
+  "capa": "home projector living room"
+ },
+ "problemas": [
+  "310 g contradiz/sem apoio: ficha diz 0,31 kg; mochila e comparação com arroz inventadas",
+  "FAQ: 310 g fora do formato da ficha e afirmação sobre som sem apoio",
+  "FAQ chama de 'mais segura' um modelo com relatos de defeito; promessa exagerada",
+  "Sony: ficha não diz que o produto é usado nem que a faixa de R$ 300 cabe usado; 'modelo antigo', 'lâmpada' e 'peça mais cara' sem apoio",
+  "Sony: compreSe assume usado, sem apoio",
+  "Sony: fujaSe com 'usado' sem apoio",
+  "Sony: 'tecnologia de projetor de sala e escritório' sem apoio",
+  "Sony: afirma que dá para ver com luz, selo de sala clara e 'é projetor de lâmpada' sem apoio; sem tamanho de imagem",
+  "Sony: 'é projetor de lâmpada, sem sistema embutido' e 'horas da lâmpada' sem apoio",
+  "Pro+: 'Wi-Fi 5 GHz' no pros e 'Foco manual simples' no PRO sem apoio",
+  "Seção 'Outros projetores' afirma sem apoio que Full HD nativo com ANSI cabe com mais dinheiro e não traz 2 a 3 modelos do dossiê, contrariando o modelo",
+  "Afirmação sem apoio sobre Full HD e ANSI com mais orçamento"
+ ]
+}
