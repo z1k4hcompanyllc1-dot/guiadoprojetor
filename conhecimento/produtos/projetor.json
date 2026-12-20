@@ -72,7 +72,7 @@
   "origem": "loja",
   "lidoEm": "2026-12-19",
   "oficialEm": "2026-12-20",
-  "oficialTent": 1
+  "oficialTent": 2
  },
  {
   "nome": "Magcubic HY300 Ultra",
@@ -89,7 +89,7 @@
   "origem": "loja",
   "lidoEm": "2026-12-19",
   "oficialEm": "2026-12-20",
-  "oficialTent": 1
+  "oficialTent": 2
  },
  {
   "nome": "Wanbo Cube 2 Pro",
@@ -269,6 +269,7 @@
  {
   "nome": "Epson EpiqVision FH02",
   "specs": {
+   "Brilho (norma)": "3.000 lúmens em branco (a Epson mede o brilho pelas normas ISO 21118 / IDMS 15.4)",
    "Contraste": "até 35.000: 1",
    "Peso/Dimensões": "compacto e portátil",
    "Imagem em 3.000 lumens": "o que esperar",
@@ -282,7 +283,9 @@
   "relatosEm": "2026-12-20",
   "origem": "loja",
   "lidoEm": "2026-12-20",
-  "oficialEm": "2026-12-20"
+  "oficialEm": "2026-12-20",
+  "fonteNorma": "https://epson.com.br/Para-casa/Projetores/Streaming-Entertainment/Projetor-Port%C3%A1til-FH-02-com-Android-TV/p/V11HA85020",
+  "oficialTent": 1
  },
  {
   "nome": "BenQ TH671ST",
@@ -354,5 +357,70 @@
   "relatosEm": "2026-12-20",
   "origem": "fabricante",
   "lidoEm": "2026-12-20"
+ },
+ {
+  "nome": "Viewsonic Px701HD",
+  "specs": {
+   "Throw Distance": "1m~10.96m (100\"@3.32m)",
+   "Throw Ratio": "1.5-1.65",
+   "Brightness (Lumens)": "3,500 ANSI",
+   "Keystone": "Vertical (+/- 40°)",
+   "USB 2.0 Type A": "1",
+   "HDMI 1.4 (with HDCP 1.4)": "2"
+  },
+  "url": "https://www.viewsonic.com/us/px701hdh-1080p-home-theater-projector-with-3500-lumens-and-powered-usb.html",
+  "relatos": [
+   "Estou com um problema no meu projetor há alguns anos. Começou com um ponto branco, mas eles começaram a se espalhar."
+  ],
+  "relatosEm": "2026-12-20",
+  "origem": "fabricante",
+  "lidoEm": "2026-12-20",
+  "oficialEm": "2026-12-20",
+  "oficialTent": 1
+ },
+ {
+  "nome": "Optoma Zw340e",
+  "specs": {
+   "Resolução nativa": "WXGA (1280 x 800)",
+   "Rácio de contraste típico": "300 000: 1",
+   "Rácio de contraste dinâmico": "2 000 000: 1",
+   "Vida útil do laser": "Até 30 000 horas",
+   "Correção keystone": "Vertical +/-40°",
+   "Distância de projeção": "1 m a 10 m",
+   "Tamanho da imagem": "20 polegadas a 300 polegadas (0,51 m a 7,62 m)",
+   "Nível de ruído": "31 dB (mínimo) a 34 dB (máximo)",
+   "Peso": "3,0 kg"
+  },
+  "relatos": [
+   "The ZW340e is one of Optoma's most compact and hassle-free WXGA DuraCore laser projectors to date. requires minimal maintenance, and is mercury-free, Projector ...",
+   "The ZW340e is one of Optoma's most compact and hassle-free WXGA DuraCore laser projectors to date. Designed for maintenance-free continuous operation, offering ...",
+   "The ZW340e is one of Optoma's most compact and hassle-free WXGA DuraCore laser projectors to date. Designed for maintenance-free continuous operation, ...",
+   "Optoma ZW340e: 3600-lumen WXGA laser projector with 30000-hr DuraCore light source, 360° projection, and dual HDMI. Ideal for conference rooms."
+  ],
+  "relatosEm": "2026-12-20",
+  "origem": "loja",
+  "lidoEm": "2026-12-20",
+  "oficialEm": "2026-12-20",
+  "oficialTent": 1
+ },
+ {
+  "nome": "Sony Vpl-es5",
+  "specs": {
+   "2,000 Lumens (ANSI) 1": "Resolution",
+   "0.63\" 3LCD": "Color Processing",
+   "4.6' - 28.9' Calculate Throw Distance": "Image Size",
+   "33 dB": "Internal Speakers"
+  },
+  "relatos": [
+   "MOSTRANDO QUE O SONY VPL-ES5 COM DEFEITO",
+   "Então pessoal , meu projetor SONY VPL ES5 não liga , depois de 3 meses sem uso , ele tem 2 anos de uso pouco ligava ele poucas vezes, ele não da nenhum sinal de vida , totalmente \"morto\" , a lâmpada dele nunca deu problema, eu consegui abrir ele , foi uma complicação , o projetor cheio de travas , mas depois de um tempo e abri , dentro dele ta praticamente novo , nenhum ferrugem por ...",
+   "Bom dia! estou com problema em meu projetor vpl-es5, liga normal e depois de aprox. 2 minutos se desliga completamente, o que verifiqei é que o ci da fonte de s",
+   "• Correção de problemas de imagem, cor e som A Essencial Importância da Manutenção para a Longevidade do seu Projetor Sony VPL ES5 Investir na Manutenção de Projetor Sony VPL ES5, tanto preventiva quanto corretiva, é fundamental para garantir o desempenho consistente e prolongar a vida útil do seu equipamento."
+  ],
+  "relatosEm": "2026-12-20",
+  "origem": "loja",
+  "lidoEm": "2026-12-20",
+  "oficialEm": "2026-12-20",
+  "oficialTent": 1
  }
 ]
