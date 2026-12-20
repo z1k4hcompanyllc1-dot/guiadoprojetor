@@ -103,7 +103,9 @@
   "relatos": [],
   "relatosEm": "2026-12-19",
   "origem": "loja",
-  "lidoEm": "2026-12-19"
+  "lidoEm": "2026-12-19",
+  "oficialEm": "2026-12-20",
+  "oficialTent": 1
  },
  {
   "nome": "Epson EF-30",
@@ -129,7 +131,9 @@
   ],
   "relatosEm": "2026-12-19",
   "origem": "loja",
-  "lidoEm": "2026-12-19"
+  "lidoEm": "2026-12-19",
+  "oficialEm": "2026-12-20",
+  "oficialTent": 1
  },
  {
   "nome": "Optoma HD146X",
@@ -144,7 +148,9 @@
   "relatos": [],
   "relatosEm": "2026-12-19",
   "origem": "loja",
-  "lidoEm": "2026-12-19"
+  "lidoEm": "2026-12-19",
+  "oficialEm": "2026-12-20",
+  "oficialTent": 1
  },
  {
   "nome": "Magcubic HY350GT",
@@ -285,7 +291,7 @@
   "lidoEm": "2026-12-20",
   "oficialEm": "2026-12-20",
   "fonteNorma": "https://epson.com.br/Para-casa/Projetores/Streaming-Entertainment/Projetor-Port%C3%A1til-FH-02-com-Android-TV/p/V11HA85020",
-  "oficialTent": 1
+  "oficialTent": 2
  },
  {
   "nome": "BenQ TH671ST",
@@ -417,6 +423,22 @@
    "Bom dia! estou com problema em meu projetor vpl-es5, liga normal e depois de aprox. 2 minutos se desliga completamente, o que verifiqei é que o ci da fonte de s",
    "• Correção de problemas de imagem, cor e som A Essencial Importância da Manutenção para a Longevidade do seu Projetor Sony VPL ES5 Investir na Manutenção de Projetor Sony VPL ES5, tanto preventiva quanto corretiva, é fundamental para garantir o desempenho consistente e prolongar a vida útil do seu equipamento."
   ],
+  "relatosEm": "2026-12-20",
+  "origem": "loja",
+  "lidoEm": "2026-12-20",
+  "oficialEm": "2026-12-20",
+  "oficialTent": 1
+ },
+ {
+  "nome": "Wanbo X5 Pro",
+  "specs": {
+   "Resolução nativa": "1920 x 1080 (Full HD)",
+   "Relação de contraste": "3000: 1",
+   "Distância de projeção": "1,1 a 3,9 m",
+   "Nível de ruído": "≤26 dB",
+   "Peso": "2,68 kg"
+  },
+  "relatos": [],
   "relatosEm": "2026-12-20",
   "origem": "loja",
   "lidoEm": "2026-12-20",
