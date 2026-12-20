@@ -21,7 +21,8 @@
   ],
   "relatosEm": "2026-12-19",
   "origem": "loja",
-  "lidoEm": "2026-12-19"
+  "lidoEm": "2026-12-19",
+  "oficialEm": "2026-12-20"
  },
  {
   "nome": "Magcubic HY300",
@@ -46,7 +47,8 @@
   ],
   "relatosEm": "2026-12-19",
   "origem": "loja",
-  "lidoEm": "2026-12-19"
+  "lidoEm": "2026-12-19",
+  "oficialEm": "2026-12-20"
  },
  {
   "nome": "Magcubic HY300 Pro+",
@@ -65,7 +67,8 @@
   ],
   "relatosEm": "2026-12-19",
   "origem": "loja",
-  "lidoEm": "2026-12-19"
+  "lidoEm": "2026-12-19",
+  "oficialEm": "2026-12-20"
  },
  {
   "nome": "Magcubic HY300 Ultra",
@@ -80,7 +83,8 @@
   "relatos": [],
   "relatosEm": "2026-12-19",
   "origem": "loja",
-  "lidoEm": "2026-12-19"
+  "lidoEm": "2026-12-19",
+  "oficialEm": "2026-12-20"
  },
  {
   "nome": "Wanbo Cube 2 Pro",
@@ -242,5 +246,69 @@
   "relatosEm": "2026-12-19",
   "origem": "loja",
   "lidoEm": "2026-12-19"
+ },
+ {
+  "nome": "Epson EpiqVision FH02",
+  "specs": {
+   "Contraste": "até 35.000: 1",
+   "Peso/Dimensões": "compacto e portátil",
+   "Imagem em 3.000 lumens": "o que esperar",
+   "Smart e Bluetooth": "tudo junto, sem drama",
+   "Escutar sem fio por Bluetooth": "(fones ou soundbar)",
+   "Quem valoriza Bluetooth": "para áudio sem fio"
+  },
+  "relatos": [
+   "Comprei o projetor Projetor Smart Epson EpiqVision FH02 atraves da Amazon. Ao clicar em rastrear pedido é informado \"Inf... RespondidaHá 2 meses. 1 reação."
+  ],
+  "relatosEm": "2026-12-20",
+  "origem": "loja",
+  "lidoEm": "2026-12-20",
+  "oficialEm": "2026-12-20"
+ },
+ {
+  "nome": "BenQ TH671ST",
+  "specs": {
+   "Taxa de contraste (típica)": "10000: 1.",
+   "Correção keystone vertical (trapézio)": "-40 -40°.",
+   "Vida útil da fonte de luz (modo econômico)": "10.000 h.",
+   "Potência da lâmpada": "240 W.",
+   "Quantidade de lâmpadas": "1 lâmpada(s).",
+   "Intervalo de distância focal": "10.2 -12.24 mm.",
+   "Portas HDMI": "2.",
+   "USB 2.0": "1.",
+   "Versão HDMI": "1.4a.",
+   "Tipo de conector HDMI": "Tamanho completo.",
+   "Wifi": "Não.",
+   "Nível de ruído": "33 dB.",
+   "Nível de ruído (modo econômico)": "29 dB.",
+   "Peso": "2.7 kg.",
+   "Cartão de garantia": "Sim."
+  },
+  "relatos": [
+   "BenQ TH671ST projector review: Superb viewing for gaming and movies. The problem with buying cheap projectors from China."
+  ],
+  "relatosEm": "2026-12-20",
+  "origem": "loja",
+  "lidoEm": "2026-12-20",
+  "oficialEm": "2026-12-20"
+ },
+ {
+  "nome": "BenQ TH575",
+  "specs": {
+   "Brilho (norma)": "Brightness (ANSI lumens). 3800",
+   "Melhor soundbar 5.1": "Top 10 bem avaliados",
+   "Resolução nativa": "1920 x 1080 (Full HD)",
+   "Contraste": "10.000: 1",
+   "Vida útil da lâmpada": "Até 15.000 horas",
+   "Distância de projeção (informada)": "Distância mínima: 4,9 m; Distância máxima: 2,3 m (verificar manual técnico)",
+   "Peso": "2,5 kg",
+   "Garantia": "3 anos com o fabricante"
+  },
+  "relatos": [],
+  "relatosEm": "2026-12-20",
+  "origem": "loja",
+  "lidoEm": "2026-12-20",
+  "fonteNorma": "https://www.benq.com/en-us/projector/home-projectors/th575/spec.html",
+  "oficialEm": "2026-12-20"
  }
 ]
