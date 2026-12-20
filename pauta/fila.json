@@ -7,26 +7,23 @@
       "keyword": "melhor projetor",
       "status": "rascunho",
       "lote": "mapa-18/12",
-      "title": "Melhor Projetor 2026: 9 Modelos que Entregam o que Prometem",
-      "nota": 78,
-      "erros": [
-        "números que não estão no dossiê: 80 polegadas, 70 polegadas",
-        "nota do revisor: 78 (O artigo tem estrutura boa e trata bem a resolução nativa, mas traz dados sem apoio no dossiê (300.000:1, 3.600 lúmens do Optoma, 'Marca com assistência', consumo de HY300 Ultra), um selo de sala clara para produto sem fonte e mais de 2.900 palavras com repetição.)"
-      ],
-      "palavras": 3186,
+      "title": "Melhor projetor 2026: 9 modelos para casa, comparados",
+      "nota": 82,
+      "erros": [],
+      "palavras": 2738,
       "fontes": 0,
-      "custo_usd": 0.126,
-      "gerado": "2026-12-20T01:45:18.519Z",
+      "custo_usd": 0.0956,
+      "gerado": "2026-12-20T03:01:14.038Z",
       "h2s": [
-        "Os 9 melhores projetores para casa, escritório e sala de aula",
-        "O que mais dá defeito nos melhores projetores",
-        "Outros projetores que valem a pena considerar",
-        "Qual é a diferença entre datashow e projetor?",
-        "Como escolher o melhor projetor sem cair em promessa de anúncio",
-        "Como escolhemos os melhores projetores"
+        "Melhor projetor em 2026: as escolhas rápidas",
+        "Os 9 melhores projetores para casa em 2026",
+        "O que mais dá defeito nos melhores projetores de 2026",
+        "Outros projetores que valem a pena em 2026",
+        "Como escolher o melhor projetor para casa sem cair em anúncio",
+        "Como escolhemos os melhores projetores de 2026"
       ],
       "modelo": "claude-sonnet-5-5",
-      "imagem_id": 5069314
+      "imagem_id": 7023604
     },
     {
       "slug": "projetor-epson-e-bom",
