@@ -9,10 +9,15 @@ export function getStaticPaths() {
 const silo = Astro.params.silo as SiloId;
 const s = SILOS[silo];
 const arts = (await publicados()).filter((a) => a.data.silo === silo);
+const teto = (a: any) => +(((a.data.keyword || a.data.title || '').toLowerCase().match(/at[eé] r?\$? ?(\d[\d.]*)/) || [])[1] || '0').replace(/\./g, '');
+const faixas = arts.filter((a) => a.data.tipo === 'top' && teto(a) > 0).sort((a, b) => teto(a) - teto(b));
 const grupos = [
   ['top', 'Os melhores'], ['vs', 'Comparativos'], ['review', 'Reviews'], ['guia', 'Guias e dicas'],
 ] as const;
-const schema = [{
+const schema: any[] = [{
+  '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${s.nome}: melhores modelos, reviews e guias`, url: `${SITE.url}/${silo}/`,
+  mainEntity: { '@type': 'ItemList', itemListElement: arts.slice(0, 50).map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE.url}/${silo}/${a.id.split('/').pop()}/`, name: a.data.title })) },
+}, {
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Início', item: SITE.url + '/' },
@@ -28,8 +33,15 @@ const schema = [{
     <p class="muted" style="max-width:60ch;font-size:1.1rem">{s.desc}</p>
     <div class="grid" style="margin:18px 0">{FERRAMENTAS.slice(0, silo === 'duvidas' || silo === 'tela' ? 4 : 2).map((f) => <a class="card ferr" href={f.href}><span class="ic" aria-hidden="true">{f.icone}</span><h3>{f.titulo}</h3><p>{f.desc}</p></a>)}</div>
     {arts.length === 0 && <p class="muted">Os primeiros guias desta categoria estão chegando.</p>}
+    {faixas.length > 1 && (
+      <>
+        <div class="section-title"><h2>{s.nome} por faixa de preço</h2></div>
+        <p class="muted">Do mais barato ao mais caro: escolha o teto do seu orçamento.</p>
+        <div class="grid">{faixas.map((e) => <CardArtigo e={e} />)}</div>
+      </>
+    )}
     {grupos.map(([tipo, nome]) => {
-      const lista = arts.filter((a) => a.data.tipo === tipo);
+      const lista = arts.filter((a) => a.data.tipo === tipo && !(tipo === 'top' && faixas.length > 1 && faixas.includes(a)));
       return lista.length > 0 && (
         <>
           <div class="section-title"><h2>{nome}</h2></div>

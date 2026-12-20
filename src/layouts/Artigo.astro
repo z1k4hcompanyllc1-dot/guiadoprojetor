@@ -80,6 +80,13 @@ if (d.faq.length) schema.push({
           {d.faq.map((f) => (<><h3>{f.q}</h3><p>{f.a}</p></>))}
         </section>
       )}
+      <section class="prose historico">
+        <h2 id="historico">Histórico de atualizações</h2>
+        <ul>
+          {[...d.historico].sort((x, y) => +y.data - +x.data).map((h) => <li><time datetime={h.data.toISOString()}>{fmt(h.data)}</time>: {h.texto}</li>)}
+          <li><time datetime={d.pubDate.toISOString()}>{fmt(d.pubDate)}</time>: publicação do guia.</li>
+        </ul>
+      </section>
       {Astro.props.relacionados?.length > 0 && (
         <nav class="prose leia-tambem" aria-label="Leia também">
           <h2>Leia também</h2>

@@ -15,6 +15,7 @@ const artigos = defineCollection({
       autor: z.string().default('felipe'),
       pubDate: z.coerce.date(),
       updated: z.coerce.date().optional(),
+      historico: z.array(z.object({ data: z.coerce.date(), texto: z.string() })).default([]),
       hero: image().optional(),
       heroAlt: z.string().optional(),
       heroCredito: z.string().optional(),
