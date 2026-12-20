@@ -1,0 +1,58 @@
+{
+ "slug": "melhor-projetor",
+ "keyword": "melhor projetor",
+ "status": "rascunho",
+ "nota": 82,
+ "motivo": "Estrutura boa e honesta com os dados ausentes, mas há números e fatos sem apoio no dossiê (preço, 'Android TV' do FH02 vs. ficha, Optoma 3.600, 'Ventoinha 23 dB', tamanho em polegadas, notas fora da ordem), selo de sala clara sem norma e poucos links internos.",
+ "erros": [],
+ "avisos": [
+  "duas frases seguidas começam igual: \"- melhor para quem\"",
+  "poucos links internos"
+ ],
+ "palavras": 2738,
+ "faixa": {
+  "primeiro": 1834,
+  "min": 2017,
+  "max": 2521
+ },
+ "produtos": 9,
+ "fontes": 0,
+ "links": 0,
+ "trocas": 13,
+ "custo_usd": 0.0956,
+ "creditos_google": 48,
+ "capa": true,
+ "gerado": "2026-12-20T03:01:14.038Z",
+ "plano": {
+  "leitor": "Casal ou pessoa sozinha montando um cinema em casa barato, que se confunde com anúncios de 4K e lúmens inflados e quer saber qual projetor escolher e o que esperar de cada um",
+  "angulo": "Separar o que o anúncio promete do que a ficha entrega: os projetores baratos populares (Magcubic) contra os que têm brilho com norma (Epson, Optoma), com mapa de defeitos e a decisão por tipo de sala",
+  "ganhos": [
+   "Tabela de defeitos com promessa da ficha x queixa pública",
+   "Regra de decisão por sala (escura, meia-luz, clara) ligada à norma de brilho",
+   "Explicação de 720p nativo que aceita 1080p/4K"
+  ],
+  "secoes": [
+   "Melhor projetor em 2026: as escolhas rápidas",
+   "Os 9 melhores projetores para casa em 2026",
+   "O que mais dá defeito nos melhores projetores de 2026",
+   "Outros projetores que valem a pena em 2026",
+   "Como escolher o melhor projetor para casa sem cair em anúncio"
+  ],
+  "capa": "home cinema projector"
+ },
+ "problemas": [
+  "Preço de produto escrito no texto",
+  "FAQ promete sala clara para Optoma sem norma na ficha",
+  "Selo/resumo do Optoma repete lúmens de anúncio sem norma como atributo",
+  "Lúmens de anúncio do Optoma repetidos; sem apoio no dossiê",
+  "Tamanho em polegadas sem apoio na ficha (HY300 Ultra)",
+  "Tamanho em polegadas sem apoio como medida; mandar para calculadora",
+  "Vida de lâmpada 'ao contrário de LED' e Ultra: 'lâmpada' sem apoio de comparação; HY300 'único com ANSI' é afirmação não verificável",
+  "Resumo do HY300 Pro+ promete Wi-Fi 5 GHz como 'Wi-Fi 5'; ficha diz dual band",
+  "Generalização sem apoio sobre Android e Netflix",
+  "Notas fora da ordem: X5 Pro (7,1) abaixo do Cube 2 Pro mas ficha com mais contraste/silêncio; HY300 Pro+ (6,3) à frente do Optoma sem ficha de brilho; e HY300 Ultra tem 'melhor para' sem apoio",
+  "Poucos links internos: adicionar tabela e detector no trecho de FH02",
+  "'ou seja' como tique e frase confusa",
+  "Afirmação de 'ficha de 4.000 horas dá anos' sem apoio de uso"
+ ]
+}
