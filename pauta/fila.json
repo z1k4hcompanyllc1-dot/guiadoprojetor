@@ -29,758 +29,6 @@
       "imagem_id": 5069314
     },
     {
-      "slug": "melhor-projetor-custo-beneficio",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor custo benefício",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "projetor-bom-e-barato",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "projetor bom e barato",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-ate-300-reais",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor até 300 reais",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-ate-400-reais",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor até 400 reais",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-ate-500-reais",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor até 500 reais",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-ate-600-reais",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor até 600 reais",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-ate-800-reais",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor até 800 reais",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-ate-1000-reais",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor até 1000 reais",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-ate-1500-reais",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor até 1500 reais",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-ate-2000-reais",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor até 2000 reais",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-ate-3000-reais",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor até 3000 reais",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-4k",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor 4k",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "projetor-4k-ate-1000-reais",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "projetor 4k até 1000 reais",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-para-ambientes-claros",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor para ambientes claros",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-para-assistir-de-dia",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor para assistir de dia",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-para-quarto",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor para quarto",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-para-substituir-tv",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor para substituir tv",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-para-assistir-futebol",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor para assistir futebol",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-para-xbox",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor para xbox",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-para-ps5",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor para ps5",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-para-jogos",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor para jogos",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-portatil",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor portátil",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-android",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor android",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-com-netflix-oficial",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor com netflix oficial",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-com-google-tv",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor com google tv",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-a-laser",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor a laser",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-de-curta-distancia",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor de curta distância",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-ultra-curta-distancia",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor ultra curta distância",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-para-area-externa",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor para área externa",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-full-hd-nativo",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor full hd nativo",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-epson",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor epson",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-xiaomi",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor xiaomi",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-para-home-theater",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor para home theater",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-para-dar-aula",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor para dar aula",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-para-igreja",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor para igreja",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-para-empresa",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor para empresa",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-com-bluetooth",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor com bluetooth",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-com-som-bom",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor com som bom",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-silencioso",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor silencioso",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-mini-projetor",
-      "silo": "mini-projetor",
-      "tipo": "top",
-      "keyword": "melhor mini projetor",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "mini-projetor-bom-e-barato",
-      "silo": "mini-projetor",
-      "tipo": "top",
-      "keyword": "mini projetor bom e barato",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-mini-projetor-4k",
-      "silo": "mini-projetor",
-      "tipo": "top",
-      "keyword": "melhor mini projetor 4k",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-mini-projetor-para-celular",
-      "silo": "mini-projetor",
-      "tipo": "top",
-      "keyword": "melhor mini projetor para celular",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-mini-projetor-android",
-      "silo": "mini-projetor",
-      "tipo": "top",
-      "keyword": "melhor mini projetor android",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "mini-projetor-com-bateria",
-      "silo": "mini-projetor",
-      "tipo": "top",
-      "keyword": "mini projetor com bateria",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-mini-projetor-para-quarto",
-      "silo": "mini-projetor",
-      "tipo": "top",
-      "keyword": "melhor mini projetor para quarto",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "projetor-hy300-e-bom",
-      "silo": "mini-projetor",
-      "tipo": "review",
-      "keyword": "projetor hy300 é bom",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "projetor-hy320-e-bom",
-      "silo": "mini-projetor",
-      "tipo": "review",
-      "keyword": "projetor hy320 é bom",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "projetor-hy300-pro",
-      "silo": "mini-projetor",
-      "tipo": "review",
-      "keyword": "projetor hy300 pro",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "projetor-hy350",
-      "silo": "mini-projetor",
-      "tipo": "review",
-      "keyword": "projetor hy350",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "projetor-a10-android-tv",
-      "silo": "mini-projetor",
-      "tipo": "review",
-      "keyword": "projetor a10 android tv",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "samsung-freestyle-2-vale-a-pena",
-      "silo": "mini-projetor",
-      "tipo": "review",
-      "keyword": "samsung freestyle 2 vale a pena",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "xgimi-mogo-2-pro-vale-a-pena",
-      "silo": "mini-projetor",
-      "tipo": "review",
-      "keyword": "xgimi mogo 2 pro vale a pena",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "nebula-capsule-3-laser",
-      "silo": "mini-projetor",
-      "tipo": "review",
-      "keyword": "nebula capsule 3 laser",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "xgimi-halo-plus-vale-a-pena",
-      "silo": "mini-projetor",
-      "tipo": "review",
-      "keyword": "xgimi halo plus vale a pena",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "mini-projetor-aoc-e-bom",
-      "silo": "mini-projetor",
-      "tipo": "review",
-      "keyword": "mini projetor aoc é bom",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "projetor-magcubic-e-bom",
-      "silo": "mini-projetor",
-      "tipo": "review",
-      "keyword": "projetor magcubic é bom",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "wanbo-t2-max-vale-a-pena",
-      "silo": "mini-projetor",
-      "tipo": "review",
-      "keyword": "wanbo t2 max vale a pena",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "dangbei-atom-vale-a-pena",
-      "silo": "mini-projetor",
-      "tipo": "review",
-      "keyword": "dangbei atom vale a pena",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "epson-home-cinema-2350-vale-a-pena",
-      "silo": "projetor",
-      "tipo": "review",
-      "keyword": "epson home cinema 2350 vale a pena",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "benq-tk700sti-vale-a-pena",
-      "silo": "projetor",
-      "tipo": "review",
-      "keyword": "benq tk700sti vale a pena",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "lg-cinebeam-hu70ls-vale-a-pena",
-      "silo": "projetor",
-      "tipo": "review",
-      "keyword": "lg cinebeam hu70ls vale a pena",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "epson-powerlite-e20-e-bom",
-      "silo": "projetor",
-      "tipo": "review",
-      "keyword": "epson powerlite e20 é bom",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "epson-epiqvision-mini-ef12",
-      "silo": "projetor",
-      "tipo": "review",
-      "keyword": "epson epiqvision mini ef12",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "nebula-mars-3-air",
-      "silo": "projetor",
-      "tipo": "review",
-      "keyword": "nebula mars 3 air",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "wanbo-x5-pro-vale-a-pena",
-      "silo": "projetor",
-      "tipo": "review",
-      "keyword": "wanbo x5 pro vale a pena",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "xgimi-horizon-s-pro",
-      "silo": "projetor",
-      "tipo": "review",
-      "keyword": "xgimi horizon s pro",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "benq-w1800-vale-a-pena",
-      "silo": "projetor",
-      "tipo": "review",
-      "keyword": "benq w1800 vale a pena",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "lg-cinebeam-pf50ks",
-      "silo": "projetor",
-      "tipo": "review",
-      "keyword": "lg cinebeam pf50ks",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "hy300-vs-hy320",
-      "silo": "comparativo",
-      "tipo": "vs",
-      "keyword": "hy300 vs hy320",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "hy300-vs-hy300-pro",
-      "silo": "comparativo",
-      "tipo": "vs",
-      "keyword": "hy300 vs hy300 pro",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "hy320-vs-hy350",
-      "silo": "comparativo",
-      "tipo": "vs",
-      "keyword": "hy320 vs hy350",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "hy320-vs-a10",
-      "silo": "comparativo",
-      "tipo": "vs",
-      "keyword": "hy320 vs a10",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "hy300-vs-samsung-freestyle",
-      "silo": "comparativo",
-      "tipo": "vs",
-      "keyword": "hy300 vs samsung freestyle",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "hy320-vs-hy320-mini",
-      "silo": "comparativo",
-      "tipo": "vs",
-      "keyword": "hy320 vs hy320 mini",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "hy300-vs-hy310",
-      "silo": "comparativo",
-      "tipo": "vs",
-      "keyword": "hy300 vs hy310",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "hy320-vs-bettdow-ac1066",
-      "silo": "comparativo",
-      "tipo": "vs",
-      "keyword": "hy320 vs bettdow ac1066",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "hy320-vs-hy400",
-      "silo": "comparativo",
-      "tipo": "vs",
-      "keyword": "hy320 vs hy400",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "projetor-ou-tv",
-      "silo": "comparativo",
-      "tipo": "vs",
-      "keyword": "projetor ou tv",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "projetor-ou-tv-no-quarto",
-      "silo": "comparativo",
-      "tipo": "vs",
-      "keyword": "projetor ou tv no quarto",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "projetor-ou-tv-qual-gasta-mais-energia",
-      "silo": "comparativo",
-      "tipo": "vs",
-      "keyword": "projetor ou tv qual gasta mais energia",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "projetor-laser-ou-led",
-      "silo": "comparativo",
-      "tipo": "vs",
-      "keyword": "projetor laser ou led",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "projetor-lcd-ou-dlp",
-      "silo": "comparativo",
-      "tipo": "vs",
-      "keyword": "projetor lcd ou dlp",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "benq-ou-epson",
-      "silo": "comparativo",
-      "tipo": "vs",
-      "keyword": "benq ou epson",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "samsung-freestyle-vs-xgimi-mogo-2-pro",
-      "silo": "comparativo",
-      "tipo": "vs",
-      "keyword": "samsung freestyle vs xgimi mogo 2 pro",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "epson-home-cinema-2350-vs-benq-tk700sti",
-      "silo": "comparativo",
-      "tipo": "vs",
-      "keyword": "epson home cinema 2350 vs benq tk700sti",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "xgimi-halo-plus-vs-nebula-mars-3-air",
-      "silo": "comparativo",
-      "tipo": "vs",
-      "keyword": "xgimi halo plus vs nebula mars 3 air",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "projetor-4k-nativo-ou-pixel-shift",
-      "silo": "comparativo",
-      "tipo": "vs",
-      "keyword": "projetor 4k nativo ou pixel shift",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "projetor-ou-data-show",
-      "silo": "comparativo",
-      "tipo": "vs",
-      "keyword": "projetor ou data show",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "tela-ou-parede-para-projetor",
-      "silo": "comparativo",
-      "tipo": "vs",
-      "keyword": "tela ou parede para projetor",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "projetor-full-hd-ou-4k",
-      "silo": "comparativo",
-      "tipo": "vs",
-      "keyword": "projetor full hd ou 4k",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "mini-projetor-ou-projetor-de-sala",
-      "silo": "comparativo",
-      "tipo": "vs",
-      "keyword": "mini projetor ou projetor de sala",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "hy320-vs-vevshao-a12",
-      "silo": "comparativo",
-      "tipo": "vs",
-      "keyword": "hy320 vs vevshao a12",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "lg-hu70ls-vs-epson-2350",
-      "silo": "comparativo",
-      "tipo": "vs",
-      "keyword": "lg hu70ls vs epson 2350",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
       "slug": "projetor-epson-e-bom",
       "silo": "marcas",
       "tipo": "guia",
@@ -792,6 +40,14 @@
         "projetor epson é bom suporte oficial epson OR samsung OR lg OR benq",
         "projetor epson é bom site:.br"
       ]
+    },
+    {
+      "slug": "melhor-projetor-custo-beneficio",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor custo benefício",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-benq-e-bom",
@@ -807,6 +63,14 @@
       ]
     },
     {
+      "slug": "hy300-vs-hy320",
+      "silo": "comparativo",
+      "tipo": "vs",
+      "keyword": "hy300 vs hy320",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-lg-e-bom",
       "silo": "marcas",
       "tipo": "guia",
@@ -818,6 +82,22 @@
         "projetor lg é bom suporte oficial epson OR samsung OR lg OR benq",
         "projetor lg é bom site:.br"
       ]
+    },
+    {
+      "slug": "projetor-bom-e-barato",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "projetor bom e barato",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
+      "slug": "projetor-hy300-e-bom",
+      "silo": "mini-projetor",
+      "tipo": "review",
+      "keyword": "projetor hy300 é bom",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-samsung-e-bom",
@@ -833,6 +113,14 @@
       ]
     },
     {
+      "slug": "melhor-projetor-ate-300-reais",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor até 300 reais",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-xgimi-e-bom",
       "silo": "marcas",
       "tipo": "guia",
@@ -844,6 +132,14 @@
         "projetor xgimi é bom suporte oficial epson OR samsung OR lg OR benq",
         "projetor xgimi é bom site:.br"
       ]
+    },
+    {
+      "slug": "hy300-vs-hy300-pro",
+      "silo": "comparativo",
+      "tipo": "vs",
+      "keyword": "hy300 vs hy300 pro",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-xiaomi-e-bom",
@@ -859,6 +155,22 @@
       ]
     },
     {
+      "slug": "melhor-projetor-ate-400-reais",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor até 400 reais",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
+      "slug": "projetor-hy320-e-bom",
+      "silo": "mini-projetor",
+      "tipo": "review",
+      "keyword": "projetor hy320 é bom",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-anker-nebula-e-bom",
       "silo": "marcas",
       "tipo": "guia",
@@ -870,6 +182,14 @@
         "projetor anker nebula é bom suporte oficial epson OR samsung OR lg OR benq",
         "projetor anker nebula é bom site:.br"
       ]
+    },
+    {
+      "slug": "melhor-projetor-ate-500-reais",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor até 500 reais",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-wanbo-e-bom",
@@ -885,6 +205,14 @@
       ]
     },
     {
+      "slug": "hy320-vs-hy350",
+      "silo": "comparativo",
+      "tipo": "vs",
+      "keyword": "hy320 vs hy350",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-magcubic-e-de-qual-marca",
       "silo": "marcas",
       "tipo": "guia",
@@ -896,6 +224,22 @@
         "projetor magcubic é de qual marca suporte oficial epson OR samsung OR lg OR benq",
         "projetor magcubic é de qual marca site:.br"
       ]
+    },
+    {
+      "slug": "melhor-projetor-ate-600-reais",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor até 600 reais",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
+      "slug": "projetor-hy300-pro",
+      "silo": "mini-projetor",
+      "tipo": "review",
+      "keyword": "projetor hy300 pro",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-aoc-e-bom",
@@ -911,6 +255,14 @@
       ]
     },
     {
+      "slug": "melhor-projetor-ate-800-reais",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor até 800 reais",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-acer-e-bom",
       "silo": "marcas",
       "tipo": "guia",
@@ -922,6 +274,14 @@
         "projetor acer é bom suporte oficial epson OR samsung OR lg OR benq",
         "projetor acer é bom site:.br"
       ]
+    },
+    {
+      "slug": "hy320-vs-a10",
+      "silo": "comparativo",
+      "tipo": "vs",
+      "keyword": "hy320 vs a10",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-optoma-e-bom",
@@ -937,6 +297,22 @@
       ]
     },
     {
+      "slug": "melhor-projetor-ate-1000-reais",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor até 1000 reais",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
+      "slug": "projetor-hy350",
+      "silo": "mini-projetor",
+      "tipo": "review",
+      "keyword": "projetor hy350",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-dangbei-e-bom",
       "silo": "marcas",
       "tipo": "guia",
@@ -948,6 +324,14 @@
         "projetor dangbei é bom suporte oficial epson OR samsung OR lg OR benq",
         "projetor dangbei é bom site:.br"
       ]
+    },
+    {
+      "slug": "melhor-projetor-ate-1500-reais",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor até 1500 reais",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "qual-a-melhor-marca-de-projetor",
@@ -963,6 +347,14 @@
       ]
     },
     {
+      "slug": "hy300-vs-samsung-freestyle",
+      "silo": "comparativo",
+      "tipo": "vs",
+      "keyword": "hy300 vs samsung freestyle",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-everycom-e-bom",
       "silo": "marcas",
       "tipo": "guia",
@@ -974,6 +366,22 @@
         "projetor everycom é bom suporte oficial epson OR samsung OR lg OR benq",
         "projetor everycom é bom site:.br"
       ]
+    },
+    {
+      "slug": "melhor-projetor-ate-2000-reais",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor até 2000 reais",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
+      "slug": "projetor-a10-android-tv",
+      "silo": "mini-projetor",
+      "tipo": "review",
+      "keyword": "projetor a10 android tv",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-viewsonic-e-bom",
@@ -989,6 +397,14 @@
       ]
     },
     {
+      "slug": "melhor-projetor-ate-3000-reais",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor até 3000 reais",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "como-conectar-projetor-no-celular",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1000,6 +416,14 @@
         "como conectar projetor no celular suporte oficial epson OR samsung OR lg OR benq",
         "como conectar projetor no celular site:.br"
       ]
+    },
+    {
+      "slug": "hy320-vs-hy320-mini",
+      "silo": "comparativo",
+      "tipo": "vs",
+      "keyword": "hy320 vs hy320 mini",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "como-espelhar-celular-no-projetor",
@@ -1015,6 +439,22 @@
       ]
     },
     {
+      "slug": "melhor-projetor-4k",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor 4k",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
+      "slug": "samsung-freestyle-2-vale-a-pena",
+      "silo": "mini-projetor",
+      "tipo": "review",
+      "keyword": "samsung freestyle 2 vale a pena",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "como-conectar-iphone-no-projetor",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1026,6 +466,14 @@
         "como conectar iphone no projetor suporte oficial epson OR samsung OR lg OR benq",
         "como conectar iphone no projetor site:.br"
       ]
+    },
+    {
+      "slug": "projetor-4k-ate-1000-reais",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "projetor 4k até 1000 reais",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-hy300-como-conectar-no-celular",
@@ -1041,6 +489,14 @@
       ]
     },
     {
+      "slug": "hy300-vs-hy310",
+      "silo": "comparativo",
+      "tipo": "vs",
+      "keyword": "hy300 vs hy310",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "como-conectar-projetor-no-notebook",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1052,6 +508,22 @@
         "como conectar projetor no notebook suporte oficial epson OR samsung OR lg OR benq",
         "como conectar projetor no notebook site:.br"
       ]
+    },
+    {
+      "slug": "melhor-projetor-para-ambientes-claros",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor para ambientes claros",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
+      "slug": "xgimi-mogo-2-pro-vale-a-pena",
+      "silo": "mini-projetor",
+      "tipo": "review",
+      "keyword": "xgimi mogo 2 pro vale a pena",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "como-conectar-xbox-no-projetor",
@@ -1067,6 +539,14 @@
       ]
     },
     {
+      "slug": "melhor-projetor-para-assistir-de-dia",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor para assistir de dia",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "como-conectar-ps5-no-projetor",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1078,6 +558,14 @@
         "como conectar ps5 no projetor suporte oficial epson OR samsung OR lg OR benq",
         "como conectar ps5 no projetor site:.br"
       ]
+    },
+    {
+      "slug": "hy320-vs-bettdow-ac1066",
+      "silo": "comparativo",
+      "tipo": "vs",
+      "keyword": "hy320 vs bettdow ac1066",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "como-conectar-caixa-de-som-no-projetor",
@@ -1093,6 +581,22 @@
       ]
     },
     {
+      "slug": "melhor-projetor-para-quarto",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor para quarto",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
+      "slug": "nebula-capsule-3-laser",
+      "silo": "mini-projetor",
+      "tipo": "review",
+      "keyword": "nebula capsule 3 laser",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-tem-bluetooth",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1104,6 +608,14 @@
         "projetor tem bluetooth suporte oficial epson OR samsung OR lg OR benq",
         "projetor tem bluetooth site:.br"
       ]
+    },
+    {
+      "slug": "melhor-projetor-para-substituir-tv",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor para substituir tv",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "o-que-e-lumens-ansi",
@@ -1119,6 +631,14 @@
       ]
     },
     {
+      "slug": "hy320-vs-hy400",
+      "silo": "comparativo",
+      "tipo": "vs",
+      "keyword": "hy320 vs hy400",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "lumens-ansi-e-lumens-led-diferenca",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1130,6 +650,22 @@
         "lúmens ansi e lúmens led diferença suporte oficial epson OR samsung OR lg OR benq",
         "lúmens ansi e lúmens led diferença site:.br"
       ]
+    },
+    {
+      "slug": "melhor-projetor-para-assistir-futebol",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor para assistir futebol",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
+      "slug": "xgimi-halo-plus-vale-a-pena",
+      "silo": "mini-projetor",
+      "tipo": "review",
+      "keyword": "xgimi halo plus vale a pena",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "quantos-lumens-precisa-um-projetor",
@@ -1145,6 +681,14 @@
       ]
     },
     {
+      "slug": "melhor-projetor-para-xbox",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor para xbox",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "quantos-lumens-para-assistir-de-dia",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1156,6 +700,14 @@
         "quantos lúmens para assistir de dia suporte oficial epson OR samsung OR lg OR benq",
         "quantos lúmens para assistir de dia site:.br"
       ]
+    },
+    {
+      "slug": "projetor-ou-tv",
+      "silo": "comparativo",
+      "tipo": "vs",
+      "keyword": "projetor ou tv",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "o-que-e-4k-nativo-em-projetor",
@@ -1171,6 +723,22 @@
       ]
     },
     {
+      "slug": "melhor-projetor-para-ps5",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor para ps5",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
+      "slug": "mini-projetor-aoc-e-bom",
+      "silo": "mini-projetor",
+      "tipo": "review",
+      "keyword": "mini projetor aoc é bom",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-4k-suportado-e-4k-de-verdade",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1182,6 +750,14 @@
         "projetor 4k suportado é 4k de verdade suporte oficial epson OR samsung OR lg OR benq",
         "projetor 4k suportado é 4k de verdade site:.br"
       ]
+    },
+    {
+      "slug": "melhor-projetor-para-jogos",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor para jogos",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "o-que-e-pixel-shift",
@@ -1197,6 +773,14 @@
       ]
     },
     {
+      "slug": "projetor-ou-tv-no-quarto",
+      "silo": "comparativo",
+      "tipo": "vs",
+      "keyword": "projetor ou tv no quarto",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "o-que-e-razao-de-projecao",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1208,6 +792,22 @@
         "o que é razão de projeção suporte oficial epson OR samsung OR lg OR benq",
         "o que é razão de projeção site:.br"
       ]
+    },
+    {
+      "slug": "melhor-projetor-portatil",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor portátil",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
+      "slug": "projetor-magcubic-e-bom",
+      "silo": "mini-projetor",
+      "tipo": "review",
+      "keyword": "projetor magcubic é bom",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "resolucao-nativa-de-projetor",
@@ -1223,6 +823,14 @@
       ]
     },
     {
+      "slug": "melhor-projetor-android",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor android",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "contraste-de-projetor-o-que-significa",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1234,6 +842,14 @@
         "contraste de projetor o que significa suporte oficial epson OR samsung OR lg OR benq",
         "contraste de projetor o que significa site:.br"
       ]
+    },
+    {
+      "slug": "projetor-ou-tv-qual-gasta-mais-energia",
+      "silo": "comparativo",
+      "tipo": "vs",
+      "keyword": "projetor ou tv qual gasta mais energia",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "keystone-e-correcao-de-imagem-do-projetor",
@@ -1249,6 +865,22 @@
       ]
     },
     {
+      "slug": "melhor-projetor-com-netflix-oficial",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor com netflix oficial",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
+      "slug": "wanbo-t2-max-vale-a-pena",
+      "silo": "mini-projetor",
+      "tipo": "review",
+      "keyword": "wanbo t2 max vale a pena",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-hy300-e-4k",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1260,6 +892,14 @@
         "projetor hy300 é 4k suporte oficial epson OR samsung OR lg OR benq",
         "projetor hy300 é 4k site:.br"
       ]
+    },
+    {
+      "slug": "melhor-projetor-com-google-tv",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor com google tv",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "quantos-lumens-tem-o-hy300",
@@ -1275,6 +915,14 @@
       ]
     },
     {
+      "slug": "projetor-laser-ou-led",
+      "silo": "comparativo",
+      "tipo": "vs",
+      "keyword": "projetor laser ou led",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "quantos-lumens-tem-o-hy320",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1286,6 +934,22 @@
         "quantos lúmens tem o hy320 suporte oficial epson OR samsung OR lg OR benq",
         "quantos lúmens tem o hy320 site:.br"
       ]
+    },
+    {
+      "slug": "melhor-projetor-a-laser",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor a laser",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
+      "slug": "dangbei-atom-vale-a-pena",
+      "silo": "mini-projetor",
+      "tipo": "review",
+      "keyword": "dangbei atom vale a pena",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "distancia-do-projetor-para-100-polegadas",
@@ -1301,6 +965,14 @@
       ]
     },
     {
+      "slug": "melhor-projetor-de-curta-distancia",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor de curta distância",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "qual-distancia-do-projetor-para-a-parede",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1312,6 +984,14 @@
         "qual distância do projetor para a parede suporte oficial epson OR samsung OR lg OR benq",
         "qual distância do projetor para a parede site:.br"
       ]
+    },
+    {
+      "slug": "projetor-lcd-ou-dlp",
+      "silo": "comparativo",
+      "tipo": "vs",
+      "keyword": "projetor lcd ou dlp",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "tamanho-de-tela-ideal-para-projetor",
@@ -1327,6 +1007,22 @@
       ]
     },
     {
+      "slug": "melhor-projetor-ultra-curta-distancia",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor ultra curta distância",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
+      "slug": "epson-home-cinema-2350-vale-a-pena",
+      "silo": "projetor",
+      "tipo": "review",
+      "keyword": "epson home cinema 2350 vale a pena",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-precisa-de-tela",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1338,6 +1034,14 @@
         "projetor precisa de tela suporte oficial epson OR samsung OR lg OR benq",
         "projetor precisa de tela site:.br"
       ]
+    },
+    {
+      "slug": "melhor-projetor-para-area-externa",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor para área externa",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-em-parede-branca-funciona",
@@ -1353,6 +1057,14 @@
       ]
     },
     {
+      "slug": "benq-ou-epson",
+      "silo": "comparativo",
+      "tipo": "vs",
+      "keyword": "benq ou epson",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "tinta-para-parede-de-projetor",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1364,6 +1076,22 @@
         "tinta para parede de projetor suporte oficial epson OR samsung OR lg OR benq",
         "tinta para parede de projetor site:.br"
       ]
+    },
+    {
+      "slug": "melhor-projetor-full-hd-nativo",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor full hd nativo",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
+      "slug": "benq-tk700sti-vale-a-pena",
+      "silo": "projetor",
+      "tipo": "review",
+      "keyword": "benq tk700sti vale a pena",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-precisa-estar-escuro",
@@ -1379,6 +1107,14 @@
       ]
     },
     {
+      "slug": "melhor-projetor-epson",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor epson",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "como-assistir-projetor-de-dia",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1390,6 +1126,14 @@
         "como assistir projetor de dia suporte oficial epson OR samsung OR lg OR benq",
         "como assistir projetor de dia site:.br"
       ]
+    },
+    {
+      "slug": "samsung-freestyle-vs-xgimi-mogo-2-pro",
+      "silo": "comparativo",
+      "tipo": "vs",
+      "keyword": "samsung freestyle vs xgimi mogo 2 pro",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "como-melhorar-a-imagem-do-projetor",
@@ -1405,6 +1149,22 @@
       ]
     },
     {
+      "slug": "melhor-projetor-xiaomi",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor xiaomi",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
+      "slug": "lg-cinebeam-hu70ls-vale-a-pena",
+      "silo": "projetor",
+      "tipo": "review",
+      "keyword": "lg cinebeam hu70ls vale a pena",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "como-deixar-a-imagem-do-projetor-mais-nitida",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1416,6 +1176,14 @@
         "como deixar a imagem do projetor mais nítida suporte oficial epson OR samsung OR lg OR benq",
         "como deixar a imagem do projetor mais nítida site:.br"
       ]
+    },
+    {
+      "slug": "melhor-projetor-para-home-theater",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor para home theater",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-hy300-erro-netflix",
@@ -1431,6 +1199,14 @@
       ]
     },
     {
+      "slug": "epson-home-cinema-2350-vs-benq-tk700sti",
+      "silo": "comparativo",
+      "tipo": "vs",
+      "keyword": "epson home cinema 2350 vs benq tk700sti",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-nao-abre-netflix",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1442,6 +1218,22 @@
         "projetor não abre netflix suporte oficial epson OR samsung OR lg OR benq",
         "projetor não abre netflix site:.br"
       ]
+    },
+    {
+      "slug": "melhor-projetor-para-dar-aula",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor para dar aula",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
+      "slug": "epson-powerlite-e20-e-bom",
+      "silo": "projetor",
+      "tipo": "review",
+      "keyword": "epson powerlite e20 é bom",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "qual-projetor-aceita-netflix",
@@ -1457,6 +1249,14 @@
       ]
     },
     {
+      "slug": "melhor-projetor-para-igreja",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor para igreja",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-com-netflix-licenciado",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1468,6 +1268,14 @@
         "projetor com netflix licenciado suporte oficial epson OR samsung OR lg OR benq",
         "projetor com netflix licenciado site:.br"
       ]
+    },
+    {
+      "slug": "xgimi-halo-plus-vs-nebula-mars-3-air",
+      "silo": "comparativo",
+      "tipo": "vs",
+      "keyword": "xgimi halo plus vs nebula mars 3 air",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-nao-abre-youtube",
@@ -1483,6 +1291,22 @@
       ]
     },
     {
+      "slug": "melhor-projetor-para-empresa",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor para empresa",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
+      "slug": "epson-epiqvision-mini-ef12",
+      "silo": "projetor",
+      "tipo": "review",
+      "keyword": "epson epiqvision mini ef12",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-nao-conecta-wifi",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1494,6 +1318,14 @@
         "projetor não conecta wifi suporte oficial epson OR samsung OR lg OR benq",
         "projetor não conecta wifi site:.br"
       ]
+    },
+    {
+      "slug": "melhor-projetor-com-bluetooth",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor com bluetooth",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-nao-aparece-imagem",
@@ -1509,6 +1341,14 @@
       ]
     },
     {
+      "slug": "projetor-4k-nativo-ou-pixel-shift",
+      "silo": "comparativo",
+      "tipo": "vs",
+      "keyword": "projetor 4k nativo ou pixel shift",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-nao-liga",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1520,6 +1360,22 @@
         "projetor não liga suporte oficial epson OR samsung OR lg OR benq",
         "projetor não liga site:.br"
       ]
+    },
+    {
+      "slug": "melhor-projetor-com-som-bom",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor com som bom",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
+      "slug": "nebula-mars-3-air",
+      "silo": "projetor",
+      "tipo": "review",
+      "keyword": "nebula mars 3 air",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-apagando-a-tela",
@@ -1535,6 +1391,14 @@
       ]
     },
     {
+      "slug": "melhor-projetor-silencioso",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor silencioso",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-travado-na-tela-inicial",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1546,6 +1410,14 @@
         "projetor travado na tela inicial suporte oficial epson OR samsung OR lg OR benq",
         "projetor travado na tela inicial site:.br"
       ]
+    },
+    {
+      "slug": "projetor-ou-data-show",
+      "silo": "comparativo",
+      "tipo": "vs",
+      "keyword": "projetor ou data show",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-esquentando-e-desligando",
@@ -1561,6 +1433,22 @@
       ]
     },
     {
+      "slug": "melhor-mini-projetor",
+      "silo": "mini-projetor",
+      "tipo": "top",
+      "keyword": "melhor mini projetor",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
+      "slug": "wanbo-x5-pro-vale-a-pena",
+      "silo": "projetor",
+      "tipo": "review",
+      "keyword": "wanbo x5 pro vale a pena",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-nao-reconhece-hdmi",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1572,6 +1460,14 @@
         "projetor não reconhece hdmi suporte oficial epson OR samsung OR lg OR benq",
         "projetor não reconhece hdmi site:.br"
       ]
+    },
+    {
+      "slug": "mini-projetor-bom-e-barato",
+      "silo": "mini-projetor",
+      "tipo": "top",
+      "keyword": "mini projetor bom e barato",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-sem-som",
@@ -1587,6 +1483,14 @@
       ]
     },
     {
+      "slug": "tela-ou-parede-para-projetor",
+      "silo": "comparativo",
+      "tipo": "vs",
+      "keyword": "tela ou parede para projetor",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-com-mancha-na-imagem",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1598,6 +1502,22 @@
         "projetor com mancha na imagem suporte oficial epson OR samsung OR lg OR benq",
         "projetor com mancha na imagem site:.br"
       ]
+    },
+    {
+      "slug": "melhor-mini-projetor-4k",
+      "silo": "mini-projetor",
+      "tipo": "top",
+      "keyword": "melhor mini projetor 4k",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
+      "slug": "xgimi-horizon-s-pro",
+      "silo": "projetor",
+      "tipo": "review",
+      "keyword": "xgimi horizon s pro",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-com-imagem-amarelada",
@@ -1613,6 +1533,14 @@
       ]
     },
     {
+      "slug": "melhor-mini-projetor-para-celular",
+      "silo": "mini-projetor",
+      "tipo": "top",
+      "keyword": "melhor mini projetor para celular",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-fazendo-barulho",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1624,6 +1552,14 @@
         "projetor fazendo barulho suporte oficial epson OR samsung OR lg OR benq",
         "projetor fazendo barulho site:.br"
       ]
+    },
+    {
+      "slug": "projetor-full-hd-ou-4k",
+      "silo": "comparativo",
+      "tipo": "vs",
+      "keyword": "projetor full hd ou 4k",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "como-atualizar-o-projetor",
@@ -1639,6 +1575,22 @@
       ]
     },
     {
+      "slug": "melhor-mini-projetor-android",
+      "silo": "mini-projetor",
+      "tipo": "top",
+      "keyword": "melhor mini projetor android",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
+      "slug": "benq-w1800-vale-a-pena",
+      "silo": "projetor",
+      "tipo": "review",
+      "keyword": "benq w1800 vale a pena",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-pode-ficar-ligado-o-dia-todo",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1650,6 +1602,14 @@
         "projetor pode ficar ligado o dia todo suporte oficial epson OR samsung OR lg OR benq",
         "projetor pode ficar ligado o dia todo site:.br"
       ]
+    },
+    {
+      "slug": "mini-projetor-com-bateria",
+      "silo": "mini-projetor",
+      "tipo": "top",
+      "keyword": "mini projetor com bateria",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "vida-util-de-projetor-led",
@@ -1665,6 +1625,14 @@
       ]
     },
     {
+      "slug": "mini-projetor-ou-projetor-de-sala",
+      "silo": "comparativo",
+      "tipo": "vs",
+      "keyword": "mini projetor ou projetor de sala",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-gasta-muita-energia",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1676,6 +1644,22 @@
         "projetor gasta muita energia suporte oficial epson OR samsung OR lg OR benq",
         "projetor gasta muita energia site:.br"
       ]
+    },
+    {
+      "slug": "melhor-mini-projetor-para-quarto",
+      "silo": "mini-projetor",
+      "tipo": "top",
+      "keyword": "melhor mini projetor para quarto",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
+      "slug": "lg-cinebeam-pf50ks",
+      "silo": "projetor",
+      "tipo": "review",
+      "keyword": "lg cinebeam pf50ks",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-pode-ficar-de-cabeca-para-baixo",
@@ -1691,6 +1675,14 @@
       ]
     },
     {
+      "slug": "melhor-tela-para-projetor",
+      "silo": "tela",
+      "tipo": "top",
+      "keyword": "melhor tela para projetor",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-precisa-de-internet",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1702,6 +1694,14 @@
         "projetor precisa de internet suporte oficial epson OR samsung OR lg OR benq",
         "projetor precisa de internet site:.br"
       ]
+    },
+    {
+      "slug": "hy320-vs-vevshao-a12",
+      "silo": "comparativo",
+      "tipo": "vs",
+      "keyword": "hy320 vs vevshao a12",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-tem-tv-aberta",
@@ -1717,6 +1717,14 @@
       ]
     },
     {
+      "slug": "tela-para-projetor-100-polegadas",
+      "silo": "tela",
+      "tipo": "top",
+      "keyword": "tela para projetor 100 polegadas",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-precisa-de-antena",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1728,6 +1736,14 @@
         "projetor precisa de antena suporte oficial epson OR samsung OR lg OR benq",
         "projetor precisa de antena site:.br"
       ]
+    },
+    {
+      "slug": "tela-para-projetor-120-polegadas",
+      "silo": "tela",
+      "tipo": "top",
+      "keyword": "tela para projetor 120 polegadas",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "como-instalar-projetor-no-teto",
@@ -1743,6 +1759,14 @@
       ]
     },
     {
+      "slug": "lg-hu70ls-vs-epson-2350",
+      "silo": "comparativo",
+      "tipo": "vs",
+      "keyword": "lg hu70ls vs epson 2350",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-vale-a-pena",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1756,6 +1780,14 @@
       ]
     },
     {
+      "slug": "tela-para-projetor-ambiente-claro",
+      "silo": "tela",
+      "tipo": "top",
+      "keyword": "tela para projetor ambiente claro",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-no-quarto-vale-a-pena",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1767,6 +1799,14 @@
         "projetor no quarto vale a pena suporte oficial epson OR samsung OR lg OR benq",
         "projetor no quarto vale a pena site:.br"
       ]
+    },
+    {
+      "slug": "tela-para-projetor-retratil",
+      "silo": "tela",
+      "tipo": "top",
+      "keyword": "tela para projetor retrátil",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-faz-mal-para-a-vista",
@@ -1795,6 +1835,14 @@
       ]
     },
     {
+      "slug": "tela-para-projetor-com-tripe",
+      "silo": "tela",
+      "tipo": "top",
+      "keyword": "tela para projetor com tripé",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "projetor-bivolt-ou-110v",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1806,6 +1854,14 @@
         "projetor bivolt ou 110v suporte oficial epson OR samsung OR lg OR benq",
         "projetor bivolt ou 110v site:.br"
       ]
+    },
+    {
+      "slug": "melhor-suporte-para-projetor-de-teto",
+      "silo": "tela",
+      "tipo": "top",
+      "keyword": "melhor suporte para projetor de teto",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-lente-selada-o-que-e",
@@ -1834,6 +1890,14 @@
       ]
     },
     {
+      "slug": "suporte-de-projetor-para-parede",
+      "silo": "tela",
+      "tipo": "top",
+      "keyword": "suporte de projetor para parede",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "input-lag-de-projetor-para-jogos",
       "silo": "duvidas",
       "tipo": "guia",
@@ -1845,6 +1909,14 @@
         "input lag de projetor para jogos suporte oficial epson OR samsung OR lg OR benq",
         "input lag de projetor para jogos site:.br"
       ]
+    },
+    {
+      "slug": "melhor-caixa-de-som-para-projetor",
+      "silo": "tela",
+      "tipo": "top",
+      "keyword": "melhor caixa de som para projetor",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "como-escolher-um-projetor",
@@ -1860,102 +1932,6 @@
       ]
     },
     {
-      "slug": "melhor-tela-para-projetor",
-      "silo": "tela",
-      "tipo": "top",
-      "keyword": "melhor tela para projetor",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "tela-para-projetor-100-polegadas",
-      "silo": "tela",
-      "tipo": "top",
-      "keyword": "tela para projetor 100 polegadas",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "tela-para-projetor-120-polegadas",
-      "silo": "tela",
-      "tipo": "top",
-      "keyword": "tela para projetor 120 polegadas",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "tela-para-projetor-ambiente-claro",
-      "silo": "tela",
-      "tipo": "top",
-      "keyword": "tela para projetor ambiente claro",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "tela-para-projetor-retratil",
-      "silo": "tela",
-      "tipo": "top",
-      "keyword": "tela para projetor retrátil",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "tela-para-projetor-com-tripe",
-      "silo": "tela",
-      "tipo": "top",
-      "keyword": "tela para projetor com tripé",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-suporte-para-projetor-de-teto",
-      "silo": "tela",
-      "tipo": "top",
-      "keyword": "melhor suporte para projetor de teto",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "suporte-de-projetor-para-parede",
-      "silo": "tela",
-      "tipo": "top",
-      "keyword": "suporte de projetor para parede",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-caixa-de-som-para-projetor",
-      "silo": "tela",
-      "tipo": "top",
-      "keyword": "melhor caixa de som para projetor",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "tela-para-projetor-area-externa",
-      "silo": "tela",
-      "tipo": "top",
-      "keyword": "tela para projetor área externa",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-tela-alr-para-projetor",
-      "silo": "tela",
-      "tipo": "top",
-      "keyword": "melhor tela alr para projetor",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-cabo-hdmi-para-projetor",
-      "silo": "tela",
-      "tipo": "top",
-      "keyword": "melhor cabo hdmi para projetor",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
       "slug": "tela-alr-vale-a-pena",
       "silo": "tela",
       "tipo": "guia",
@@ -1969,6 +1945,14 @@
       ]
     },
     {
+      "slug": "tela-para-projetor-area-externa",
+      "silo": "tela",
+      "tipo": "top",
+      "keyword": "tela para projetor área externa",
+      "status": "pronto",
+      "lote": "mapa-18/12"
+    },
+    {
       "slug": "como-fazer-tela-para-projetor",
       "silo": "tela",
       "tipo": "guia",
@@ -1980,6 +1964,14 @@
         "como fazer tela para projetor suporte oficial epson OR samsung OR lg OR benq",
         "como fazer tela para projetor site:.br"
       ]
+    },
+    {
+      "slug": "melhor-tela-alr-para-projetor",
+      "silo": "tela",
+      "tipo": "top",
+      "keyword": "melhor tela alr para projetor",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     },
     {
       "slug": "tela-para-projetor-ou-parede-pintada",
@@ -2006,6 +1998,14 @@
         "tela cinza ou branca para projetor suporte oficial epson OR samsung OR lg OR benq",
         "tela cinza ou branca para projetor site:.br"
       ]
+    },
+    {
+      "slug": "melhor-cabo-hdmi-para-projetor",
+      "silo": "tela",
+      "tipo": "top",
+      "keyword": "melhor cabo hdmi para projetor",
+      "status": "pronto",
+      "lote": "mapa-18/12"
     }
   ]
 }
