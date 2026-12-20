@@ -51,7 +51,9 @@
   "relatosEm": "2026-12-19",
   "origem": "loja",
   "lidoEm": "2026-12-19",
-  "oficialEm": "2026-12-20"
+  "oficialEm": "2026-12-20",
+  "preco": 287,
+  "precoEm": "2026-12-20"
  },
  {
   "nome": "Magcubic HY300 Pro+",
@@ -72,7 +74,9 @@
   "origem": "loja",
   "lidoEm": "2026-12-19",
   "oficialEm": "2026-12-20",
-  "oficialTent": 2
+  "oficialTent": 2,
+  "preco": 450,
+  "precoEm": "2026-12-20"
  },
  {
   "nome": "Magcubic HY300 Ultra",
@@ -89,7 +93,9 @@
   "origem": "loja",
   "lidoEm": "2026-12-19",
   "oficialEm": "2026-12-20",
-  "oficialTent": 2
+  "oficialTent": 2,
+  "preco": 225,
+  "precoEm": "2026-12-20"
  },
  {
   "nome": "Wanbo Cube 2 Pro",
@@ -150,7 +156,9 @@
   "origem": "loja",
   "lidoEm": "2026-12-19",
   "oficialEm": "2026-12-20",
-  "oficialTent": 1
+  "oficialTent": 1,
+  "preco": 5527,
+  "precoEm": "2026-12-20"
  },
  {
   "nome": "Magcubic HY350GT",
@@ -164,7 +172,9 @@
   ],
   "relatosEm": "2026-12-19",
   "origem": "loja",
-  "lidoEm": "2026-12-19"
+  "lidoEm": "2026-12-19",
+  "preco": 829,
+  "precoEm": "2026-12-20"
  },
  {
   "nome": "Optoma GT2000HDR",
@@ -182,7 +192,9 @@
   "origem": "loja",
   "lidoEm": "2026-12-19",
   "oficialEm": "2026-12-20",
-  "oficialTent": 1
+  "oficialTent": 1,
+  "preco": 18000,
+  "precoEm": "2026-12-20"
  },
  {
   "nome": "BenQ eh600 3500-Lumen",
@@ -200,7 +212,9 @@
   "lidoEm": "2026-12-19",
   "fonteNorma": "https://www.benq.com/en-us/projector/business/eh600.html",
   "oficialEm": "2026-12-20",
-  "oficialTent": 1
+  "oficialTent": 1,
+  "preco": 5233,
+  "precoEm": "2026-12-20"
  },
  {
   "nome": "Benq MW550",
@@ -216,7 +230,9 @@
   "lidoEm": "2026-12-19",
   "fonteNorma": "https://www.benq.com/en-ap/business/projector/mw550/specifications.html",
   "oficialEm": "2026-12-20",
-  "oficialTent": 1
+  "oficialTent": 1,
+  "preco": 597,
+  "precoEm": "2026-12-20"
  },
  {
   "nome": "BenQ MW560",
@@ -254,7 +270,9 @@
   ],
   "relatosEm": "2026-12-19",
   "origem": "loja",
-  "lidoEm": "2026-12-19"
+  "lidoEm": "2026-12-19",
+  "preco": 10190,
+  "precoEm": "2026-12-20"
  },
  {
   "nome": "Epson Portátil",
@@ -291,7 +309,9 @@
   "lidoEm": "2026-12-20",
   "oficialEm": "2026-12-20",
   "fonteNorma": "https://epson.com.br/Para-casa/Projetores/Streaming-Entertainment/Projetor-Port%C3%A1til-FH-02-com-Android-TV/p/V11HA85020",
-  "oficialTent": 2
+  "oficialTent": 2,
+  "preco": 2649,
+  "precoEm": "2026-12-20"
  },
  {
   "nome": "BenQ TH671ST",
@@ -362,7 +382,9 @@
   ],
   "relatosEm": "2026-12-20",
   "origem": "fabricante",
-  "lidoEm": "2026-12-20"
+  "lidoEm": "2026-12-20",
+  "preco": 11421,
+  "precoEm": "2026-12-20"
  },
  {
   "nome": "Viewsonic Px701HD",
@@ -382,7 +404,9 @@
   "origem": "fabricante",
   "lidoEm": "2026-12-20",
   "oficialEm": "2026-12-20",
-  "oficialTent": 1
+  "oficialTent": 1,
+  "preco": 7178,
+  "precoEm": "2026-12-20"
  },
  {
   "nome": "Optoma Zw340e",
@@ -407,7 +431,9 @@
   "origem": "loja",
   "lidoEm": "2026-12-20",
   "oficialEm": "2026-12-20",
-  "oficialTent": 1
+  "oficialTent": 1,
+  "preco": 4420,
+  "precoEm": "2026-12-20"
  },
  {
   "nome": "Sony Vpl-es5",
@@ -429,7 +455,9 @@
   "oficialEm": "2026-12-20",
   "oficialTent": 2,
   "evitar": true,
-  "motivo_evitar": "modelo antigo e descontinuado; preço visto (R$ 189) é de usado/anúncio duvidoso"
+  "motivo_evitar": "modelo antigo e descontinuado; preço visto (R$ 189) é de usado/anúncio duvidoso",
+  "preco": 189,
+  "precoEm": "2026-12-20"
  },
  {
   "nome": "Wanbo X5 Pro",
@@ -462,6 +490,52 @@
    "Considero a situação preocupante, pois trata-se de um produto com pouquíssimo tempo de uso, e esse tipo de defeito não é esperado em um equipamento praticamente ...",
    "Comprei um projetor Magcubic Hy300pro 4k Android Wifi 290ansi no ML (com garantia de 1 anos pelo vendedor, escrito no anuncio) (vendidor por ..."
   ],
+  "relatosEm": "2026-12-20",
+  "origem": "loja",
+  "lidoEm": "2026-12-20",
+  "oficialEm": "2026-12-20",
+  "oficialTent": 2,
+  "preco": 552,
+  "precoEm": "2026-12-20"
+ },
+ {
+  "nome": "ViewSonic pa502s",
+  "specs": {
+   "Brilho (norma)": "3.500 lúmens ANSI",
+   "Native Resolution": "800x600",
+   "Lamp Watt": "190W",
+   "Throw Ratio": "1.97~2.17",
+   "Throw Distance": "1.16m-13.42m(100\" @ 3.97m)",
+   "Keystone": "±40° (Vertical)",
+   "HDMI": "1 (Back)",
+   "USB type mini B (Services)": "1",
+   "Others USB type mini B (Services)": "100-240V+/- 10%, 50/60Hz AC",
+   "Standby": "Operating Temperature: 0~40℃"
+  },
+  "url": "https://www.viewsonic.com/global/products/projectors/PA502S",
+  "relatos": [],
+  "relatosEm": "2026-12-20",
+  "origem": "fabricante",
+  "lidoEm": "2026-12-20",
+  "fonteNorma": "https://www.viewsonic.com/global/products/projectors/PA502S",
+  "oficialEm": "2026-12-20",
+  "oficialTent": 1
+ },
+ {
+  "nome": "Magcubic Hy310x",
+  "specs": {
+   "Contraste de 20000": "1 inferior ao de modelos DLP modernos",
+   "Peso": "700 g",
+   "Com Bluetooth": "Sim",
+   "Com Wi-Fi": "Sim",
+   "Intervalo de distância de projeção": "60 cm - 250 cm",
+   "Relação de contraste": "10000: 1",
+   "Resolução nativa": "1920 px x 1080 px",
+   "Tamanho da imagem": "40 \" - 130 \"",
+   "Vida útil da fonte de luz": "50.000 h",
+   "Voltagem da bateria": "127/220V"
+  },
+  "relatos": [],
   "relatosEm": "2026-12-20",
   "origem": "loja",
   "lidoEm": "2026-12-20",
