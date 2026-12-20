@@ -427,7 +427,9 @@
   "origem": "loja",
   "lidoEm": "2026-12-20",
   "oficialEm": "2026-12-20",
-  "oficialTent": 2
+  "oficialTent": 2,
+  "evitar": true,
+  "motivo_evitar": "modelo antigo e descontinuado; preço visto (R$ 189) é de usado/anúncio duvidoso"
  },
  {
   "nome": "Wanbo X5 Pro",
