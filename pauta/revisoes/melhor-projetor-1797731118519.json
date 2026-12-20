@@ -1,0 +1,62 @@
+{
+ "slug": "melhor-projetor",
+ "keyword": "melhor projetor",
+ "status": "rascunho",
+ "nota": 78,
+ "motivo": "O artigo tem estrutura boa e trata bem a resolução nativa, mas traz dados sem apoio no dossiê (300.000:1, 3.600 lúmens do Optoma, 'Marca com assistência', consumo de HY300 Ultra), um selo de sala clara para produto sem fonte e mais de 2.900 palavras com repetição.",
+ "erros": [
+  "números que não estão no dossiê: 80 polegadas, 70 polegadas",
+  "nota do revisor: 78 (O artigo tem estrutura boa e trata bem a resolução nativa, mas traz dados sem apoio no dossiê (300.000:1, 3.600 lúmens do Optoma, 'Marca com assistência', consumo de HY300 Ultra), um selo de sala clara para produto sem fonte e mais de 2.900 palavras com repetição.)"
+ ],
+ "avisos": [
+  "longo: 3186 palavras (máximo 2521); corte repetição",
+  "duas frases seguidas começam igual: \"- melhor para sala\"",
+  "palavras gastas: sala 26x"
+ ],
+ "palavras": 3186,
+ "faixa": {
+  "primeiro": 1440,
+  "min": 2017,
+  "max": 2521
+ },
+ "produtos": 9,
+ "fontes": 0,
+ "links": 5,
+ "trocas": 24,
+ "custo_usd": 0.126,
+ "creditos_google": 55,
+ "capa": true,
+ "gerado": "2026-12-20T01:45:18.519Z",
+ "plano": {
+  "leitor": "Casal ou pessoa sozinha montando um cinema em casa barato, que também quer saber se dá para ver com a luz acesa e se o 4K do anúncio é real",
+  "angulo": "Escolher o melhor projetor sem cair no anúncio de 4K e lúmens inflados: a lista separa resolução nativa de resolução aceita e brilho com norma de brilho de anúncio, e diz em que tipo de sala cada modelo funciona.",
+  "ganhos": [
+   "Tabela que separa o que o anúncio promete do que a ficha entrega (nativo x aceito, lúmens com norma x sem norma)",
+   "Mapa de defeitos com relatos públicos e o teste da primeira semana para perceber o problema a tempo",
+   "Regra prática de escolha por tipo de sala (escura, meia-luz, clara) ligada às ferramentas do site"
+  ],
+  "secoes": [
+   "Qual o melhor projetor em 2026: a escolha e o motivo",
+   "Os 9 melhores projetores para casa, escritório e sala de aula",
+   "O que mais dá defeito nos melhores projetores",
+   "Outros projetores que valem a pena considerar",
+   "Como escolher o melhor projetor sem cair em promessa de anúncio",
+   "Como escolhemos os melhores projetores"
+  ],
+  "capa": "home projector movie"
+ },
+ "problemas": [
+  "Contraste 300.000:1 não está confirmado na fonte (já apontado pelo conferente)",
+  "Lúmens de anúncio do Optoma sem norma tratados como dado; 3.600 não está na ficha do dossiê",
+  "Selo e resumo prometem sala com luz para o Viewsonic sem verificar resolução e com 'boa conexão' sem apoio",
+  "Título do Viewsonic afirma Full HD, mas a ficha não traz resolução nativa (e o comparativo diz 'não informado')",
+  "'Marca com assistência no Brasil' sem apoio no dossiê para esse modelo; Epson só tem garantia de 2 anos em outra linha",
+  "Afirmação sem apoio sobre assistência no país e marca mais tranquila",
+  "Vida de 50.000 horas é de 'lâmpada' em projetor LED/mini; ok, mas o 'Android integrado' do Ultra e 'bem mais leve que os projetores de sala' são inferências; 'Pro+ ... ficha mais completa' ok. Remover afirmação sem apoio de que o Netflix pode faltar",
+  "Afirmação sem apoio: 9.000 lúmens como número do anúncio do HY300 e 'anúncio fala de 4K' no Pro+",
+  "Repetição de ideia (cálculo de vida e arco-íris duplicado) e DLP 'boa cor' sem apoio",
+  "Expressão gasta/gíria e repetição",
+  "Cálculo de horas do Optoma e eh600 baseados em uso presumido, mas laser 'mais de treze anos' repete a ideia de manutenção; corta",
+  "'Boa cor para apresentação' e 'Brilho de 4.000 ... 90%' sem apoio; pro sem fonte"
+ ]
+}
