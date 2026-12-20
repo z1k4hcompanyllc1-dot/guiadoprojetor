@@ -5,11 +5,10 @@
       "silo": "projetor",
       "tipo": "top",
       "keyword": "melhor projetor",
-      "status": "rascunho",
+      "status": "publicado",
       "lote": "mapa-18/12",
       "title": "Melhor projetor 2026: 9 modelos para casa, comparados",
       "nota": 82,
-      "erros": [],
       "palavras": 2738,
       "fontes": 0,
       "custo_usd": 0.0956,
@@ -23,7 +22,8 @@
         "Como escolhemos os melhores projetores de 2026"
       ],
       "modelo": "claude-sonnet-5-5",
-      "imagem_id": 7023604
+      "imagem_id": 7023604,
+      "publicadoEm": "2026-12-20"
     },
     {
       "slug": "projetor-epson-e-bom",
