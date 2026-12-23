@@ -194,7 +194,8 @@
   "origem": "fabricante",
   "lidoEm": "2026-12-23",
   "preco": 8818,
-  "precoEm": "2026-12-23"
+  "precoEm": "2026-12-23",
+  "relatosEm": "2026-12-23"
  },
  {
   "nome": "Epson EF-21",
@@ -1652,13 +1653,16 @@
   },
   "relatos": [
    "Após cerca de 8 meses de uso normal, o projetor apresentou defeito interno: imagem embaçada, linhas pretas e faixa verde na tela, visíveis até no menu interno, sem nenhuma fonte conectada.",
-   "Considero a situação preocupante, pois trata-se de um produto com pouquíssimo tempo de uso, e esse tipo de defeito não é esperado em um equipamento praticamente ..."
+   "Considero a situação preocupante, pois trata-se de um produto com pouquíssimo tempo de uso, e esse tipo de defeito não é esperado em um equipamento praticamente ...",
+   "e como prometido Como dito né aqui ele tá super aquecido e não tem nada sendo projetado porque ele desligou a luz ele desligou o LED e ele não projeta nada porque ele está muito quente eu tava errado sobre o projetor ma cube hy 300 ele realmente Desliga a projeção ele realmente tem um defeito crônico galera rapidinho antes da gente ir pro assunto do vídeo eu tenho que fazer uma recomendação que va",
+   "oku para atualizar a versão baixar a versão de update que da outra vez eu não tinha feito isso e agora pediu PR fazer ó Então vamos fazer a atualização a gente já volta já para falar do probleminha beleza ó lá tá fazendo atualização aqui de update que da outra vez eu coloquei para sair pro vídeo não ficar muito longo e demorado e agora tá fazendo atualização a gente já volta pro vídeo voltei pesso"
   ],
   "origem": "fabricante",
   "lidoEm": "2026-12-23",
   "preco": 210,
   "precoEm": "2026-12-23",
-  "url": "https://magcubic.com/pages/compare-all-magcubic-projectors"
+  "url": "https://magcubic.com/pages/compare-all-magcubic-projectors",
+  "relatosEm": "2026-12-23"
  },
  {
   "nome": "Magcubic HY300 Pro+",
@@ -1774,11 +1778,11 @@
   "url": "https://magcubic.com/pages/compare-all-magcubic-projectors",
   "relatos": [
    "há algum tempo o controle parou de funcionar e a tela está começando a escurecer",
-   "que nem todas as lojas dão e todo mundo já conhece são sete dias úteis para você ver se tem algum defeito e pedir devolução então então eu acabei tendo um prejuízo de R 400 porque a Shop me enrolou me enrolou e não resolveu o meu caso inclusive planejo colocar esse caso no Procom e como eu me ferrei bastante né fazendo tudo isso eu peço que você deixe o seu like aí Para apoiar esse canal né jogar "
+   "que nem todas as lojas dão e todo mundo já conhece são sete dias úteis para você ver se tem algum defeito e pedir devolução então então eu acabei tendo um prejuízo de R 400 porque a Shop me enrolou me enrolou e não resolveu o meu caso inclusive planejo colocar esse caso no Procom e como eu me ferrei bastante né fazendo tudo isso eu peço que você deixe o seu like aí Para apoiar esse canal né jogar"
   ],
   "origem": "fabricante",
   "lidoEm": "2026-12-23",
-  "preco": 447,
+  "preco": 412,
   "precoEm": "2026-12-23",
   "relatosEm": "2026-12-23"
  },
@@ -2025,7 +2029,8 @@
   "origem": "fabricante",
   "lidoEm": "2026-12-23",
   "preco": 3599,
-  "precoEm": "2026-12-23"
+  "precoEm": "2026-12-23",
+  "relatosEm": "2026-12-23"
  },
  {
   "nome": "XGIMI Halo+",
@@ -2073,7 +2078,8 @@
   "origem": "fabricante",
   "lidoEm": "2026-12-23",
   "preco": 2576,
-  "precoEm": "2026-12-23"
+  "precoEm": "2026-12-23",
+  "relatosEm": "2026-12-23"
  },
  {
   "nome": "XGIMI Elfin Flip",
@@ -2237,11 +2243,16 @@
    "Sistema": "Android TV",
    "Bateria": "Não tem, liga na tomada"
   },
-  "relatos": [],
+  "relatos": [
+   "[0:42] qualidade de imagem sensacional eu curti bastante para mim é o melhor projetor de entrada aí do mercado atualmente nessa [0:50] virada aí de 2021 para 22 realmente vai ser um projetor muito bacana e se você quer saber tudo mais tudo mesmo sobre [1:40] bem galera sem mais delongas eu vou mostrar para você esse projetor não somente as qualidades mas infelizmente tem também os seus defeitos né"
+  ],
   "origem": "loja",
   "lidoEm": "2026-12-23",
   "preco": 2310,
-  "precoEm": "2026-12-23"
+  "precoEm": "2026-12-23",
+  "relatosEm": "2026-12-23",
+  "oficialEm": "2026-12-23",
+  "oficialTent": 1
  },
  {
   "nome": "Wanbo TT",
@@ -2769,6 +2780,20 @@
   "lidoEm": "2026-12-20",
   "fonteNorma": "https://www.viewsonic.com/global/products/projectors/PA502S",
   "oficialEm": "2026-12-20",
+  "oficialTent": 1
+ },
+ {
+  "nome": "Samsung The Freestyle 2nd Gen",
+  "specs": {
+   "Tamanho da imagem": "30\" a 100\"",
+   "Vida útil da fonte de luz": "Até 30.000 horas",
+   "Peso": "830 g aprox."
+  },
+  "relatos": [],
+  "relatosEm": "2026-12-23",
+  "origem": "loja",
+  "lidoEm": "2026-12-23",
+  "oficialEm": "2026-12-23",
   "oficialTent": 1
  }
 ]
