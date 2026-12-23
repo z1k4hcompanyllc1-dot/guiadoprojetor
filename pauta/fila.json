@@ -311,8 +311,31 @@
       "silo": "projetor",
       "tipo": "top",
       "keyword": "melhor projetor até 600 reais",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "rascunho",
+      "lote": "mapa-18/12",
+      "title": "Melhor projetor até 600 reais em 2026: 5 opções",
+      "nota": 94,
+      "erros": [],
+      "palavras": 2581,
+      "fontes": 1,
+      "custo_usd": 0.1302,
+      "gerado": "2026-12-23T14:10:48.038Z",
+      "h2s": [
+        "Os melhores projetores até R$ 600 em 2026: o que muda entre eles",
+        "O que mais dá defeito nos projetores até R$ 600",
+        "Projetores até R$ 600 que quase entraram (e os que não recomendamos)",
+        "Como escolher o projetor até R$ 600: brilho, resolução e sala",
+        "Como escolhemos os projetores até R$ 600"
+      ],
+      "lista": [
+        "Magcubic HY320",
+        "Magcubic HY310",
+        "Magcubic HY300 Pro+",
+        "Magcubic HY300 Pro",
+        "Magcubic HY300"
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "imagem_id": 2270554
     },
     {
       "slug": "projetor-hy300-pro",
