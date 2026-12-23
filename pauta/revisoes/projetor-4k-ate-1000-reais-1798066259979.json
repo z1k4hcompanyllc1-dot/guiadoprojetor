@@ -1,0 +1,103 @@
+{
+ "slug": "projetor-4k-ate-1000-reais",
+ "keyword": "projetor 4k até 1000 reais",
+ "status": "rascunho",
+ "nota": 96,
+ "motivo": "Texto sólido e honesto, mas com contras insuficientes, um número sem apoio e uma comparação de preço sem fonte.",
+ "erros": [
+  "sem imagem de capa (a foto foi achada, mas o download falhou)"
+ ],
+ "avisos": [
+  "temas dos concorrentes sem cobertura: 12 de 36: Comparativo rápido: projetores gamer até R$ 1.000; Um projetor de até R$ 1.000 pode realmente exibir imagem 4K?; Resolução: menos papo, mais qualidade; Como cuidar do projetor e aproveitar mais; Melhor projetor até 1000 reais: resposta rápida; Comparativo dos quatro projetores"
+ ],
+ "palavras": 4663,
+ "faixa": {
+  "primeiro": 3699,
+  "min": 4439,
+  "max": 5000
+ },
+ "produtos": 8,
+ "fontes": 2,
+ "links": 6,
+ "trocas": 9,
+ "custo_usd": 0.1754,
+ "creditos_google": 30,
+ "creditos_tavily": 26,
+ "buscas_exa": 0,
+ "creditos_serper": 0,
+ "capa": false,
+ "gerado": "2026-12-23T22:50:59.978Z",
+ "plano": {
+  "leitor": "Casal ou pessoa sozinha montando um cinema em casa barato, confundida por anúncios de projetor 4K barato até R$ 1.000",
+  "angulo": "Nenhum projetor até R$ 1.000 da lista é 4K nativo: o artigo mostra o que cada um entrega de verdade (Full HD nativo, brilho com norma, sala escura) e ordena do que mais entrega para o que mais economiza, separando promessa do anúncio de entrega.",
+  "ganhos": [
+   "Dica de como ler o anúncio '4K/8K' e '12.000 lúmens' contra a resolução nativa e o ANSI da ficha",
+   "Mapa de defeitos com promessa x queixa dos modelos Magcubic",
+   "Conta de ficha: peso e Bluetooth nas 8 fichas",
+   "Orientação de qual escolher conforme a sala escura, meia-luz e uso com streaming por HDMI"
+  ],
+  "secoes": [
+   "Projetor 4K até 1000 reais: os 8 modelos que entregam mais",
+   "Comparativo dos projetores 4K até 1000 reais",
+   "Os 8 melhores projetores até 1000 reais",
+   "O que mais dá defeito nos projetores até 1000 reais",
+   "Projetores até 1000 reais que quase entraram",
+   "Como escolher projetor 4K até 1000 reais",
+   "Como escolhemos os projetores até 1000 reais"
+  ],
+  "capa": "home projector movie"
+ },
+ "descontos": [
+  {
+   "tipo": "inventado",
+   "trecho": "com mais 60 ANSI.",
+   "resolvido": true
+  },
+  {
+   "tipo": "escrita",
+   "trecho": "contras={[\"Reduz o ganho do keystone digital: pode perder nitidez\"]}",
+   "resolvido": true
+  },
+  {
+   "tipo": "escrita",
+   "trecho": "contras={[\"Keystone só vertical\"]}",
+   "resolvido": true
+  },
+  {
+   "tipo": "escrita",
+   "trecho": "contras={[\"720p nativo, não Full HD\"]}",
+   "resolvido": true
+  },
+  {
+   "tipo": "escrita",
+   "trecho": "contras={[\"Brilho baixo para qualquer luz ambiente\"]}",
+   "resolvido": true
+  },
+  {
+   "tipo": "fato_geral",
+   "trecho": "enquanto vários concorrentes de preço parecido têm entre 200 e 450.",
+   "resolvido": true
+  },
+  {
+   "tipo": "falta_tema",
+   "trecho": "Projetor 4K até 1000 reais é 4K de verdade? Resolução e brilho",
+   "resolvido": false
+  }
+ ],
+ "nota_crua": 73,
+ "nota_prometida": 96,
+ "pendencias_do_corretor": [],
+ "trocas_do_corretor": 0,
+ "problemas": [
+  "Número 60 não está na fonte (diferença entre 450 e 390 ANSI é calculada, mas o card do HY320 compara foco manual e Android 11; ok). Remover cifra solta",
+  "Contra único no L018 e contra inventado (ficha não diz que perde nitidez no L018; keystone digital é fato geral)",
+  "Wanbo com só um contra",
+  "HY300 Pro+ com só um contra",
+  "Bettdow com só um contra",
+  "Superlativo sem prova: 'único com 900' e afirmação sobre concorrentes de preço parecido (sem preço no material)",
+  "Preço de entrada: fala de preço e 'mais barato' sem fonte",
+  "Afirmação sem apoio: luz LED do HY300 Pro+ e AC1066 ok; 'entrada mais barata' é ordem não preço",
+  "Afirmação de uso sem apoio na ficha (Android 14 'costuma' ok) e sigla HDMI/ANSI; trecho de atraso de Bluetooth atribuído a Epson de forma genérica é aceitável. Corrigir frase confusa"
+ ],
+ "problemas_finais": []
+}
