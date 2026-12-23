@@ -32,10 +32,13 @@
       "keyword": "projetor epson é bom",
       "status": "pronto",
       "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor epson é bom manual do fabricante",
-        "projetor epson é bom suporte oficial epson OR samsung OR lg OR benq",
-        "projetor epson é bom site:.br"
+      "produtos": [
+        "Epson EF-12",
+        "Epson PowerLite E24",
+        "Epson Home Cinema 2350",
+        "Epson Home Cinema 2250",
+        "Epson EpiqVision Flex CO-FH02",
+        "Epson EF-21"
       ]
     },
     {
@@ -53,10 +56,13 @@
       "keyword": "projetor benq é bom",
       "status": "pronto",
       "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor benq é bom manual do fabricante",
-        "projetor benq é bom suporte oficial epson OR samsung OR lg OR benq",
-        "projetor benq é bom site:.br"
+      "produtos": [
+        "BenQ GV31",
+        "BenQ GV50",
+        "BenQ X3000i",
+        "BenQ V7050i",
+        "BenQ TH575",
+        "BenQ TK700"
       ]
     },
     {
@@ -65,7 +71,8 @@
       "tipo": "vs",
       "keyword": "hy300 vs hy320",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "titulo_sugerido": "Magcubic HY300 ou Magcubic HY320"
     },
     {
       "slug": "projetor-lg-e-bom",
@@ -74,10 +81,13 @@
       "keyword": "projetor lg é bom",
       "status": "pronto",
       "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor lg é bom manual do fabricante",
-        "projetor lg é bom suporte oficial epson OR samsung OR lg OR benq",
-        "projetor lg é bom site:.br"
+      "produtos": [
+        "LG CineBeam PF510Q",
+        "LG CineBeam PF50KS",
+        "LG CineBeam HU715Q",
+        "LG CineBeam HU70LA",
+        "LG CineBeam PF610P",
+        "LG CineBeam HU85LS"
       ]
     },
     {
@@ -91,10 +101,17 @@
     {
       "slug": "projetor-hy300-e-bom",
       "silo": "mini-projetor",
-      "tipo": "review",
+      "tipo": "guia",
       "keyword": "projetor hy300 é bom",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "modelo": "review",
+      "produtos": [
+        "Magcubic HY300",
+        "Magcubic HY320",
+        "Magcubic HY300 Pro",
+        "Xiaomi Smart Projector L1"
+      ]
     },
     {
       "slug": "projetor-samsung-e-bom",
@@ -103,10 +120,11 @@
       "keyword": "projetor samsung é bom",
       "status": "pronto",
       "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor samsung é bom manual do fabricante",
-        "projetor samsung é bom suporte oficial epson OR samsung OR lg OR benq",
-        "projetor samsung é bom site:.br"
+      "produtos": [
+        "Samsung The Freestyle 1ª geração",
+        "Samsung The Freestyle 2ª geração",
+        "Samsung The Premiere LSP7T",
+        "Samsung The Premiere LSP9T"
       ]
     },
     {
@@ -141,10 +159,13 @@
       "keyword": "projetor xgimi é bom",
       "status": "pronto",
       "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor xgimi é bom manual do fabricante",
-        "projetor xgimi é bom suporte oficial epson OR samsung OR lg OR benq",
-        "projetor xgimi é bom site:.br"
+      "produtos": [
+        "XGIMI Elfin Flip",
+        "XGIMI MoGo 3 Pro",
+        "XGIMI MoGo 2",
+        "XGIMI MoGo 2 Pro",
+        "XGIMI Halo+",
+        "XGIMI Elfin"
       ]
     },
     {
@@ -153,7 +174,8 @@
       "tipo": "vs",
       "keyword": "hy300 vs hy300 pro",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "titulo_sugerido": "Magcubic HY300 ou Magcubic HY300 Pro"
     },
     {
       "slug": "projetor-xiaomi-e-bom",
@@ -162,10 +184,10 @@
       "keyword": "projetor xiaomi é bom",
       "status": "pronto",
       "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor xiaomi é bom manual do fabricante",
-        "projetor xiaomi é bom suporte oficial epson OR samsung OR lg OR benq",
-        "projetor xiaomi é bom site:.br"
+      "produtos": [
+        "Xiaomi Smart Projector L1",
+        "Xiaomi Smart Projector L1 Pro",
+        "Xiaomi Mi Smart Projector 2"
       ]
     },
     {
@@ -181,10 +203,17 @@
     {
       "slug": "projetor-hy320-e-bom",
       "silo": "mini-projetor",
-      "tipo": "review",
+      "tipo": "guia",
       "keyword": "projetor hy320 é bom",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "modelo": "review",
+      "produtos": [
+        "Magcubic HY320",
+        "Magcubic HY300",
+        "Magcubic HY300 Pro",
+        "XGIMI MoGo 2"
+      ]
     },
     {
       "slug": "projetor-anker-nebula-e-bom",
@@ -193,10 +222,11 @@
       "keyword": "projetor anker nebula é bom",
       "status": "pronto",
       "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor anker nebula é bom manual do fabricante",
-        "projetor anker nebula é bom suporte oficial epson OR samsung OR lg OR benq",
-        "projetor anker nebula é bom site:.br"
+      "produtos": [
+        "Anker Nebula Capsule 3 Laser",
+        "Anker Nebula Capsule 3",
+        "Anker Nebula Mars 3",
+        "Anker Nebula Mars 3 Air"
       ]
     },
     {
@@ -214,10 +244,13 @@
       "keyword": "projetor wanbo é bom",
       "status": "pronto",
       "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor wanbo é bom manual do fabricante",
-        "projetor wanbo é bom suporte oficial epson OR samsung OR lg OR benq",
-        "projetor wanbo é bom site:.br"
+      "produtos": [
+        "Wanbo X5",
+        "Wanbo T2 Max New",
+        "Wanbo X5 Pro",
+        "Wanbo Mozart 1 Pro",
+        "Wanbo TT",
+        "Wanbo T6 Max"
       ]
     },
     {
@@ -225,8 +258,9 @@
       "silo": "comparativo",
       "tipo": "vs",
       "keyword": "hy320 vs hy350",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "espera",
+      "lote": "mapa-18/12",
+      "espera_por": "falta ficha confirmada de hy350"
     },
     {
       "slug": "projetor-magcubic-e-de-qual-marca",
@@ -235,10 +269,13 @@
       "keyword": "projetor magcubic é de qual marca",
       "status": "pronto",
       "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor magcubic é de qual marca manual do fabricante",
-        "projetor magcubic é de qual marca suporte oficial epson OR samsung OR lg OR benq",
-        "projetor magcubic é de qual marca site:.br"
+      "produtos": [
+        "Magcubic HY300 Pro",
+        "Magcubic HY320",
+        "Magcubic HY300",
+        "Magcubic HY350 Max",
+        "Magcubic HY300 Ultra",
+        "Magcubic HY310"
       ]
     },
     {
@@ -252,23 +289,26 @@
     {
       "slug": "projetor-hy300-pro",
       "silo": "mini-projetor",
-      "tipo": "review",
+      "tipo": "guia",
       "keyword": "projetor hy300 pro",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "modelo": "review",
+      "produtos": [
+        "Magcubic HY300 Pro",
+        "Magcubic HY320",
+        "Magcubic HY300",
+        "Xiaomi Smart Projector L1"
+      ]
     },
     {
       "slug": "projetor-aoc-e-bom",
       "silo": "marcas",
       "tipo": "guia",
       "keyword": "projetor aoc é bom",
-      "status": "pronto",
+      "status": "espera",
       "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor aoc é bom manual do fabricante",
-        "projetor aoc é bom suporte oficial epson OR samsung OR lg OR benq",
-        "projetor aoc é bom site:.br"
-      ]
+      "espera_por": "falta ficha de modelo da marca"
     },
     {
       "slug": "melhor-projetor-ate-800-reais",
@@ -283,21 +323,18 @@
       "silo": "marcas",
       "tipo": "guia",
       "keyword": "projetor acer é bom",
-      "status": "pronto",
+      "status": "espera",
       "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor acer é bom manual do fabricante",
-        "projetor acer é bom suporte oficial epson OR samsung OR lg OR benq",
-        "projetor acer é bom site:.br"
-      ]
+      "espera_por": "falta ficha de modelo da marca"
     },
     {
       "slug": "hy320-vs-a10",
       "silo": "comparativo",
       "tipo": "vs",
       "keyword": "hy320 vs a10",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "espera",
+      "lote": "mapa-18/12",
+      "espera_por": "falta ficha confirmada de a10"
     },
     {
       "slug": "projetor-optoma-e-bom",
@@ -306,10 +343,13 @@
       "keyword": "projetor optoma é bom",
       "status": "pronto",
       "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor optoma é bom manual do fabricante",
-        "projetor optoma é bom suporte oficial epson OR samsung OR lg OR benq",
-        "projetor optoma é bom site:.br"
+      "produtos": [
+        "Optoma HD146X",
+        "Optoma UHD35",
+        "Optoma UHD38",
+        "Optoma HD28HDR",
+        "Optoma GT2000HDR",
+        "Optoma GT1080HDR"
       ]
     },
     {
@@ -323,10 +363,12 @@
     {
       "slug": "projetor-hy350",
       "silo": "mini-projetor",
-      "tipo": "review",
+      "tipo": "guia",
       "keyword": "projetor hy350",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "espera",
+      "lote": "mapa-18/12",
+      "modelo": "review",
+      "espera_por": "falta ficha confirmada do modelo"
     },
     {
       "slug": "projetor-dangbei-e-bom",
@@ -335,10 +377,12 @@
       "keyword": "projetor dangbei é bom",
       "status": "pronto",
       "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor dangbei é bom manual do fabricante",
-        "projetor dangbei é bom suporte oficial epson OR samsung OR lg OR benq",
-        "projetor dangbei é bom site:.br"
+      "produtos": [
+        "Dangbei Atom",
+        "Dangbei Freedo",
+        "Dangbei Neo",
+        "Dangbei N2",
+        "Dangbei DBOX02 Pro"
       ]
     },
     {
@@ -356,10 +400,14 @@
       "keyword": "qual a melhor marca de projetor",
       "status": "pronto",
       "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "qual a melhor marca de projetor manual do fabricante",
-        "qual a melhor marca de projetor suporte oficial epson OR samsung OR lg OR benq",
-        "qual a melhor marca de projetor site:.br"
+      "produtos": [
+        "Epson EF-12",
+        "BenQ GV31",
+        "LG CineBeam PF510Q",
+        "Samsung The Freestyle 1ª geração",
+        "XGIMI Elfin Flip",
+        "Anker Nebula Capsule 3 Laser",
+        "Magcubic HY300 Pro"
       ]
     },
     {
@@ -368,20 +416,17 @@
       "tipo": "vs",
       "keyword": "hy300 vs samsung freestyle",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "titulo_sugerido": "Magcubic HY300 ou Samsung The Freestyle 2ª geração"
     },
     {
       "slug": "projetor-everycom-e-bom",
       "silo": "marcas",
       "tipo": "guia",
       "keyword": "projetor everycom é bom",
-      "status": "pronto",
+      "status": "espera",
       "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor everycom é bom manual do fabricante",
-        "projetor everycom é bom suporte oficial epson OR samsung OR lg OR benq",
-        "projetor everycom é bom site:.br"
-      ]
+      "espera_por": "falta ficha de modelo da marca"
     },
     {
       "slug": "melhor-projetor-ate-2000-reais",
@@ -394,10 +439,12 @@
     {
       "slug": "projetor-a10-android-tv",
       "silo": "mini-projetor",
-      "tipo": "review",
+      "tipo": "guia",
       "keyword": "projetor a10 android tv",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "espera",
+      "lote": "mapa-18/12",
+      "modelo": "review",
+      "espera_por": "falta ficha confirmada do modelo"
     },
     {
       "slug": "projetor-viewsonic-e-bom",
@@ -406,10 +453,13 @@
       "keyword": "projetor viewsonic é bom",
       "status": "pronto",
       "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor viewsonic é bom manual do fabricante",
-        "projetor viewsonic é bom suporte oficial epson OR samsung OR lg OR benq",
-        "projetor viewsonic é bom site:.br"
+      "produtos": [
+        "ViewSonic PX701HD",
+        "ViewSonic PX701-4K",
+        "ViewSonic PA503S",
+        "ViewSonic PA503W",
+        "ViewSonic PA502S",
+        "ViewSonic X1"
       ]
     },
     {
@@ -426,12 +476,7 @@
       "tipo": "guia",
       "keyword": "como conectar projetor no celular",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "como conectar projetor no celular manual do fabricante",
-        "como conectar projetor no celular suporte oficial epson OR samsung OR lg OR benq",
-        "como conectar projetor no celular site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "hy320-vs-hy320-mini",
@@ -439,7 +484,8 @@
       "tipo": "vs",
       "keyword": "hy320 vs hy320 mini",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "titulo_sugerido": "Magcubic HY320 ou Magcubic HY320 Mini"
     },
     {
       "slug": "como-espelhar-celular-no-projetor",
@@ -447,12 +493,7 @@
       "tipo": "guia",
       "keyword": "como espelhar celular no projetor",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "como espelhar celular no projetor manual do fabricante",
-        "como espelhar celular no projetor suporte oficial epson OR samsung OR lg OR benq",
-        "como espelhar celular no projetor site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-projetor-4k",
@@ -465,10 +506,17 @@
     {
       "slug": "samsung-freestyle-2-vale-a-pena",
       "silo": "mini-projetor",
-      "tipo": "review",
+      "tipo": "guia",
       "keyword": "samsung freestyle 2 vale a pena",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "modelo": "review",
+      "produtos": [
+        "Samsung The Freestyle 2ª geração",
+        "XGIMI Elfin Flip",
+        "Wanbo T6 Max",
+        "Samsung The Freestyle 1ª geração"
+      ]
     },
     {
       "slug": "como-conectar-iphone-no-projetor",
@@ -476,12 +524,7 @@
       "tipo": "guia",
       "keyword": "como conectar iphone no projetor",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "como conectar iphone no projetor manual do fabricante",
-        "como conectar iphone no projetor suporte oficial epson OR samsung OR lg OR benq",
-        "como conectar iphone no projetor site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-4k-ate-1000-reais",
@@ -498,10 +541,8 @@
       "keyword": "projetor hy300 como conectar no celular",
       "status": "pronto",
       "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor hy300 como conectar no celular manual do fabricante",
-        "projetor hy300 como conectar no celular suporte oficial epson OR samsung OR lg OR benq",
-        "projetor hy300 como conectar no celular site:.br"
+      "produtos": [
+        "Magcubic HY300"
       ]
     },
     {
@@ -510,7 +551,8 @@
       "tipo": "vs",
       "keyword": "hy300 vs hy310",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "titulo_sugerido": "Magcubic HY300 ou Magcubic HY310"
     },
     {
       "slug": "como-conectar-projetor-no-notebook",
@@ -518,12 +560,7 @@
       "tipo": "guia",
       "keyword": "como conectar projetor no notebook",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "como conectar projetor no notebook manual do fabricante",
-        "como conectar projetor no notebook suporte oficial epson OR samsung OR lg OR benq",
-        "como conectar projetor no notebook site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-projetor-para-ambientes-claros",
@@ -536,10 +573,17 @@
     {
       "slug": "xgimi-mogo-2-pro-vale-a-pena",
       "silo": "mini-projetor",
-      "tipo": "review",
+      "tipo": "guia",
       "keyword": "xgimi mogo 2 pro vale a pena",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "modelo": "review",
+      "produtos": [
+        "XGIMI MoGo 2 Pro",
+        "XGIMI Elfin Flip",
+        "XGIMI MoGo 2",
+        "Anker Nebula Mars 3 Air"
+      ]
     },
     {
       "slug": "como-conectar-xbox-no-projetor",
@@ -547,12 +591,7 @@
       "tipo": "guia",
       "keyword": "como conectar xbox no projetor",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "como conectar xbox no projetor manual do fabricante",
-        "como conectar xbox no projetor suporte oficial epson OR samsung OR lg OR benq",
-        "como conectar xbox no projetor site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-projetor-para-assistir-de-dia",
@@ -568,12 +607,7 @@
       "tipo": "guia",
       "keyword": "como conectar ps5 no projetor",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "como conectar ps5 no projetor manual do fabricante",
-        "como conectar ps5 no projetor suporte oficial epson OR samsung OR lg OR benq",
-        "como conectar ps5 no projetor site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "hy320-vs-bettdow-ac1066",
@@ -581,7 +615,8 @@
       "tipo": "vs",
       "keyword": "hy320 vs bettdow ac1066",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "titulo_sugerido": "Magcubic HY320 ou Bettdow AC1066"
     },
     {
       "slug": "como-conectar-caixa-de-som-no-projetor",
@@ -589,12 +624,7 @@
       "tipo": "guia",
       "keyword": "como conectar caixa de som no projetor",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "como conectar caixa de som no projetor manual do fabricante",
-        "como conectar caixa de som no projetor suporte oficial epson OR samsung OR lg OR benq",
-        "como conectar caixa de som no projetor site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-projetor-para-quarto",
@@ -607,10 +637,17 @@
     {
       "slug": "nebula-capsule-3-laser",
       "silo": "mini-projetor",
-      "tipo": "review",
+      "tipo": "guia",
       "keyword": "nebula capsule 3 laser",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "modelo": "review",
+      "produtos": [
+        "Anker Nebula Capsule 3 Laser",
+        "BenQ GV31",
+        "BenQ GV30",
+        "Magcubic HY320 Mini"
+      ]
     },
     {
       "slug": "projetor-tem-bluetooth",
@@ -618,12 +655,7 @@
       "tipo": "guia",
       "keyword": "projetor tem bluetooth",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor tem bluetooth manual do fabricante",
-        "projetor tem bluetooth suporte oficial epson OR samsung OR lg OR benq",
-        "projetor tem bluetooth site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-projetor-para-substituir-tv",
@@ -639,20 +671,16 @@
       "tipo": "guia",
       "keyword": "o que é lúmens ansi",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "o que é lúmens ansi manual do fabricante",
-        "o que é lúmens ansi suporte oficial epson OR samsung OR lg OR benq",
-        "o que é lúmens ansi site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "hy320-vs-hy400",
       "silo": "comparativo",
       "tipo": "vs",
       "keyword": "hy320 vs hy400",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "espera",
+      "lote": "mapa-18/12",
+      "espera_por": "falta ficha confirmada de hy400"
     },
     {
       "slug": "lumens-ansi-e-lumens-led-diferenca",
@@ -660,12 +688,7 @@
       "tipo": "guia",
       "keyword": "lúmens ansi e lúmens led diferença",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "lúmens ansi e lúmens led diferença manual do fabricante",
-        "lúmens ansi e lúmens led diferença suporte oficial epson OR samsung OR lg OR benq",
-        "lúmens ansi e lúmens led diferença site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-projetor-para-assistir-futebol",
@@ -678,10 +701,17 @@
     {
       "slug": "xgimi-halo-plus-vale-a-pena",
       "silo": "mini-projetor",
-      "tipo": "review",
+      "tipo": "guia",
       "keyword": "xgimi halo plus vale a pena",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "modelo": "review",
+      "produtos": [
+        "XGIMI Halo+",
+        "Wanbo TT",
+        "LG CineBeam PF50KS",
+        "XGIMI Elfin"
+      ]
     },
     {
       "slug": "quantos-lumens-precisa-um-projetor",
@@ -689,12 +719,7 @@
       "tipo": "guia",
       "keyword": "quantos lúmens precisa um projetor",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "quantos lúmens precisa um projetor manual do fabricante",
-        "quantos lúmens precisa um projetor suporte oficial epson OR samsung OR lg OR benq",
-        "quantos lúmens precisa um projetor site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-projetor-para-xbox",
@@ -710,12 +735,7 @@
       "tipo": "guia",
       "keyword": "quantos lúmens para assistir de dia",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "quantos lúmens para assistir de dia manual do fabricante",
-        "quantos lúmens para assistir de dia suporte oficial epson OR samsung OR lg OR benq",
-        "quantos lúmens para assistir de dia site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-ou-tv",
@@ -731,12 +751,7 @@
       "tipo": "guia",
       "keyword": "o que é 4k nativo em projetor",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "o que é 4k nativo em projetor manual do fabricante",
-        "o que é 4k nativo em projetor suporte oficial epson OR samsung OR lg OR benq",
-        "o que é 4k nativo em projetor site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-projetor-para-ps5",
@@ -749,10 +764,12 @@
     {
       "slug": "mini-projetor-aoc-e-bom",
       "silo": "mini-projetor",
-      "tipo": "review",
+      "tipo": "guia",
       "keyword": "mini projetor aoc é bom",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "espera",
+      "lote": "mapa-18/12",
+      "modelo": "review",
+      "espera_por": "falta ficha confirmada do modelo"
     },
     {
       "slug": "projetor-4k-suportado-e-4k-de-verdade",
@@ -760,12 +777,7 @@
       "tipo": "guia",
       "keyword": "projetor 4k suportado é 4k de verdade",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor 4k suportado é 4k de verdade manual do fabricante",
-        "projetor 4k suportado é 4k de verdade suporte oficial epson OR samsung OR lg OR benq",
-        "projetor 4k suportado é 4k de verdade site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-projetor-para-jogos",
@@ -781,12 +793,7 @@
       "tipo": "guia",
       "keyword": "o que é pixel shift",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "o que é pixel shift manual do fabricante",
-        "o que é pixel shift suporte oficial epson OR samsung OR lg OR benq",
-        "o que é pixel shift site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-ou-tv-no-quarto",
@@ -802,12 +809,7 @@
       "tipo": "guia",
       "keyword": "o que é razão de projeção",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "o que é razão de projeção manual do fabricante",
-        "o que é razão de projeção suporte oficial epson OR samsung OR lg OR benq",
-        "o que é razão de projeção site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-projetor-portatil",
@@ -820,10 +822,17 @@
     {
       "slug": "projetor-magcubic-e-bom",
       "silo": "mini-projetor",
-      "tipo": "review",
+      "tipo": "guia",
       "keyword": "projetor magcubic é bom",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "modelo": "review",
+      "produtos": [
+        "Magcubic HY300",
+        "Magcubic HY320",
+        "Magcubic HY300 Pro",
+        "Xiaomi Smart Projector L1"
+      ]
     },
     {
       "slug": "resolucao-nativa-de-projetor",
@@ -831,12 +840,7 @@
       "tipo": "guia",
       "keyword": "resolução nativa de projetor",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "resolução nativa de projetor manual do fabricante",
-        "resolução nativa de projetor suporte oficial epson OR samsung OR lg OR benq",
-        "resolução nativa de projetor site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-projetor-android",
@@ -852,12 +856,7 @@
       "tipo": "guia",
       "keyword": "contraste de projetor o que significa",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "contraste de projetor o que significa manual do fabricante",
-        "contraste de projetor o que significa suporte oficial epson OR samsung OR lg OR benq",
-        "contraste de projetor o que significa site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-ou-tv-qual-gasta-mais-energia",
@@ -873,12 +872,7 @@
       "tipo": "guia",
       "keyword": "keystone e correção de imagem do projetor",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "keystone e correção de imagem do projetor manual do fabricante",
-        "keystone e correção de imagem do projetor suporte oficial epson OR samsung OR lg OR benq",
-        "keystone e correção de imagem do projetor site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-projetor-com-netflix-oficial",
@@ -891,10 +885,17 @@
     {
       "slug": "wanbo-t2-max-vale-a-pena",
       "silo": "mini-projetor",
-      "tipo": "review",
+      "tipo": "guia",
       "keyword": "wanbo t2 max vale a pena",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "modelo": "review",
+      "produtos": [
+        "Wanbo T2 Max New",
+        "Magcubic HY320 Pro",
+        "LG CineBeam PF510Q",
+        "Dangbei Freedo"
+      ]
     },
     {
       "slug": "projetor-hy300-e-4k",
@@ -903,10 +904,8 @@
       "keyword": "projetor hy300 é 4k",
       "status": "pronto",
       "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor hy300 é 4k manual do fabricante",
-        "projetor hy300 é 4k suporte oficial epson OR samsung OR lg OR benq",
-        "projetor hy300 é 4k site:.br"
+      "produtos": [
+        "Magcubic HY300"
       ]
     },
     {
@@ -924,10 +923,8 @@
       "keyword": "quantos lúmens tem o hy300",
       "status": "pronto",
       "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "quantos lúmens tem o hy300 manual do fabricante",
-        "quantos lúmens tem o hy300 suporte oficial epson OR samsung OR lg OR benq",
-        "quantos lúmens tem o hy300 site:.br"
+      "produtos": [
+        "Magcubic HY300"
       ]
     },
     {
@@ -945,10 +942,8 @@
       "keyword": "quantos lúmens tem o hy320",
       "status": "pronto",
       "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "quantos lúmens tem o hy320 manual do fabricante",
-        "quantos lúmens tem o hy320 suporte oficial epson OR samsung OR lg OR benq",
-        "quantos lúmens tem o hy320 site:.br"
+      "produtos": [
+        "Magcubic HY320"
       ]
     },
     {
@@ -962,10 +957,17 @@
     {
       "slug": "dangbei-atom-vale-a-pena",
       "silo": "mini-projetor",
-      "tipo": "review",
+      "tipo": "guia",
       "keyword": "dangbei atom vale a pena",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "modelo": "review",
+      "produtos": [
+        "Dangbei Atom",
+        "Epson EF-12",
+        "Epson EF-21",
+        "Epson EF-22"
+      ]
     },
     {
       "slug": "distancia-do-projetor-para-100-polegadas",
@@ -973,12 +975,7 @@
       "tipo": "guia",
       "keyword": "distância do projetor para 100 polegadas",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "distância do projetor para 100 polegadas manual do fabricante",
-        "distância do projetor para 100 polegadas suporte oficial epson OR samsung OR lg OR benq",
-        "distância do projetor para 100 polegadas site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-projetor-de-curta-distancia",
@@ -994,12 +991,7 @@
       "tipo": "guia",
       "keyword": "qual distância do projetor para a parede",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "qual distância do projetor para a parede manual do fabricante",
-        "qual distância do projetor para a parede suporte oficial epson OR samsung OR lg OR benq",
-        "qual distância do projetor para a parede site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-lcd-ou-dlp",
@@ -1015,12 +1007,7 @@
       "tipo": "guia",
       "keyword": "tamanho de tela ideal para projetor",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "tamanho de tela ideal para projetor manual do fabricante",
-        "tamanho de tela ideal para projetor suporte oficial epson OR samsung OR lg OR benq",
-        "tamanho de tela ideal para projetor site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-projetor-ultra-curta-distancia",
@@ -1033,10 +1020,17 @@
     {
       "slug": "epson-home-cinema-2350-vale-a-pena",
       "silo": "projetor",
-      "tipo": "review",
+      "tipo": "guia",
       "keyword": "epson home cinema 2350 vale a pena",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "modelo": "review",
+      "produtos": [
+        "Epson Home Cinema 2350",
+        "Epson Home Cinema 2250",
+        "BenQ X3000i",
+        "Epson EpiqVision Flex CO-FH02"
+      ]
     },
     {
       "slug": "projetor-precisa-de-tela",
@@ -1044,12 +1038,7 @@
       "tipo": "guia",
       "keyword": "projetor precisa de tela",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor precisa de tela manual do fabricante",
-        "projetor precisa de tela suporte oficial epson OR samsung OR lg OR benq",
-        "projetor precisa de tela site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-projetor-para-area-externa",
@@ -1065,12 +1054,7 @@
       "tipo": "guia",
       "keyword": "projetor em parede branca funciona",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor em parede branca funciona manual do fabricante",
-        "projetor em parede branca funciona suporte oficial epson OR samsung OR lg OR benq",
-        "projetor em parede branca funciona site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "benq-ou-epson",
@@ -1086,12 +1070,7 @@
       "tipo": "guia",
       "keyword": "tinta para parede de projetor",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "tinta para parede de projetor manual do fabricante",
-        "tinta para parede de projetor suporte oficial epson OR samsung OR lg OR benq",
-        "tinta para parede de projetor site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-projetor-full-hd-nativo",
@@ -1104,10 +1083,17 @@
     {
       "slug": "benq-tk700sti-vale-a-pena",
       "silo": "projetor",
-      "tipo": "review",
+      "tipo": "guia",
       "keyword": "benq tk700sti vale a pena",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "modelo": "review",
+      "produtos": [
+        "BenQ TK700STi",
+        "BenQ TH671ST",
+        "Optoma GT2000HDR",
+        "Optoma GT1080HDR"
+      ]
     },
     {
       "slug": "projetor-precisa-estar-escuro",
@@ -1115,12 +1101,7 @@
       "tipo": "guia",
       "keyword": "projetor precisa estar escuro",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor precisa estar escuro manual do fabricante",
-        "projetor precisa estar escuro suporte oficial epson OR samsung OR lg OR benq",
-        "projetor precisa estar escuro site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-projetor-epson",
@@ -1136,12 +1117,7 @@
       "tipo": "guia",
       "keyword": "como assistir projetor de dia",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "como assistir projetor de dia manual do fabricante",
-        "como assistir projetor de dia suporte oficial epson OR samsung OR lg OR benq",
-        "como assistir projetor de dia site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "samsung-freestyle-vs-xgimi-mogo-2-pro",
@@ -1149,7 +1125,8 @@
       "tipo": "vs",
       "keyword": "samsung freestyle vs xgimi mogo 2 pro",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "titulo_sugerido": "Samsung The Freestyle 2ª geração ou XGIMI MoGo 2 Pro"
     },
     {
       "slug": "como-melhorar-a-imagem-do-projetor",
@@ -1157,12 +1134,7 @@
       "tipo": "guia",
       "keyword": "como melhorar a imagem do projetor",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "como melhorar a imagem do projetor manual do fabricante",
-        "como melhorar a imagem do projetor suporte oficial epson OR samsung OR lg OR benq",
-        "como melhorar a imagem do projetor site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-projetor-xiaomi",
@@ -1175,10 +1147,12 @@
     {
       "slug": "lg-cinebeam-hu70ls-vale-a-pena",
       "silo": "projetor",
-      "tipo": "review",
+      "tipo": "guia",
       "keyword": "lg cinebeam hu70ls vale a pena",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "espera",
+      "lote": "mapa-18/12",
+      "modelo": "review",
+      "espera_por": "falta ficha confirmada do modelo"
     },
     {
       "slug": "como-deixar-a-imagem-do-projetor-mais-nitida",
@@ -1186,12 +1160,7 @@
       "tipo": "guia",
       "keyword": "como deixar a imagem do projetor mais nítida",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "como deixar a imagem do projetor mais nítida manual do fabricante",
-        "como deixar a imagem do projetor mais nítida suporte oficial epson OR samsung OR lg OR benq",
-        "como deixar a imagem do projetor mais nítida site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-projetor-para-home-theater",
@@ -1208,10 +1177,8 @@
       "keyword": "projetor hy300 erro netflix",
       "status": "pronto",
       "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor hy300 erro netflix manual do fabricante",
-        "projetor hy300 erro netflix suporte oficial epson OR samsung OR lg OR benq",
-        "projetor hy300 erro netflix site:.br"
+      "produtos": [
+        "Magcubic HY300"
       ]
     },
     {
@@ -1220,7 +1187,8 @@
       "tipo": "vs",
       "keyword": "epson home cinema 2350 vs benq tk700sti",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "titulo_sugerido": "Epson Home Cinema 2350 ou BenQ TK700STi"
     },
     {
       "slug": "projetor-nao-abre-netflix",
@@ -1228,12 +1196,7 @@
       "tipo": "guia",
       "keyword": "projetor não abre netflix",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor não abre netflix manual do fabricante",
-        "projetor não abre netflix suporte oficial epson OR samsung OR lg OR benq",
-        "projetor não abre netflix site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-projetor-para-dar-aula",
@@ -1246,10 +1209,17 @@
     {
       "slug": "epson-powerlite-e20-e-bom",
       "silo": "projetor",
-      "tipo": "review",
+      "tipo": "guia",
       "keyword": "epson powerlite e20 é bom",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "modelo": "review",
+      "produtos": [
+        "Epson PowerLite E20",
+        "ViewSonic PA502S",
+        "Epson PowerLite E24",
+        "Epson PowerLite X49"
+      ]
     },
     {
       "slug": "qual-projetor-aceita-netflix",
@@ -1257,12 +1227,7 @@
       "tipo": "guia",
       "keyword": "qual projetor aceita netflix",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "qual projetor aceita netflix manual do fabricante",
-        "qual projetor aceita netflix suporte oficial epson OR samsung OR lg OR benq",
-        "qual projetor aceita netflix site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-projetor-para-igreja",
@@ -1278,12 +1243,7 @@
       "tipo": "guia",
       "keyword": "projetor com netflix licenciado",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor com netflix licenciado manual do fabricante",
-        "projetor com netflix licenciado suporte oficial epson OR samsung OR lg OR benq",
-        "projetor com netflix licenciado site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "xgimi-halo-plus-vs-nebula-mars-3-air",
@@ -1291,7 +1251,8 @@
       "tipo": "vs",
       "keyword": "xgimi halo plus vs nebula mars 3 air",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "titulo_sugerido": "XGIMI Halo+ ou Anker Nebula Mars 3 Air"
     },
     {
       "slug": "projetor-nao-abre-youtube",
@@ -1299,12 +1260,7 @@
       "tipo": "guia",
       "keyword": "projetor não abre youtube",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor não abre youtube manual do fabricante",
-        "projetor não abre youtube suporte oficial epson OR samsung OR lg OR benq",
-        "projetor não abre youtube site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-projetor-para-empresa",
@@ -1317,10 +1273,17 @@
     {
       "slug": "epson-epiqvision-mini-ef12",
       "silo": "projetor",
-      "tipo": "review",
+      "tipo": "guia",
       "keyword": "epson epiqvision mini ef12",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "modelo": "review",
+      "produtos": [
+        "Epson EF-12",
+        "Epson EF-21",
+        "Epson EF-22",
+        "Anker Nebula Mars 3"
+      ]
     },
     {
       "slug": "projetor-nao-conecta-wifi",
@@ -1328,12 +1291,7 @@
       "tipo": "guia",
       "keyword": "projetor não conecta wifi",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor não conecta wifi manual do fabricante",
-        "projetor não conecta wifi suporte oficial epson OR samsung OR lg OR benq",
-        "projetor não conecta wifi site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-projetor-com-bluetooth",
@@ -1349,12 +1307,7 @@
       "tipo": "guia",
       "keyword": "projetor não aparece imagem",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor não aparece imagem manual do fabricante",
-        "projetor não aparece imagem suporte oficial epson OR samsung OR lg OR benq",
-        "projetor não aparece imagem site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-4k-nativo-ou-pixel-shift",
@@ -1370,12 +1323,7 @@
       "tipo": "guia",
       "keyword": "projetor não liga",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor não liga manual do fabricante",
-        "projetor não liga suporte oficial epson OR samsung OR lg OR benq",
-        "projetor não liga site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-projetor-com-som-bom",
@@ -1388,10 +1336,17 @@
     {
       "slug": "nebula-mars-3-air",
       "silo": "projetor",
-      "tipo": "review",
+      "tipo": "guia",
       "keyword": "nebula mars 3 air",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "modelo": "review",
+      "produtos": [
+        "Anker Nebula Mars 3 Air",
+        "XGIMI Elfin Flip",
+        "XGIMI MoGo 2",
+        "XGIMI MoGo 2 Pro"
+      ]
     },
     {
       "slug": "projetor-apagando-a-tela",
@@ -1399,12 +1354,7 @@
       "tipo": "guia",
       "keyword": "projetor apagando a tela",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor apagando a tela manual do fabricante",
-        "projetor apagando a tela suporte oficial epson OR samsung OR lg OR benq",
-        "projetor apagando a tela site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-projetor-silencioso",
@@ -1420,12 +1370,7 @@
       "tipo": "guia",
       "keyword": "projetor travado na tela inicial",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor travado na tela inicial manual do fabricante",
-        "projetor travado na tela inicial suporte oficial epson OR samsung OR lg OR benq",
-        "projetor travado na tela inicial site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-ou-data-show",
@@ -1441,12 +1386,7 @@
       "tipo": "guia",
       "keyword": "projetor esquentando e desligando",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor esquentando e desligando manual do fabricante",
-        "projetor esquentando e desligando suporte oficial epson OR samsung OR lg OR benq",
-        "projetor esquentando e desligando site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-mini-projetor",
@@ -1459,10 +1399,17 @@
     {
       "slug": "wanbo-x5-pro-vale-a-pena",
       "silo": "projetor",
-      "tipo": "review",
+      "tipo": "guia",
       "keyword": "wanbo x5 pro vale a pena",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "modelo": "review",
+      "produtos": [
+        "Wanbo X5 Pro",
+        "Epson EpiqVision Flex CO-FH02",
+        "Wanbo X5",
+        "Wanbo Mozart 1 Pro"
+      ]
     },
     {
       "slug": "projetor-nao-reconhece-hdmi",
@@ -1470,12 +1417,7 @@
       "tipo": "guia",
       "keyword": "projetor não reconhece hdmi",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor não reconhece hdmi manual do fabricante",
-        "projetor não reconhece hdmi suporte oficial epson OR samsung OR lg OR benq",
-        "projetor não reconhece hdmi site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "mini-projetor-bom-e-barato",
@@ -1491,12 +1433,7 @@
       "tipo": "guia",
       "keyword": "projetor sem som",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor sem som manual do fabricante",
-        "projetor sem som suporte oficial epson OR samsung OR lg OR benq",
-        "projetor sem som site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "tela-ou-parede-para-projetor",
@@ -1512,12 +1449,7 @@
       "tipo": "guia",
       "keyword": "projetor com mancha na imagem",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor com mancha na imagem manual do fabricante",
-        "projetor com mancha na imagem suporte oficial epson OR samsung OR lg OR benq",
-        "projetor com mancha na imagem site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-mini-projetor-4k",
@@ -1530,10 +1462,12 @@
     {
       "slug": "xgimi-horizon-s-pro",
       "silo": "projetor",
-      "tipo": "review",
+      "tipo": "guia",
       "keyword": "xgimi horizon s pro",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "espera",
+      "lote": "mapa-18/12",
+      "modelo": "review",
+      "espera_por": "falta ficha confirmada do modelo"
     },
     {
       "slug": "projetor-com-imagem-amarelada",
@@ -1541,12 +1475,7 @@
       "tipo": "guia",
       "keyword": "projetor com imagem amarelada",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor com imagem amarelada manual do fabricante",
-        "projetor com imagem amarelada suporte oficial epson OR samsung OR lg OR benq",
-        "projetor com imagem amarelada site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-mini-projetor-para-celular",
@@ -1562,12 +1491,7 @@
       "tipo": "guia",
       "keyword": "projetor fazendo barulho",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor fazendo barulho manual do fabricante",
-        "projetor fazendo barulho suporte oficial epson OR samsung OR lg OR benq",
-        "projetor fazendo barulho site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-full-hd-ou-4k",
@@ -1583,12 +1507,7 @@
       "tipo": "guia",
       "keyword": "como atualizar o projetor",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "como atualizar o projetor manual do fabricante",
-        "como atualizar o projetor suporte oficial epson OR samsung OR lg OR benq",
-        "como atualizar o projetor site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-mini-projetor-android",
@@ -1601,10 +1520,12 @@
     {
       "slug": "benq-w1800-vale-a-pena",
       "silo": "projetor",
-      "tipo": "review",
+      "tipo": "guia",
       "keyword": "benq w1800 vale a pena",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "espera",
+      "lote": "mapa-18/12",
+      "modelo": "review",
+      "espera_por": "falta ficha confirmada do modelo"
     },
     {
       "slug": "projetor-pode-ficar-ligado-o-dia-todo",
@@ -1612,12 +1533,7 @@
       "tipo": "guia",
       "keyword": "projetor pode ficar ligado o dia todo",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor pode ficar ligado o dia todo manual do fabricante",
-        "projetor pode ficar ligado o dia todo suporte oficial epson OR samsung OR lg OR benq",
-        "projetor pode ficar ligado o dia todo site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "mini-projetor-com-bateria",
@@ -1633,12 +1549,7 @@
       "tipo": "guia",
       "keyword": "vida útil de projetor led",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "vida útil de projetor led manual do fabricante",
-        "vida útil de projetor led suporte oficial epson OR samsung OR lg OR benq",
-        "vida útil de projetor led site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "mini-projetor-ou-projetor-de-sala",
@@ -1654,12 +1565,7 @@
       "tipo": "guia",
       "keyword": "projetor gasta muita energia",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor gasta muita energia manual do fabricante",
-        "projetor gasta muita energia suporte oficial epson OR samsung OR lg OR benq",
-        "projetor gasta muita energia site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-mini-projetor-para-quarto",
@@ -1672,10 +1578,17 @@
     {
       "slug": "lg-cinebeam-pf50ks",
       "silo": "projetor",
-      "tipo": "review",
+      "tipo": "guia",
       "keyword": "lg cinebeam pf50ks",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "modelo": "review",
+      "produtos": [
+        "LG CineBeam PF50KS",
+        "XGIMI Elfin",
+        "Wanbo TT",
+        "Wanbo T6 Max"
+      ]
     },
     {
       "slug": "projetor-pode-ficar-de-cabeca-para-baixo",
@@ -1683,12 +1596,7 @@
       "tipo": "guia",
       "keyword": "projetor pode ficar de cabeça para baixo",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor pode ficar de cabeça para baixo manual do fabricante",
-        "projetor pode ficar de cabeça para baixo suporte oficial epson OR samsung OR lg OR benq",
-        "projetor pode ficar de cabeça para baixo site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-tela-para-projetor",
@@ -1704,12 +1612,7 @@
       "tipo": "guia",
       "keyword": "projetor precisa de internet",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor precisa de internet manual do fabricante",
-        "projetor precisa de internet suporte oficial epson OR samsung OR lg OR benq",
-        "projetor precisa de internet site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "hy320-vs-vevshao-a12",
@@ -1717,7 +1620,8 @@
       "tipo": "vs",
       "keyword": "hy320 vs vevshao a12",
       "status": "pronto",
-      "lote": "mapa-18/12"
+      "lote": "mapa-18/12",
+      "titulo_sugerido": "Magcubic HY320 ou Vevshao A12"
     },
     {
       "slug": "projetor-tem-tv-aberta",
@@ -1725,12 +1629,7 @@
       "tipo": "guia",
       "keyword": "projetor tem tv aberta",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor tem tv aberta manual do fabricante",
-        "projetor tem tv aberta suporte oficial epson OR samsung OR lg OR benq",
-        "projetor tem tv aberta site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "tela-para-projetor-100-polegadas",
@@ -1746,12 +1645,7 @@
       "tipo": "guia",
       "keyword": "projetor precisa de antena",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor precisa de antena manual do fabricante",
-        "projetor precisa de antena suporte oficial epson OR samsung OR lg OR benq",
-        "projetor precisa de antena site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "tela-para-projetor-120-polegadas",
@@ -1767,20 +1661,16 @@
       "tipo": "guia",
       "keyword": "como instalar projetor no teto",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "como instalar projetor no teto manual do fabricante",
-        "como instalar projetor no teto suporte oficial epson OR samsung OR lg OR benq",
-        "como instalar projetor no teto site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "lg-hu70ls-vs-epson-2350",
       "silo": "comparativo",
       "tipo": "vs",
       "keyword": "lg hu70ls vs epson 2350",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "espera",
+      "lote": "mapa-18/12",
+      "espera_por": "falta ficha confirmada de lg hu70ls"
     },
     {
       "slug": "projetor-vale-a-pena",
@@ -1788,12 +1678,7 @@
       "tipo": "guia",
       "keyword": "projetor vale a pena",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor vale a pena manual do fabricante",
-        "projetor vale a pena suporte oficial epson OR samsung OR lg OR benq",
-        "projetor vale a pena site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "tela-para-projetor-ambiente-claro",
@@ -1809,12 +1694,7 @@
       "tipo": "guia",
       "keyword": "projetor no quarto vale a pena",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor no quarto vale a pena manual do fabricante",
-        "projetor no quarto vale a pena suporte oficial epson OR samsung OR lg OR benq",
-        "projetor no quarto vale a pena site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "tela-para-projetor-retratil",
@@ -1830,12 +1710,7 @@
       "tipo": "guia",
       "keyword": "projetor faz mal para a vista",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor faz mal para a vista manual do fabricante",
-        "projetor faz mal para a vista suporte oficial epson OR samsung OR lg OR benq",
-        "projetor faz mal para a vista site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "como-limpar-a-lente-do-projetor",
@@ -1843,12 +1718,7 @@
       "tipo": "guia",
       "keyword": "como limpar a lente do projetor",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "como limpar a lente do projetor manual do fabricante",
-        "como limpar a lente do projetor suporte oficial epson OR samsung OR lg OR benq",
-        "como limpar a lente do projetor site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "tela-para-projetor-com-tripe",
@@ -1864,20 +1734,16 @@
       "tipo": "guia",
       "keyword": "projetor bivolt ou 110v",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor bivolt ou 110v manual do fabricante",
-        "projetor bivolt ou 110v suporte oficial epson OR samsung OR lg OR benq",
-        "projetor bivolt ou 110v site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-suporte-para-projetor-de-teto",
       "silo": "tela",
       "tipo": "top",
       "keyword": "melhor suporte para projetor de teto",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "espera",
+      "lote": "mapa-18/12",
+      "espera_por": "acessório que não é tela: o robô ainda não tem banco nem filtro para ele"
     },
     {
       "slug": "projetor-lente-selada-o-que-e",
@@ -1885,12 +1751,7 @@
       "tipo": "guia",
       "keyword": "projetor lente selada o que é",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor lente selada o que é manual do fabricante",
-        "projetor lente selada o que é suporte oficial epson OR samsung OR lg OR benq",
-        "projetor lente selada o que é site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "projetor-para-assistir-futebol-funciona",
@@ -1898,20 +1759,16 @@
       "tipo": "guia",
       "keyword": "projetor para assistir futebol funciona",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "projetor para assistir futebol funciona manual do fabricante",
-        "projetor para assistir futebol funciona suporte oficial epson OR samsung OR lg OR benq",
-        "projetor para assistir futebol funciona site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "suporte-de-projetor-para-parede",
       "silo": "tela",
       "tipo": "top",
       "keyword": "suporte de projetor para parede",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "espera",
+      "lote": "mapa-18/12",
+      "espera_por": "acessório que não é tela: o robô ainda não tem banco nem filtro para ele"
     },
     {
       "slug": "input-lag-de-projetor-para-jogos",
@@ -1919,20 +1776,16 @@
       "tipo": "guia",
       "keyword": "input lag de projetor para jogos",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "input lag de projetor para jogos manual do fabricante",
-        "input lag de projetor para jogos suporte oficial epson OR samsung OR lg OR benq",
-        "input lag de projetor para jogos site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-caixa-de-som-para-projetor",
       "silo": "tela",
       "tipo": "top",
       "keyword": "melhor caixa de som para projetor",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "espera",
+      "lote": "mapa-18/12",
+      "espera_por": "acessório que não é tela: o robô ainda não tem banco nem filtro para ele"
     },
     {
       "slug": "como-escolher-um-projetor",
@@ -1940,12 +1793,7 @@
       "tipo": "guia",
       "keyword": "como escolher um projetor",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "como escolher um projetor manual do fabricante",
-        "como escolher um projetor suporte oficial epson OR samsung OR lg OR benq",
-        "como escolher um projetor site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "tela-alr-vale-a-pena",
@@ -1953,12 +1801,7 @@
       "tipo": "guia",
       "keyword": "tela alr vale a pena",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "tela alr vale a pena manual do fabricante",
-        "tela alr vale a pena suporte oficial epson OR samsung OR lg OR benq",
-        "tela alr vale a pena site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "tela-para-projetor-area-externa",
@@ -1974,12 +1817,7 @@
       "tipo": "guia",
       "keyword": "como fazer tela para projetor",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "como fazer tela para projetor manual do fabricante",
-        "como fazer tela para projetor suporte oficial epson OR samsung OR lg OR benq",
-        "como fazer tela para projetor site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-tela-alr-para-projetor",
@@ -1995,12 +1833,7 @@
       "tipo": "guia",
       "keyword": "tela para projetor ou parede pintada",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "tela para projetor ou parede pintada manual do fabricante",
-        "tela para projetor ou parede pintada suporte oficial epson OR samsung OR lg OR benq",
-        "tela para projetor ou parede pintada site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "tela-cinza-ou-branca-para-projetor",
@@ -2008,20 +1841,16 @@
       "tipo": "guia",
       "keyword": "tela cinza ou branca para projetor",
       "status": "pronto",
-      "lote": "mapa-18/12",
-      "buscas_fontes": [
-        "tela cinza ou branca para projetor manual do fabricante",
-        "tela cinza ou branca para projetor suporte oficial epson OR samsung OR lg OR benq",
-        "tela cinza ou branca para projetor site:.br"
-      ]
+      "lote": "mapa-18/12"
     },
     {
       "slug": "melhor-cabo-hdmi-para-projetor",
       "silo": "tela",
       "tipo": "top",
       "keyword": "melhor cabo hdmi para projetor",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "espera",
+      "lote": "mapa-18/12",
+      "espera_por": "acessório que não é tela: o robô ainda não tem banco nem filtro para ele"
     }
   ]
 }
