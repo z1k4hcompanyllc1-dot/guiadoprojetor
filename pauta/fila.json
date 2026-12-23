@@ -504,8 +504,37 @@
       "silo": "projetor",
       "tipo": "top",
       "keyword": "melhor projetor até 1500 reais",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "rascunho",
+      "lote": "mapa-18/12",
+      "title": "Melhor projetor até 1500 reais em 2026: 6 modelos",
+      "nota": 39,
+      "erros": [
+        "nota do revisor: 39 (Há afirmações gerais e de recurso sem apoio na ficha, repetições e ausência de seções de consenso (marca, Android embutido, onde comprar).)"
+      ],
+      "palavras": 3199,
+      "fontes": 2,
+      "custo_usd": 0.1734,
+      "gerado": "2026-12-23T19:07:24.308Z",
+      "h2s": [
+        "Os melhores projetores até R$ 1.500 em 2026",
+        "O que mais dá defeito nos projetores até R$ 1.500",
+        "Projetores até R$ 1.500 que quase entraram",
+        "Resolução nativa ou suportada nos projetores até R$ 1.500",
+        "Lúmens ANSI: qual número olhar ao escolher projetor até R$ 1.500",
+        "Projetor até R$ 1.500 de dia, na sala ou no quarto",
+        "Projetor ou TV: o que compensa até R$ 1.500",
+        "Como escolhemos os projetores até R$ 1.500"
+      ],
+      "lista": [
+        "Magcubic HY450",
+        "Magcubic HY350 Max",
+        "Wanbo T2 Max New",
+        "Magcubic HY310",
+        "Magcubic HY300 Pro+",
+        "Bettdow AC1066"
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "imagem_id": 873241
     },
     {
       "slug": "qual-a-melhor-marca-de-projetor",
