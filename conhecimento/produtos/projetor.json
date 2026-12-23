@@ -359,11 +359,15 @@
    "Voltagem": "Bivolt automático (100 a 240 V)"
   },
   "url": "https://files.support.epson.com/docid/cpd5/cpd59118/source/specifications/reference/ple20_1288/spex_general_ple20_1288.html",
-  "relatos": [],
+  "relatos": [
+   "2. Alcance de la garantía Si Epson recibiera aviso de algún defecto en el producto durante el periodo de garantía, podrá, a su discreción, reparar o reemplazar el producto defectuoso sin costo para el cliente. En el caso de reemplazo, el producto sustituido pasará a ser propiedad de Epson. El producto que servirá de reemplazo podrá ser nuevo o previamente reparado de acuerdo con los estándares de ",
+   "A maioria dos problemas vem de detalhes operacionais, não de defeito de fábrica. Os mais comuns: Ignorar a ventilação/instalação correta — encurta a vida do equipamento e aumenta o consumo. Forçar além da capacidade indicada — sobrecarrega o motor e compromete o resultado. Pular a limpeza/higienização — afeta a qualidade e, em equipamento de alimento, a segurança sanitária. Não conferir voltagem a"
+  ],
   "origem": "fabricante",
   "lidoEm": "2026-12-23",
   "preco": 5002,
-  "precoEm": "2026-12-23"
+  "precoEm": "2026-12-23",
+  "relatosEm": "2026-12-23"
  },
  {
   "nome": "Epson PowerLite X49",
@@ -483,12 +487,15 @@
   },
   "url": "https://files.support.epson.com/docid/cpd6/cpd65863/PT/Appendix/Reference/EB992F/general_specifications_eb992f.html",
   "relatos": [
-   "Compramos e revendemos 2 projetores Epson PowerLite E24 e os dois apresentaram problema no cabo de energia, impedindo a utilização normal ..."
+   "Compramos e revendemos 2 projetores Epson PowerLite E24 e os dois apresentaram problema no cabo de energia, impedindo a utilização normal ...",
+   "1. Garantía limitada de productos Epson® Los productos Epson tienen garantía contra defectos de fabricación y el malfuncionamiento de los materiales utilizados para la fabricación de los mismos siempre y cuando las fallas ocurran bajo las condiciones de uso y manejo detalladas en la documentación del producto. Asimismo, la garantía cubrirá únicamente el periodo especificado en la sección “Cobertur",
+   "O ponto que mais gera frustração não é o brilho, é a resolução. Ele trabalha com resolução XGA, nativa de 1024 por 768 pixels, em proporção 4x3. Isso deixa claro que ele foi pensado para slides, textos e planilhas. O problema começa quando alguém compra esperando usar para filmes, séries ou conteúdo em formato 16x9. Vídeos em widreen não ocupam toda a área projetada. Surgem faixas e perda de aprov"
   ],
   "origem": "fabricante",
   "lidoEm": "2026-12-23",
   "preco": 3676,
-  "precoEm": "2026-12-23"
+  "precoEm": "2026-12-23",
+  "relatosEm": "2026-12-23"
  },
  {
   "nome": "BenQ TH575",
@@ -937,7 +944,10 @@
   "origem": "fabricante",
   "lidoEm": "2026-12-23",
   "preco": 9500,
-  "precoEm": "2026-12-23"
+  "precoEm": "2026-12-23",
+  "relatosEm": "2026-12-23",
+  "oficialEm": "2026-12-23",
+  "oficialTent": 1
  },
  {
   "nome": "Optoma GT2000HDR",
@@ -1487,11 +1497,16 @@
    "Voltagem": "Bivolt"
   },
   "url": "",
-  "relatos": [],
+  "relatos": [
+   "Olá! Sou o Téo da Gazin, seja bem-vindo! Confira as dimensões deste produto e certifique-se de que passará normalmente por supostos elevadores, portas, escadas e/ou corredores de sua moradia.Recomendamos que os produtos sejam instalados por profissionais especializados e não nos responsabilizamos pelo mau uso ou instalação indevida, causando a perda da garantia. Todas as informações divulgadas são"
+  ],
   "origem": "loja",
   "lidoEm": "2026-12-23",
   "preco": 4723,
-  "precoEm": "2026-12-23"
+  "precoEm": "2026-12-23",
+  "relatosEm": "2026-12-23",
+  "oficialEm": "2026-12-23",
+  "oficialTent": 1
  },
  {
   "nome": "Acer H6518STi",
@@ -2856,5 +2871,61 @@
   "oficialTent": 1,
   "preco": 546,
   "precoEm": "2026-12-23"
+ },
+ {
+  "nome": "BenQ MS550",
+  "specs": {
+   "Resolução nativa": "SVGA (site do fabricante)",
+   "Brilho (ANSI lúmens)": "3600",
+   "Relação de contraste (FOFO)": "20,000:1",
+   "Vida útil da fonte de luz\\*": "Normal 5.000 horas/ Eco 10.000 horas/ SmartEco 10.000 horas/ Lampsave 15.000 horas",
+   "ÓPTICO - Distância de projeção": "1.96~2.15",
+   "Ajuste de keystone": "Vertical: ± 40 graus",
+   "Tamanho da imagem": "30\"~300\"",
+   "HDMI": "x2",
+   "USB tipo mini B": "x 1",
+   "RS232 (DB-9 pinos)": "x 1",
+   "Ruído acústico (Típ./Eco.)": "33/29 dBA (modo Normal/Eco)",
+   "Peso líquido (Kg/lb)": "~2.3 kg",
+   "Cartão de garantia (por região)": "x 1"
+  },
+  "relatos": [
+   "Qualquer reclamação dentro do prazo da garantia deve ser acompanhada da prova de compra. Na eventualidade de este produto apresentar qualquer defeito durante o prazo da garantia, a exclusiva obrigação da BenQ e o exclusivo recurso do cliente será a substituição de todas as peças defeituosas (mão-de-obra incluída). Para obter assistência dentro do prazo da garantia, deve comunicar imediatamente os "
+  ],
+  "relatosEm": "2026-12-23",
+  "origem": "loja",
+  "lidoEm": "2026-12-23",
+  "oficialEm": "2026-12-23",
+  "oficialTent": 1
+ },
+ {
+  "nome": "Samsung The Freestyle",
+  "specs": {
+   "Distancia necesaria para 100\"": "2654mm",
+   "Digital Keystone Correction": "Yes",
+   "Brillo (LED Lumen)*": "550 LED Lumen(peak)",
+   "Nivel Sonoro (dB)": "30dB(A) Excluye todo el ruido cuando el proyector está en modo altitud alta",
+   "Bluetooth Audio": "Yes",
+   "Bluetooth de bajo consumo": "Yes",
+   "WiFi Directo": "Yes",
+   "HDMI": "1 (Micro)",
+   "HDMI A / Compatible canal retorno": "Yes",
+   "Wi-Fi": "Yes (WiFi5)",
+   "Bluetooth": "Yes (BT5.2)",
+   "Anynet+ (HDMI-CEC)": "Yes",
+   "Peso del producto": "0.8 kg",
+   "Peso paquete": "1.4 kg"
+  },
+  "url": "https://www.samsung.com/es/business/projectors/the-freestyle/projector-sp-lsp3blaxxe",
+  "relatos": [
+   "Em 07/09/2022, adquiri um projetor Smart Portátil Samsung The Freestyle (Modelo: SP-LSP3BLAXZD) na loja Fast Shop S.A., pelo valor de R$ 5.199,00, conforme Nota Fiscal n 618533 (Série 2). Recentemente, o produto apresentou uma pane grave e repentina no hardware: a imagem projetada tornou-se completamente esverdeada e houve perda total de brilho, inviabilizando o uso. Ressalto que o defeito apresen",
+   "No dia 08/02/2026 acionei o canal oficial Samsung Brasil pelo WhatsApp para relatar um defeito no meu Projetor Samsung The Freestyle 2 (modelo SP-LFF3CLAX, n de série ), ainda dentro da garantia: o aparelho liga e emite ruídos, mas não gera imagem. Como na minha região não há assistência autorizada, fui orientado a despachá-lo pelos Correios, com despesas pela Samsung, para uma assistência indicad",
+   "Título: Samsung Freestyle 2 apresentou defeito após poucos meses de uso possível vício oculto Adquiri uma Samsung Freestyle 2 há aproximadamente um ano e poucos meses, investindo um valor considerável no produto, principalmente pela confiança na marca Samsung e pela qualidade anunciada em suas propagandas. Ao pesquisar sobre o problema, encontrei diversos relatos de consumidores com sintomas semel"
+  ],
+  "relatosEm": "2026-12-23",
+  "origem": "fabricante",
+  "lidoEm": "2026-12-23",
+  "oficialEm": "2026-12-23",
+  "oficialTent": 1
  }
 ]
