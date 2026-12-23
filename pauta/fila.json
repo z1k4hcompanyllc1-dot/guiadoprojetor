@@ -766,8 +766,37 @@
       "silo": "projetor",
       "tipo": "top",
       "keyword": "projetor 4k até 1000 reais",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "rascunho",
+      "lote": "mapa-18/12",
+      "title": "Projetor 4K até 1000 reais: 8 opções em 2026",
+      "nota": 96,
+      "erros": [
+        "sem imagem de capa (a foto foi achada, mas o download falhou)"
+      ],
+      "palavras": 4663,
+      "fontes": 2,
+      "custo_usd": 0.1754,
+      "gerado": "2026-12-23T22:50:59.978Z",
+      "h2s": [
+        "O que mais dá defeito nos projetores até 1000 reais",
+        "Projetores até 1000 reais que quase entraram",
+        "Projetor 4K até 1000 reais é 4K de verdade? Resolução e brilho",
+        "Projetor barato em sala clara: o que esperar da luz, da parede e da tela",
+        "Conectividade, som e Netflix nos projetores até 1000 reais",
+        "Como escolher projetor 4K até 1000 reais: custo-benefício, marca e checklist",
+        "Como escolhemos os projetores até 1000 reais"
+      ],
+      "lista": [
+        "Magcubic HY450",
+        "Magcubic L018",
+        "Wanbo T2 Max New",
+        "Magcubic HY320",
+        "Magcubic HY310",
+        "Magcubic HY300 Pro+",
+        "Bettdow AC1066",
+        "Magcubic HY300"
+      ],
+      "modelo": "claude-sonnet-5-5"
     },
     {
       "slug": "projetor-hy300-como-conectar-no-celular",
