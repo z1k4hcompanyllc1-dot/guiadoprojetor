@@ -1,8 +1,9 @@
 ---
-import { amazonUrl } from '../data/site';
+import { amazonUrl, ehBusca, produtoInfo } from '../data/site';
 interface Props { asin?: string; busca?: string; texto?: string; ghost?: boolean }
-const { asin = '', busca, texto = 'Ver preço na Amazon', ghost = false } = Astro.props;
+const { asin = '', busca, ghost = false } = Astro.props;
+const texto = Astro.props.texto ?? (ehBusca(asin, busca) ? (busca ? `Buscar ${busca} na Amazon` : 'Buscar na Amazon') : 'Ver preço na Amazon');
 ---
-<a class:list={['btn', 'btn-amazon', { ghost }]} href={amazonUrl(asin, busca)} rel="sponsored nofollow noopener" target="_blank">
+{produtoInfo(busca)?.semAmazon ? <p class="fora-amazon">Este modelo não está à venda na Amazon no momento.</p> : <a class:list={['btn', 'btn-amazon', { ghost }]} href={amazonUrl(asin, busca)} rel="sponsored nofollow noopener" target="_blank">
   {texto} <span aria-hidden="true">↗</span>
-</a>
+</a>}

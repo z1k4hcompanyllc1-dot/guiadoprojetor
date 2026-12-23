@@ -42,8 +42,10 @@ export const FERRAMENTAS = [
 ];
 
 const norm = (t: string) => (t || '').toLowerCase().normalize('NFKD').replace(/[^\w]/g, '');
-export const produtoInfo = (nome?: string) => (produtosData.produtos as { nome: string; link: string; foto: string }[]).find((p) => norm(p.nome) === norm(nome || ''));
+export const produtoInfo = (nome?: string) => (produtosData.produtos as { nome: string; link: string; foto: string; semAmazon?: string }[]).find((p) => norm(p.nome) === norm(nome || ''));
 const comTag = (u: string) => (/[?&]tag=/.test(u) ? u : u + (u.includes('?') ? '&' : '?') + 'tag=' + SITE.amazonTag);
+// verdade quando não há link do produto: o botão abre a busca da Amazon, e o texto tem de dizer isso
+export const ehBusca = (asin?: string, busca?: string) => !/^https?:\/\//.test(produtoInfo(busca)?.link?.trim() || '') && !/^[A-Z0-9]{10}$/.test(asin || '') || /amazon\.com\.br\/s\?/.test(produtoInfo(busca)?.link || '');
 export const amazonUrl = (asin: string, busca?: string) =>
   /^https?:\/\//.test(produtoInfo(busca)?.link?.trim() || '') ? comTag(produtoInfo(busca)!.link.trim()) :
   /^[A-Z0-9]{10}$/.test(asin || '')

@@ -68,7 +68,7 @@ if (d.faq.length) schema.push({
         </figure>
       )}
       {h2s.length > 2 && (
-        <details class="toc" open>
+        <details class="toc" open={d.tipo !== 'top'}>
           <summary>Neste guia</summary>
           <ol>{h2s.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
         </details>

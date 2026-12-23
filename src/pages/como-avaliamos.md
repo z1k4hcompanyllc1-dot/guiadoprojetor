@@ -21,8 +21,8 @@ Lemos avaliações de compradores atrás dos defeitos que se repetem: ventoinha 
 ## 5. Uso real no Brasil
 Voltagem, garantia no Brasil, assistência, cabo e app em português e se roda os apps de streaming oficialmente entram na conta.
 
-## Pesos da nota (versão 1, dezembro de 2026)
-Cada projetor das listas recebe uma nota de 0 a 10, calculada a partir da ficha do fabricante e dos relatos públicos de compradores, nunca de estrelas de loja. Os pesos são fixos: Brilho com norma (ANSI/ISO) 30% · resolução nativa e imagem 25% · recursos (foco, keystone, Smart, conexões) 20% · defeitos relatados 15% · custo-benefício 10%. Quando um peso mudar, esta página ganha uma nova versão com a data.
+## Pesos da ordem (versão 1, dezembro de 2026)
+A ordem das listas sai de uma pontuação de 0 a 10, calculada a partir da ficha do fabricante e dos relatos públicos de compradores, nunca de estrelas de loja. Os pesos são fixos: Brilho com norma (ANSI/ISO) 30% · resolução nativa e imagem 25% · recursos (foco, keystone, Smart, conexões) 20% · defeitos relatados 15% · custo-benefício 10%. Quando um peso mudar, esta página ganha uma nova versão com a data.
 
 ## O que nunca fazemos
 - **Não inventamos teste.** Quando tivermos um projetor em mãos, o guia vai dizer e mostrar fotos nossas.

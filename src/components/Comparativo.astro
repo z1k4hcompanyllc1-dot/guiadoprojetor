@@ -1,5 +1,5 @@
 ---
-import { amazonUrl } from '../data/site';
+import { amazonUrl, ehBusca, produtoInfo } from '../data/site';
 interface Item { nome: string; asin: string; ancora?: string; destaque?: string; [k: string]: string | undefined }
 interface Props { colunas: string[]; itens: Item[]; titulo?: string }
 const { colunas, itens, titulo = 'Comparativo rápido' } = Astro.props;
@@ -10,18 +10,19 @@ const slug = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[^\w\s-]/
 <div class="comp">
   <table>
     <caption>{titulo}</caption>
-    <thead><tr><th>Modelo</th>{colunas.map((c) => <th>{c}</th>)}<th></th></tr></thead>
+    <thead><tr><th>Modelo</th>{colunas.map((c) => <th>{c}</th>)}<th>Na loja</th></tr></thead>
     <tbody>
       {itens.map((i) => (
         <tr>
           <td><a href={`#${i.ancora ?? slug(i.nome)}`}><strong>{i.nome}</strong></a>{typeof i.destaque === 'string' && i.destaque && <small>{i.destaque}</small>}</td>
           {colunas.map((c) => <td>{cel(i, c) ?? '-'}</td>)}
-          <td><a class="mini" href={amazonUrl(i.asin, i.nome)} rel="sponsored nofollow noopener" target="_blank">Ver preço</a></td>
+          <td>{produtoInfo(i.nome)?.semAmazon ? <small class="fora">Fora da Amazon</small> : <a class="mini" href={amazonUrl(i.asin, i.nome)} aria-label={`${ehBusca(i.asin, i.nome) ? 'Buscar' : 'Ver preço de'} ${i.nome} na Amazon`} rel="sponsored nofollow noopener" target="_blank">{ehBusca(i.asin, i.nome) ? 'Buscar' : 'Ver preço'}</a>}</td>
         </tr>
       ))}
     </tbody>
   </table>
 </div>
+
 <style>
   .comp { overflow-x: auto; margin: 24px 0; border: 1px solid var(--line); border-radius: var(--radius); }
   table { width: 100%; border-collapse: collapse; font-size: .92rem; min-width: 560px; }

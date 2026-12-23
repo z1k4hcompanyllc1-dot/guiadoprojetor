@@ -2,7 +2,7 @@
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 import BotaoAmazon from './BotaoAmazon.astro';
-import { SITE, produtoInfo } from '../data/site';
+import { produtoInfo } from '../data/site';
 
 interface Props {
   posicao?: number;
@@ -11,7 +11,7 @@ interface Props {
   selo?: string;              // ex: "Melhor custo-benefício"
   imagem?: ImageMetadata;
   imagemAlt?: string;
-  nota?: number;              // 0 a 10
+  nota?: number;              // só nos cards antigos; no card novo serve para ordenar e não aparece
   faixaPreco?: string;        // ex: "R$ 450 a R$ 520 (dez/2026)"
   specs?: Record<string, string>;
   pros?: string[];
@@ -20,23 +20,35 @@ interface Props {
   fujaSe?: string;
   fonte?: string;             // URL da ficha técnica
   fontePreco?: string;        // URL onde o preço foi visto
+  // card novo (22/12): entra quando há veredito. O nome fica no título acima, para não repetir
+  veredito?: string;          // 1 frase: por que este
+  dados?: [string, string, string][]; // [o quê, valor, o que muda na prática], 3 ou 4
+  relato?: string;            // defeito que compradores contaram, com a contagem
+  versus?: string;            // por que ganha ou perde de outro da lista
+  faltam?: string;            // dados que a ficha não traz, numa linha
 }
 const p = Astro.props;
 const fotoPainel = produtoInfo(p.nome)?.foto || '';
 const id = p.nome.toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g, '').trim().replace(/\s+/g, '-');
-const schema = {
-  '@context': 'https://schema.org', '@type': 'Product', name: p.nome,
-  ...(p.imagem ? { image: new URL(p.imagem.src, SITE.url).href } : {}),
-  ...(p.nota !== undefined ? {
-    review: {
-      '@type': 'Review', author: { '@type': 'Organization', name: SITE.name },
-      reviewRating: { '@type': 'Rating', ratingValue: p.nota, bestRating: 10, worstRating: 0 },
-      ...(p.pros?.length ? { positiveNotes: { '@type': 'ItemList', itemListElement: p.pros.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t })) } } : {}),
-      ...(p.contras?.length ? { negativeNotes: { '@type': 'ItemList', itemListElement: p.contras.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t })) } } : {}),
-    },
-  } : {}),
-};
+// Sem marcação Product/Review de propósito: o Google só aceita avaliação de quem usou o produto, e em página de um produto só (22/12/2026).
 ---
+{p.veredito ? (
+<section class="produto novo" id={id}>
+  {p.selo && <span class="selo">{p.selo}</span>}
+  <p class="frase">{p.veredito}</p>
+  {(p.imagem || fotoPainel) && (p.imagem ? <Image src={p.imagem} alt={p.imagemAlt ?? p.nome} widths={[240, 400]} sizes="220px" class="foto" /> : <img src={fotoPainel} alt={p.imagemAlt ?? p.nome} width="220" height="220" loading="lazy" decoding="async" class="foto" />)}
+  {p.dados && <dl class="dados">{p.dados.map(([k, v, muda]) => <div><dt>{k}</dt><dd><strong style="display:block">{v}</strong> <span>{muda}</span></dd></div>)}</dl>}
+  {p.pros?.length && <ul class="bons">{p.pros.map((t) => <li>{t}</li>)}</ul>}
+  {p.relato && <p class="relato"><strong>O que compradores relatam:</strong> {p.relato}</p>}
+  {p.versus && <p class="versus"><strong>Perto dos outros:</strong> {p.versus}</p>}
+  <div class="escolha">
+    {p.compreSe && <p class="sim"><strong>Compre se</strong> {p.compreSe}</p>}
+    {p.fujaSe && <p class="nao"><strong>Fuja se</strong> {p.fujaSe}</p>}
+  </div>
+  {p.faltam && <p class="faltam">A ficha não informa: {p.faltam}.</p>}
+  <BotaoAmazon asin={p.asin} busca={p.nome} />
+</section>
+) : (
 <section class="produto" id={id}>
   <header>
     {p.posicao && <span class="pos">#{p.posicao}</span>}
@@ -72,8 +84,8 @@ const schema = {
       {p.fujaSe && <p><strong>⛔ Fuja se:</strong> {p.fujaSe}</p>}
     </div>
   )}
-  {p.nota !== undefined && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
 </section>
+)}
 <style>
   .produto { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; margin: 32px 0; scroll-margin-top: 80px; }
   header { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
@@ -99,4 +111,23 @@ const schema = {
   .veredito { margin-top: 14px; border-left: 3px solid var(--accent); padding: 4px 0 4px 14px; }
   .veredito p { margin: 4px 0; }
   @media (max-width: 640px) { .corpo, .pc { grid-template-columns: 1fr; } .foto { max-width: 220px; margin: 0 auto; display: block; } .corpo :global(.botao-amazon), .corpo :global(.btn-amazon) { display: flex; width: 100%; justify-content: center; text-align: center; } .specs { grid-template-columns: 1fr; } }
+  .novo { scroll-margin-top: 150px; padding: 20px; }
+  .novo .selo { background: #5fd40022; color: #2f6b00; }
+  .novo .frase { font-size: 1.12rem; line-height: 1.5; font-weight: 600; margin: 12px 0 16px; }
+  .novo .foto { width: 220px; max-width: 70%; margin: 0 auto 16px; display: block; }
+  .dados { margin: 0 0 16px; }
+  .dados div { display: grid; grid-template-columns: 92px 1fr; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); }
+  .dados dt { color: var(--muted); font-size: .9rem; } .dados dd { margin: 0; line-height: 1.5; font-size: .97rem; }
+  .dados small { display: block; color: var(--muted); font-size: .84rem; }
+  .bons { list-style: none; margin: 0 0 16px; padding: 0; } .bons li { position: relative; padding-left: 26px; margin: 6px 0; line-height: 1.5; }
+  .bons li::before { content: "✓"; position: absolute; left: 2px; color: #2f6b00; font-weight: 800; }
+  .relato { background: #fff6e5; border-radius: 10px; padding: 12px 14px; margin: 0 0 14px; font-size: .97rem; line-height: 1.55; }
+  .versus { font-size: .97rem; margin: 0 0 14px; line-height: 1.55; }
+  .escolha { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0 0 14px; }
+  .escolha p { margin: 0; padding: 12px 14px; border-radius: 10px; line-height: 1.5; font-size: .97rem; } .escolha strong { display: block; }
+  .escolha .sim { background: #5fd4001c; } .escolha .sim strong { color: #2f6b00; } .escolha .nao { background: #ff5d6c17; } .escolha .nao strong { color: #b3202f; }
+  .faltam { color: var(--muted); font-size: .88rem; margin: 0 0 14px; }
+  .novo :global(.btn-amazon) { display: flex; justify-content: center; text-align: center; transition: transform .12s ease; } .novo :global(.btn-amazon:active) { transform: scale(.97); }
+  @media (max-width: 640px) { .escolha { grid-template-columns: 1fr; } }
+  @media (prefers-reduced-motion: reduce) { .novo :global(.btn-amazon) { transition: none; } .novo :global(.btn-amazon:active) { transform: none; } }
 </style>
