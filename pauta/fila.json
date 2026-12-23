@@ -438,8 +438,40 @@
       "silo": "projetor",
       "tipo": "top",
       "keyword": "melhor projetor até 1000 reais",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "rascunho",
+      "lote": "mapa-18/12",
+      "title": "Melhor projetor até 1000 reais em 2026: 7 opções",
+      "nota": 57,
+      "erros": [
+        "nota do revisor: 57 (Há uma afirmação sem apoio na ficha (Wanbo rende bem com luz apagada), contradições internas de contagem e brilho, repetições de respostas e dois fatos gerais ditos como certeza.)"
+      ],
+      "palavras": 4585,
+      "fontes": 2,
+      "custo_usd": 0.2176,
+      "gerado": "2026-12-23T17:30:45.787Z",
+      "h2s": [
+        "Melhores projetores até 1000 reais em 2026: como a lista foi ordenada",
+        "Comparativo dos projetores até 1000 reais: o que as fichas mostram juntas",
+        "O que mais dá defeito nos projetores até 1000 reais",
+        "Projetores até 1000 reais que quase entraram (e os que não recomendamos)",
+        "Como escolher um projetor até 1000 reais: os critérios que mudam a decisão",
+        "Projetor até 1000 reais com 4K de verdade?",
+        "Projetor até 1000 reais funciona em sala clara?",
+        "Lúmens e ANSI nos projetores até 1000 reais: o que comparar",
+        "Netflix e som nos projetores até 1000 reais",
+        "Como escolhemos os projetores até 1000 reais"
+      ],
+      "lista": [
+        "Magcubic HY450",
+        "Wanbo T2 Max New",
+        "Magcubic HY320",
+        "Magcubic HY310",
+        "Bettdow AC1066",
+        "Magcubic HY300 Pro+",
+        "Magcubic HY300"
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "imagem_id": 2720788
     },
     {
       "slug": "projetor-hy350",
