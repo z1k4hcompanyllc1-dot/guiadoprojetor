@@ -234,8 +234,36 @@
       "silo": "projetor",
       "tipo": "top",
       "keyword": "melhor projetor até 500 reais",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "rascunho",
+      "lote": "mapa-18/12",
+      "title": "Melhor projetor até 500 reais em 2026: 5 modelos",
+      "nota": 45,
+      "erros": [
+        "curto: 4436 palavras (mínimo 4500)",
+        "nota do revisor: 45 (Há afirmações sem apoio na ficha (HY350 Pro e HY320 Pro), contradições internas e repetições, o que derruba a nota.)"
+      ],
+      "palavras": 4436,
+      "fontes": 1,
+      "custo_usd": 0.2254,
+      "gerado": "2026-12-23T12:37:53.284Z",
+      "h2s": [
+        "O que mais dá defeito nos projetores até 500 reais",
+        "Projetores até 500 reais que quase entraram",
+        "Como escolher um projetor até 500 reais",
+        "4K ou Full HD: o que muda num projetor barato",
+        "Wi-Fi 6, Bluetooth e Android no projetor barato",
+        "Dá para jogar, ligar o notebook e ver Netflix?",
+        "Como escolhemos os projetores até 500 reais"
+      ],
+      "lista": [
+        "Magcubic HY320",
+        "Magcubic HY310",
+        "Magcubic HY300 Pro+",
+        "Magcubic HY300 Pro",
+        "Magcubic HY300"
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "imagem_id": 7007329
     },
     {
       "slug": "projetor-wanbo-e-bom",
