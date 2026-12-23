@@ -33,11 +33,11 @@
       "status": "pronto",
       "lote": "mapa-18/12",
       "produtos": [
+        "Epson EpiqVision Flex CO-FH02",
         "Epson EF-12",
         "Epson PowerLite E24",
         "Epson Home Cinema 2350",
         "Epson Home Cinema 2250",
-        "Epson EpiqVision Flex CO-FH02",
         "Epson EF-21"
       ]
     },
@@ -82,10 +82,10 @@
       "status": "pronto",
       "lote": "mapa-18/12",
       "produtos": [
-        "LG CineBeam PF510Q",
-        "LG CineBeam PF50KS",
-        "LG CineBeam HU715Q",
         "LG CineBeam HU70LA",
+        "LG CineBeam PF50KS",
+        "LG CineBeam PF510Q",
+        "LG CineBeam HU715Q",
         "LG CineBeam PF610P",
         "LG CineBeam HU85LS"
       ]
@@ -108,9 +108,9 @@
       "modelo": "review",
       "produtos": [
         "Magcubic HY300",
-        "Magcubic HY320",
         "Magcubic HY300 Pro",
-        "Xiaomi Smart Projector L1"
+        "Xiaomi Smart Projector L1",
+        "Aurzen EAZZE D1"
       ]
     },
     {
@@ -210,8 +210,8 @@
       "modelo": "review",
       "produtos": [
         "Magcubic HY320",
-        "Magcubic HY300",
-        "Magcubic HY300 Pro",
+        "Magcubic HY310",
+        "Magcubic HY300 Pro+",
         "XGIMI MoGo 2"
       ]
     },
@@ -296,9 +296,9 @@
       "modelo": "review",
       "produtos": [
         "Magcubic HY300 Pro",
-        "Magcubic HY320",
         "Magcubic HY300",
-        "Xiaomi Smart Projector L1"
+        "Xiaomi Smart Projector L1",
+        "Aurzen EAZZE D1"
       ]
     },
     {
@@ -323,9 +323,12 @@
       "silo": "marcas",
       "tipo": "guia",
       "keyword": "projetor acer é bom",
-      "status": "espera",
+      "status": "pronto",
       "lote": "mapa-18/12",
-      "espera_por": "falta ficha de modelo da marca"
+      "produtos": [
+        "Acer H6518STi",
+        "Acer X1126AH"
+      ]
     },
     {
       "slug": "hy320-vs-a10",
@@ -381,6 +384,7 @@
         "Dangbei Atom",
         "Dangbei Freedo",
         "Dangbei Neo",
+        "Dangbei DBOX02 (Mars Pro 2)",
         "Dangbei N2",
         "Dangbei DBOX02 Pro"
       ]
@@ -401,9 +405,9 @@
       "status": "pronto",
       "lote": "mapa-18/12",
       "produtos": [
-        "Epson EF-12",
+        "Epson EpiqVision Flex CO-FH02",
         "BenQ GV31",
-        "LG CineBeam PF510Q",
+        "LG CineBeam HU70LA",
         "Samsung The Freestyle 1ª geração",
         "XGIMI Elfin Flip",
         "Anker Nebula Capsule 3 Laser",
@@ -829,9 +833,9 @@
       "modelo": "review",
       "produtos": [
         "Magcubic HY300",
-        "Magcubic HY320",
         "Magcubic HY300 Pro",
-        "Xiaomi Smart Projector L1"
+        "Xiaomi Smart Projector L1",
+        "Aurzen EAZZE D1"
       ]
     },
     {
@@ -1027,9 +1031,9 @@
       "modelo": "review",
       "produtos": [
         "Epson Home Cinema 2350",
+        "Optoma UHD38",
         "Epson Home Cinema 2250",
-        "BenQ X3000i",
-        "Epson EpiqVision Flex CO-FH02"
+        "BenQ X3000i"
       ]
     },
     {
@@ -1091,8 +1095,8 @@
       "produtos": [
         "BenQ TK700STi",
         "BenQ TH671ST",
-        "Optoma GT2000HDR",
-        "Optoma GT1080HDR"
+        "Acer H6518STi",
+        "Optoma GT2000HDR"
       ]
     },
     {
@@ -1216,9 +1220,9 @@
       "modelo": "review",
       "produtos": [
         "Epson PowerLite E20",
-        "ViewSonic PA502S",
-        "Epson PowerLite E24",
-        "Epson PowerLite X49"
+        "Epson PowerLite X49",
+        "Acer X1126AH",
+        "Epson PowerLite W49"
       ]
     },
     {
@@ -1464,10 +1468,15 @@
       "silo": "projetor",
       "tipo": "guia",
       "keyword": "xgimi horizon s pro",
-      "status": "espera",
+      "status": "pronto",
       "lote": "mapa-18/12",
       "modelo": "review",
-      "espera_por": "falta ficha confirmada do modelo"
+      "produtos": [
+        "XGIMI Horizon S Pro",
+        "BenQ W1800",
+        "LG CineBeam HU710P",
+        "Hisense C1"
+      ]
     },
     {
       "slug": "projetor-com-imagem-amarelada",
@@ -1522,10 +1531,15 @@
       "silo": "projetor",
       "tipo": "guia",
       "keyword": "benq w1800 vale a pena",
-      "status": "espera",
+      "status": "pronto",
       "lote": "mapa-18/12",
       "modelo": "review",
-      "espera_por": "falta ficha confirmada do modelo"
+      "produtos": [
+        "BenQ W1800",
+        "LG CineBeam HU710P",
+        "XGIMI Horizon S Pro",
+        "XGIMI Horizon Ultra"
+      ]
     },
     {
       "slug": "projetor-pode-ficar-ligado-o-dia-todo",
