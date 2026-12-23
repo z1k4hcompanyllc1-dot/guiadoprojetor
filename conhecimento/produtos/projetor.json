@@ -1667,6 +1667,7 @@
  {
   "nome": "Magcubic HY300 Pro+",
   "specs": {
+   "Brilho (norma)": "290 lúmens ANSI",
    "Tipo": "Mini projetor portátil",
    "Resolução nativa": "1280 x 720 (720p)",
    "Tecnologia": "LCD com LED",
@@ -1681,13 +1682,19 @@
    "Bateria": "Não tem, liga na tomada"
   },
   "relatos": [
-   "Tem um mês atrás de o aparelho parou de funcionar, coloco na tomada e acende a luz azul atrás porem não aparece mais a imagem. Mandei mensagem ..."
+   "Tem um mês atrás de o aparelho parou de funcionar, coloco na tomada e acende a luz azul atrás porem não aparece mais a imagem. Mandei mensagem ...",
+   "e como prometido Como dito né aqui ele tá super aquecido e não tem nada sendo projetado porque ele desligou a luz ele desligou o LED e ele não projeta nada porque ele está muito quente eu tava errado sobre o projetor ma cube hy 300 ele realmente Desliga a projeção ele realmente tem um defeito crônico galera rapidinho antes da gente ir pro assunto do vídeo eu tenho que fazer uma recomendação que va",
+   "oku para atualizar a versão baixar a versão de update que da outra vez eu não tinha feito isso e agora pediu PR fazer ó Então vamos fazer a atualização a gente já volta já para falar do probleminha beleza ó lá tá fazendo atualização aqui de update que da outra vez eu coloquei para sair pro vídeo não ficar muito longo e demorado e agora tá fazendo atualização a gente já volta pro vídeo voltei pesso"
   ],
   "origem": "fabricante",
   "lidoEm": "2026-12-23",
   "preco": 464,
   "precoEm": "2026-12-23",
-  "url": "https://magcubic.com/pages/compare-all-magcubic-projectors"
+  "url": "https://magcubic.com/pages/compare-all-magcubic-projectors",
+  "relatosEm": "2026-12-23",
+  "fonteNorma": "https://www.magcubic.com/products/magcubic-hy300pro",
+  "oficialEm": "2026-12-23",
+  "oficialTent": 1
  },
  {
   "nome": "Magcubic HY300 Ultra",
@@ -1782,7 +1789,7 @@
   ],
   "origem": "fabricante",
   "lidoEm": "2026-12-23",
-  "preco": 412,
+  "preco": 447,
   "precoEm": "2026-12-23",
   "relatosEm": "2026-12-23"
  },
