@@ -5,7 +5,7 @@ interface Props { colunas: string[]; itens: Item[]; titulo?: string }
 const { colunas, itens, titulo = 'Comparativo rápido' } = Astro.props;
 const norm = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]/g, '');
 const cel = (i: Item, c: string) => { const k = Object.keys(i).find((k) => norm(k) === norm(c)); return k ? i[k] : undefined; };
-const slug = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g, '').trim().replace(/\s+/g, '-');
+const slug = (s: string) => s.replace(/\+/g, ' plus').toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g, '').trim().replace(/\s+/g, '-');
 ---
 <div class="comp">
   <table>

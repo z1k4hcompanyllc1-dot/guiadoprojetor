@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { SITE, SILOS, FERRAMENTAS } from '../data/site';
+import { tituloCompleto } from '../titulo.mjs';
 
 interface Props {
   title: string;
@@ -12,12 +13,12 @@ interface Props {
 }
 const { title, description, image, type = 'website', noindex = false, schema = [] } = Astro.props;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
-const fullTitle = title.includes(SITE.name) ? title : `${title} | ${SITE.name}`;
+const fullTitle = tituloCompleto(title, SITE.name);
 const ogImage = new URL(image ?? '/og-default.png', SITE.url).href;
 const baseSchema = [
   {
     '@context': 'https://schema.org', '@type': 'Organization', '@id': `${SITE.url}/#org`,
-    name: SITE.name, url: SITE.url, logo: `${SITE.url}/favicon.svg`,
+    name: SITE.name, url: SITE.url, logo: `${SITE.url}/logo-512.png`,
     sameAs: Object.values(SITE.social).filter(Boolean),
   },
   {
@@ -38,6 +39,7 @@ const path = Astro.url.pathname;
     <link rel="canonical" href={canonical} />
     {noindex ? <meta name="robots" content="noindex, follow" /> : <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />}
     <meta name="theme-color" content="#0b1022" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta property="og:site_name" content={SITE.name} />
