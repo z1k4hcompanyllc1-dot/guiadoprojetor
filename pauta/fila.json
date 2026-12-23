@@ -672,8 +672,38 @@
       "silo": "projetor",
       "tipo": "top",
       "keyword": "melhor projetor até 3000 reais",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "rascunho",
+      "lote": "mapa-18/12",
+      "title": "Melhor projetor até 3000 reais em 2026: 10 modelos",
+      "nota": 96,
+      "erros": [],
+      "palavras": 4154,
+      "fontes": 6,
+      "custo_usd": 0.1712,
+      "gerado": "2026-12-23T21:50:48.964Z",
+      "h2s": [
+        "O que conferir ao receber o projetor até R$ 3.000",
+        "Projetores que quase entraram (e os que não recomendamos)",
+        "Como escolher o melhor projetor de até R$ 3.000",
+        "Laser, LED ou lâmpada: qual fonte de luz",
+        "O que significa suporta 4K em projetor Full HD",
+        "Projetor até R$ 3.000 para jogos",
+        "Como escolhemos os projetores até R$ 3.000"
+      ],
+      "lista": [
+        "Epson EpiqVision Flex CO-FH02",
+        "Wanbo X5 Pro",
+        "XGIMI Elfin",
+        "BenQ MX560",
+        "Magcubic HY350 Max",
+        "Wanbo T6 Max",
+        "Epson Lifestudio EF-30",
+        "Samsung The Freestyle 2ª geração",
+        "Epson Lifestudio Pop",
+        "Multilaser Smart Screen PJ003"
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "imagem_id": 2695243
     },
     {
       "slug": "como-conectar-projetor-no-celular",
