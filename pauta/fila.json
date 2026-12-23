@@ -366,8 +366,35 @@
       "silo": "projetor",
       "tipo": "top",
       "keyword": "melhor projetor até 800 reais",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "rascunho",
+      "lote": "mapa-18/12",
+      "title": "Melhor projetor até 800 reais em 2026: 5 opções",
+      "nota": 45,
+      "erros": [
+        "nota do revisor: 45 (Há números de tela sem apoio na ficha, relatos exagerados, contradições sobre brilho e sala, e temas de consenso ausentes.)"
+      ],
+      "palavras": 3173,
+      "fontes": 1,
+      "custo_usd": 0.1832,
+      "gerado": "2026-12-23T15:55:15.031Z",
+      "h2s": [
+        "Melhor projetor até 800 reais: os 5 modelos",
+        "O que mais dá defeito nos projetores até 800 reais",
+        "Onde comprar projetor até 800 reais com segurança",
+        "Projetores até 800 reais que quase entraram",
+        "Como escolher o melhor projetor até 800 reais",
+        "Dicas para tirar o máximo proveito do seu projetor até 800 reais",
+        "Como escolhemos os projetores até 800 reais"
+      ],
+      "lista": [
+        "Magcubic HY320",
+        "Magcubic HY310",
+        "Magcubic HY300 Pro+",
+        "Magcubic HY300 Pro",
+        "Magcubic HY300"
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "imagem_id": 6787644
     },
     {
       "slug": "projetor-acer-e-bom",
