@@ -52,7 +52,8 @@
   "origem": "fabricante",
   "lidoEm": "2026-12-23",
   "preco": 2699,
-  "precoEm": "2026-12-23"
+  "precoEm": "2026-12-23",
+  "relatosEm": "2026-12-23"
  },
  {
   "nome": "Epson EpiqVision Flex CO-W01",
@@ -266,7 +267,8 @@
   "origem": "fabricante",
   "lidoEm": "2026-12-23",
   "preco": 2199,
-  "precoEm": "2026-12-23"
+  "precoEm": "2026-12-23",
+  "relatosEm": "2026-12-23"
  },
  {
   "nome": "Epson EpiqVision Ultra LS300",
@@ -602,11 +604,14 @@
    "Correção de keystone": "Vertical ±40° (automática)"
   },
   "url": "https://www.benq.com/pt-br/projector/business/mx560/spec.html",
-  "relatos": [],
+  "relatos": [
+   "Considerando especificações e feedbacks de usuários, aqui estão cenários reais e o que esperar do BenQ MX560C no dia a dia. A nota média de 4.2 baseada em 44 avaliações indica satisfação geral, mas existem relatos pontuais importantes: alguns compradores relataram problemas com a lâmpada logo após o começo do uso, e há avaliações negativas mencionando devolução por defeito. Esses relatos reforçam "
+  ],
   "origem": "fabricante",
   "lidoEm": "2026-12-23",
   "preco": 2924,
-  "precoEm": "2026-12-23"
+  "precoEm": "2026-12-23",
+  "relatosEm": "2026-12-23"
  },
  {
   "nome": "BenQ GV30",
@@ -1378,7 +1383,6 @@
    "Resolução nativa": "854 x 480 (WVGA)",
    "Brilho anunciado (sem norma)": "120 LED lumens",
    "Tecnologia": "LED (RGB)",
-   "Contraste": "500:1",
    "Conexões": "HDMI, USB-A, USB-C (energia), Wi-Fi, Bluetooth 4.2",
    "Razão de projeção": "1,2:1",
    "Distância de projeção": "0,64 a 2,66 m",
@@ -1604,9 +1608,6 @@
  {
   "nome": "Magcubic HY300",
   "specs": {
-   "● Native 720P HD": "Clear 1280 × 720 visuals for everyday movies and home entertainment.",
-   "● 260 ANSI Lumens Brightness": "Bright projection for bedrooms, small spaces, camping, and low-light movie nights.",
-   "● Electronic Focus & Auto Keystone": "Quick image adjustment for clearer viewing and easier setup.",
    "Tipo": "Mini projetor portátil",
    "Resolução nativa": "1280 x 720 (720p)",
    "Brilho (norma)": "200 lúmens ANSI",
@@ -1621,9 +1622,6 @@
    "Apresenta defeito na imagem, que é torta e o modo de correção automático não funciona.",
    "o produto veio com defeito: não liga, apenas aciona a ventoinha de resfriamento.",
    "No dia 11/05, pouco mais de um mês depois, o aparelho apresentou defeito: a imagem ficou completamente embaçada, mesmo sem nunca ter sofrido ...",
-   "e como prometido Como dito né aqui ele tá super aquecido e não tem nada sendo projetado porque ele desligou a luz ele desligou o LED e ele não projeta nada porque ele está muito quente eu tava errado sobre o projetor ma cube hy 300 ele realmente Desliga a projeção ele realmente tem um defeito crônico galera rapidinho antes da gente ir pro assunto do vídeo eu tenho que fazer uma recomendação que va",
-   "oku para atualizar a versão baixar a versão de update que da outra vez eu não tinha feito isso e agora pediu PR fazer ó Então vamos fazer a atualização a gente já volta já para falar do probleminha beleza ó lá tá fazendo atualização aqui de update que da outra vez eu coloquei para sair pro vídeo não ficar muito longo e demorado e agora tá fazendo atualização a gente já volta pro vídeo voltei pesso",
-   "Projetor Portátil HY300 Magcubic HD \"baratinho\" da Shopee — Foto: Sofia Molinaro/TechTudo O TechTudo testou e aprovou o projetor portátil, principalmente pelo preço acessível e pelo tamanho compacto. Apesar disso, alguns problemas foram observados: os aplicativos pré-instalados travam ocasionalmente e deixam a desejar. A equipe do site concluiu que a melhor opção é transmitir diretamente do celula",
    "\"Como destravar o Projetor HY300 e resolver o erro de HDMI Sem Sinal! Seu projetor HY300 travou na tela inicial ou fica dando \"HDMI Sem Sinal\"? 😱 Calma, que tem solução e é mais fácil do que parece! 💬 Me conta nos comentários: O seu HY300 deu esse problema do nada ou depois de alguma atualização? #projetorhy300 #hy300 #magcubic #dicasdetecnologia #projetor #hdmi #tutorial Destravar Projetor HY30"
   ],
   "origem": "fabricante",
@@ -1655,9 +1653,7 @@
   },
   "relatos": [
    "Após cerca de 8 meses de uso normal, o projetor apresentou defeito interno: imagem embaçada, linhas pretas e faixa verde na tela, visíveis até no menu interno, sem nenhuma fonte conectada.",
-   "Considero a situação preocupante, pois trata-se de um produto com pouquíssimo tempo de uso, e esse tipo de defeito não é esperado em um equipamento praticamente ...",
-   "e como prometido Como dito né aqui ele tá super aquecido e não tem nada sendo projetado porque ele desligou a luz ele desligou o LED e ele não projeta nada porque ele está muito quente eu tava errado sobre o projetor ma cube hy 300 ele realmente Desliga a projeção ele realmente tem um defeito crônico galera rapidinho antes da gente ir pro assunto do vídeo eu tenho que fazer uma recomendação que va",
-   "oku para atualizar a versão baixar a versão de update que da outra vez eu não tinha feito isso e agora pediu PR fazer ó Então vamos fazer a atualização a gente já volta já para falar do probleminha beleza ó lá tá fazendo atualização aqui de update que da outra vez eu coloquei para sair pro vídeo não ficar muito longo e demorado e agora tá fazendo atualização a gente já volta pro vídeo voltei pesso"
+   "Considero a situação preocupante, pois trata-se de um produto com pouquíssimo tempo de uso, e esse tipo de defeito não é esperado em um equipamento praticamente ..."
   ],
   "origem": "fabricante",
   "lidoEm": "2026-12-23",
@@ -1684,9 +1680,7 @@
    "Bateria": "Não tem, liga na tomada"
   },
   "relatos": [
-   "Tem um mês atrás de o aparelho parou de funcionar, coloco na tomada e acende a luz azul atrás porem não aparece mais a imagem. Mandei mensagem ...",
-   "e como prometido Como dito né aqui ele tá super aquecido e não tem nada sendo projetado porque ele desligou a luz ele desligou o LED e ele não projeta nada porque ele está muito quente eu tava errado sobre o projetor ma cube hy 300 ele realmente Desliga a projeção ele realmente tem um defeito crônico galera rapidinho antes da gente ir pro assunto do vídeo eu tenho que fazer uma recomendação que va",
-   "oku para atualizar a versão baixar a versão de update que da outra vez eu não tinha feito isso e agora pediu PR fazer ó Então vamos fazer a atualização a gente já volta já para falar do probleminha beleza ó lá tá fazendo atualização aqui de update que da outra vez eu coloquei para sair pro vídeo não ficar muito longo e demorado e agora tá fazendo atualização a gente já volta pro vídeo voltei pesso"
+   "Tem um mês atrás de o aparelho parou de funcionar, coloco na tomada e acende a luz azul atrás porem não aparece mais a imagem. Mandei mensagem ..."
   ],
   "origem": "fabricante",
   "lidoEm": "2026-12-23",
@@ -1787,8 +1781,7 @@
   },
   "url": "https://magcubic.com/pages/compare-all-magcubic-projectors",
   "relatos": [
-   "há algum tempo o controle parou de funcionar e a tela está começando a escurecer",
-   "que nem todas as lojas dão e todo mundo já conhece são sete dias úteis para você ver se tem algum defeito e pedir devolução então então eu acabei tendo um prejuízo de R 400 porque a Shop me enrolou me enrolou e não resolveu o meu caso inclusive planejo colocar esse caso no Procom e como eu me ferrei bastante né fazendo tudo isso eu peço que você deixe o seu like aí Para apoiar esse canal né jogar"
+   "há algum tempo o controle parou de funcionar e a tela está começando a escurecer"
   ],
   "origem": "fabricante",
   "lidoEm": "2026-12-23",
@@ -1963,11 +1956,14 @@
    "Correção de keystone": "Automática"
   },
   "url": "https://shop.samsung.com/br/samsung-the-freestyle-2nd-gen-projetor-smart-portatil/p",
-  "relatos": [],
+  "relatos": [
+   "Em 07/09/2022, adquiri um projetor Smart Portátil Samsung The Freestyle (Modelo: SP-LSP3BLAXZD) na loja Fast Shop S.A., pelo valor de R$ 5.199,00, conforme Nota Fiscal n 618533 (Série 2). Recentemente, o produto apresentou uma pane grave e repentina no hardware: a imagem projetada tornou-se completamente esverdeada e houve perda total de brilho, inviabilizando o uso. Ressalto que o defeito apresen"
+  ],
   "origem": "fabricante",
   "lidoEm": "2026-12-23",
   "preco": 2761,
-  "precoEm": "2026-12-23"
+  "precoEm": "2026-12-23",
+  "relatosEm": "2026-12-23"
  },
  {
   "nome": "XGIMI MoGo 2",
@@ -2254,9 +2250,7 @@
    "Sistema": "Android TV",
    "Bateria": "Não tem, liga na tomada"
   },
-  "relatos": [
-   "[0:42] qualidade de imagem sensacional eu curti bastante para mim é o melhor projetor de entrada aí do mercado atualmente nessa [0:50] virada aí de 2021 para 22 realmente vai ser um projetor muito bacana e se você quer saber tudo mais tudo mesmo sobre [1:40] bem galera sem mais delongas eu vou mostrar para você esse projetor não somente as qualidades mas infelizmente tem também os seus defeitos né"
-  ],
+  "relatos": [],
   "origem": "loja",
   "lidoEm": "2026-12-23",
   "preco": 2310,
@@ -2328,7 +2322,10 @@
   "origem": "loja",
   "lidoEm": "2026-12-23",
   "preco": 2339,
-  "precoEm": "2026-12-23"
+  "precoEm": "2026-12-23",
+  "relatosEm": "2026-12-23",
+  "oficialEm": "2026-12-23",
+  "oficialTent": 1
  },
  {
   "nome": "Wanbo Mozart 1 Pro",
@@ -2725,7 +2722,6 @@
   "specs": {
    "Tipo": "Mini projetor portátil",
    "Resolução nativa": "Full HD (1920 x 1080 píxeis)",
-   "Rácio de contraste": "2000: 1",
    "Distância de projeção": "1,2 - 3,5 m",
    "Nível de ruído": "28 dB",
    "Peso": "1,4 kg"
@@ -2761,8 +2757,6 @@
   "specs": {
    "Tipo": "Projetor para aula e empresa",
    "Resolução nativa": "WXGA (1280 x 800)",
-   "Rácio de contraste típico": "300 000: 1",
-   "Rácio de contraste dinâmico": "2 000 000: 1",
    "Vida útil do laser": "Até 30 000 horas",
    "Correção keystone": "Vertical +/-40°",
    "Distância de projeção": "1 m a 10 m",
@@ -2797,5 +2791,26 @@
   "fonteNorma": "https://www.viewsonic.com/global/products/projectors/PA502S",
   "oficialEm": "2026-12-20",
   "oficialTent": 1
+ },
+ {
+  "nome": "Epson Lifestudio Pop",
+  "specs": {
+   "Tecnologia Laser 3LCD": "Imagens com cores 3x mais brilhantes e vivas, eliminando o efeito de arco-íris para maior conforto visual.",
+   "Google TV Integrado": "Acesse nativamente Netflix, YouTube e Disney+ com controle por voz via Google Assistant.",
+   "Resolução Nativa": "4K PRO-UHD (com Pixel-Shifting)",
+   "Relação de Contraste": "200.000:1",
+   "Tamanho da Imagem": "30 a 150 polegadas",
+   "Distância de Projeção": "0.65 m a 3.38 m",
+   "Correção Keystone": "Automática Vertical e Horizontal",
+   "Foco": "Eletrônico assistido"
+  },
+  "relatos": [],
+  "relatosEm": "2026-12-23",
+  "preco": 2849,
+  "origem": "loja",
+  "lidoEm": "2026-12-23",
+  "oficialEm": "2026-12-23",
+  "oficialTent": 1,
+  "precoEm": "2026-12-23"
  }
 ]
