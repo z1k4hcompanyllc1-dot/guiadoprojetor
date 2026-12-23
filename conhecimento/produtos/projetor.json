@@ -2236,7 +2236,7 @@
   "relatos": [],
   "origem": "loja",
   "lidoEm": "2026-12-23",
-  "preco": 1059,
+  "preco": 999,
   "precoEm": "2026-12-23",
   "relatosEm": "2026-12-23",
   "oficialEm": "2026-12-23",
@@ -2324,7 +2324,7 @@
   "relatos": [],
   "origem": "loja",
   "lidoEm": "2026-12-23",
-  "preco": 2339,
+  "preco": 16200,
   "precoEm": "2026-12-23",
   "relatosEm": "2026-12-23",
   "oficialEm": "2026-12-23",
@@ -2853,6 +2853,8 @@
   "origem": "fabricante",
   "lidoEm": "2026-12-23",
   "oficialEm": "2026-12-23",
-  "oficialTent": 1
+  "oficialTent": 1,
+  "preco": 546,
+  "precoEm": "2026-12-23"
  }
 ]
