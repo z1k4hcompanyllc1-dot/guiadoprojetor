@@ -1,0 +1,114 @@
+{
+ "slug": "melhor-projetor-ate-3000-reais",
+ "keyword": "melhor projetor até 3000 reais",
+ "status": "rascunho",
+ "nota": 96,
+ "motivo": "Há afirmações sem apoio na ficha, superlativo contradito pelo MX560 e contras insuficientes em vários produtos, mas a estrutura e a ordem estão corretas.",
+ "erros": [],
+ "avisos": [
+  "menos de 2 contras em Magcubic HY350 Max",
+  "menos de 2 contras em Wanbo T6 Max",
+  "menos de 2 contras em Epson Lifestudio EF-30",
+  "menos de 2 contras em Epson Lifestudio Pop",
+  "temas dos concorrentes sem cobertura: 19 de 40: Alvar Crossbody Bag (Leve e organizada) — Bolsa transversal prática para gamers; Projetor de tiro curto (UST) até R$ 3.000: existe opção boa?; Um projetor de até R$ 3.000 é bom o suficiente pra jogos competitivos?; Luminosidade e Ambiente de Uso; Versátil para Ambientes Claros; Como instalar um projetor corretamente?"
+ ],
+ "palavras": 4154,
+ "faixa": {
+  "primeiro": 2767,
+  "min": 3320,
+  "max": 4150
+ },
+ "produtos": 10,
+ "fontes": 6,
+ "links": 5,
+ "trocas": 12,
+ "custo_usd": 0.1712,
+ "creditos_google": 11,
+ "creditos_tavily": 6,
+ "buscas_exa": 0,
+ "creditos_serper": 0,
+ "capa": true,
+ "gerado": "2026-12-23T21:50:48.964Z",
+ "plano": {
+  "leitor": "Casal ou pessoa sozinha montando um cinema em casa com teto de R$ 3.000, que também quer saber se dá para usar de dia e se o 4K do anúncio é real. Dúvidas: vai durar? serve para o meu uso? vou me arrepender?",
+  "angulo": "Dos 10 modelos, quem entrega brilho e resolução com norma na ficha sobe; o 4K e os lúmens sem norma são desmontados. Cada produto diz em que tipo de sala funciona e o que falta na ficha. Escolha nº 1: Epson EpiqVision Flex CO-FH02, com 3.000 lúmens ISO, Full HD nativo e Android TV no dongle, é o único com brilho para sala com luz.",
+  "ganhos": [
+   "Conta com as fichas: peso informado em 7 de 10 e garantia citada em só 2",
+   "Mapa de 'promessa x ficha' para 4K e lúmens sem norma (Epson Pop, Multilaser, Bettdow)",
+   "Guia de quem roda Netflix de verdade e quem precisa de dispositivo no HDMI",
+   "O que conferir quando o projetor chegar, ligado ao mapa de fatos oficiais"
+  ],
+  "secoes": [
+   "Os melhores projetores até R$ 3.000: 10 escolhas",
+   "O que conferir ao receber o projetor até R$ 3.000",
+   "Projetores que quase entraram (e os que não recomendamos)",
+   "Como escolher o melhor projetor de até R$ 3.000",
+   "Laser, LED ou lâmpada: qual fonte de luz",
+   "O que significa suporta 4K em projetor Full HD",
+   "Projetor até R$ 3.000 para jogos",
+   "Como escolhemos os projetores até R$ 3.000"
+  ],
+  "capa": "home cinema projector"
+ },
+ "descontos": [
+  {
+   "tipo": "contradicao",
+   "trecho": "É o único da lista com brilho na faixa que a Epson indica para sala com janelas.",
+   "resolvido": true
+  },
+  {
+   "tipo": "inventado",
+   "trecho": "o som de 10 W enche uma sala média.",
+   "resolvido": true
+  },
+  {
+   "tipo": "inventado",
+   "trecho": "Sistema Linux, sem lojas de apps conhecidas",
+   "resolvido": true
+  },
+  {
+   "tipo": "inventado",
+   "trecho": "O Android TV traz YouTube e outros apps, mas a ficha não confirma Netflix oficial.",
+   "resolvido": true
+  },
+  {
+   "tipo": "falta_tema",
+   "trecho": "Sobre projetor de tiro curto, que projeta grande de perto: o Epson Lifestudio Pop (0,65 m a 3,38 m) e o Magcubic HY450 (razão 0,6:1) são os mais próximos",
+   "resolvido": true
+  },
+  {
+   "tipo": "escrita",
+   "trecho": "mas pesa 2,6 kg contra 2,7 kg do Wanbo e usa lâmpada.",
+   "resolvido": true
+  },
+  {
+   "tipo": "fato_geral",
+   "trecho": "a ficha mais completa entre os de entrada.",
+   "resolvido": true
+  },
+  {
+   "tipo": "falta_tema",
+   "trecho": "Faltam instalação e luminosidade como seções próprias",
+   "resolvido": false
+  }
+ ],
+ "nota_crua": 36,
+ "nota_prometida": 96,
+ "pendencias_do_corretor": [],
+ "trocas_do_corretor": 0,
+ "problemas": [
+  "Ordem: a abertura e o FAQ citam o Epson Flex como nº 1, mas a lista, o resumo e o comparativo põem o Epson Flex em 1º, coerente; porém o texto diz 'único da lista' com brilho para sala com janelas, contradito pelo BenQ MX560 de 4.000 ANSI",
+  "Veredito contradiz o MX560 (4.000 ANSI)",
+  "Comparação de peso sem sentido (2,6 vs 2,7 kg) e versus que esconde o ponto principal",
+  "Frase confusa e 'faixa que a Epson indica' sem ficha: Elfin 'som bom' e ventoinha; 'raramente se vê nesta faixa' sem apoio",
+  "Sem apoio: ficha do T6 Max não informa foco nem keystone; 'a mais silenciosa da ficha entre os de sala' ok. Tela '1.100 ANSI e meia-luz' ok. Corrige afirmação de 'sala bem clara' sobre HY350 Max 'ficha mais completa' (superlativo)",
+  "Afirmação sem apoio: Elfin 'lavado e cinzento' é opinião ok; 'Android TV traz YouTube' sem apoio",
+  "Garantia: EF-30 como 'único' com Netflix informado; ok. Freestyle: 'Guarde a nota fiscal' ok. Pop: 'Disney+' ok. Sem apoio: Multilaser 'legenda visível' e 'sem lojas de apps conhecidas'",
+  "Sem apoio: 'enche uma sala média' e ventoinha/voz",
+  "Seção de jogos: UST sem apoio (Pop 0,65 m não é tiro curto comprovado) e Wanbo X5 Pro tem saída 3,5 mm (ok)",
+  "Posição: 'Abaixo disso' ambíguo e Pop mostra 'laser' sem brilho; ajustar frase",
+  "Contras fracos: Wanbo X5 Pro",
+  "Contras fracos: XGIMI Elfin"
+ ],
+ "problemas_finais": []
+}
