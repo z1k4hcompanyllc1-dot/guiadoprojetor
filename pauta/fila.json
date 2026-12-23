@@ -5,8 +5,40 @@
       "silo": "projetor",
       "tipo": "top",
       "keyword": "melhor projetor para sala de aula",
-      "status": "pronto",
-      "lote": "volta-as-aulas-23/12"
+      "status": "rascunho",
+      "lote": "volta-as-aulas-23/12",
+      "title": "Melhor projetor para sala de aula 2026: 9 modelos",
+      "nota": 20,
+      "erros": [
+        "card de Epson PowerLite E20 com número que não está na fonte: 2350",
+        "card de Epson PowerLite E24 com número que não está na fonte: 550, 20",
+        "card de LG CineBeam HU70LA com número que não está na fonte: 2350",
+        "card de Optoma HD28HDR com número que não está na fonte: 2350",
+        "nota do revisor: 20 (Há afirmações sem apoio no material (HDMI duplo no HD28HDR, dica de reset, modo ECO geral, comparação de brilho do 2350), além de repetições e frases soltas.)"
+      ],
+      "palavras": 3597,
+      "fontes": 5,
+      "custo_usd": 0.2366,
+      "gerado": "2026-12-23T23:51:51.778Z",
+      "h2s": [
+        "O que mais dá defeito nos projetores para sala de aula",
+        "Projetores para sala de aula que quase entraram (e os que não recomendamos)",
+        "Como escolher o melhor projetor para sala de aula",
+        "Como escolhemos os projetores para sala de aula"
+      ],
+      "lista": [
+        "Epson PowerLite E20",
+        "Epson PowerLite E24",
+        "BenQ MS550",
+        "Epson Home Cinema 2350",
+        "LG CineBeam HU70LA",
+        "Optoma HD28HDR",
+        "Magcubic HY320",
+        "Multilaser Smart Screen PJ003",
+        "Magcubic HY300"
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "imagem_id": 3121651
     },
     {
       "slug": "melhor-mini-projetor-para-professor",
