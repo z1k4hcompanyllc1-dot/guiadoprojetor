@@ -1782,7 +1782,8 @@
    "Tamanho da imagem": "30 a 150 polegadas",
    "Foco": "Manual",
    "Correção de keystone": "Automática",
-   "Alto-falante": "3 W", "Cuidado no anúncio": "Existe o HY320 Mini, de 720p nativo e 300 lúmens ANSI; confira 1080p nativo antes de comprar"
+   "Alto-falante": "3 W",
+   "Cuidado no anúncio": "Existe o HY320 Mini, de 720p nativo e 300 lúmens ANSI; confira 1080p nativo antes de comprar"
   },
   "url": "https://magcubic.com/pages/compare-all-magcubic-projectors",
   "relatos": [
@@ -1885,7 +1886,8 @@
   "lidoEm": "2026-12-23",
   "preco": 1175,
   "precoEm": "2026-12-23",
-  "url": "https://magcubic.com/pages/compare-all-magcubic-projectors"
+  "url": "https://magcubic.com/pages/compare-all-magcubic-projectors",
+  "relatosEm": "2026-12-23"
  },
  {
   "nome": "Magcubic HY450",
@@ -2655,7 +2657,9 @@
   },
   "relatos": [],
   "origem": "loja",
-  "lidoEm": "2026-12-23"
+  "lidoEm": "2026-12-23",
+  "preco": 1624,
+  "precoEm": "2026-12-23"
  },
  {
   "nome": "Multilaser Smart Screen PJ004",
