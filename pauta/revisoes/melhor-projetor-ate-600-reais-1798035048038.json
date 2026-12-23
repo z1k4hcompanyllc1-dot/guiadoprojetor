@@ -1,0 +1,113 @@
+{
+ "slug": "melhor-projetor-ate-600-reais",
+ "keyword": "melhor projetor até 600 reais",
+ "status": "rascunho",
+ "nota": 94,
+ "motivo": "Há selos divergentes, conclusão sem apoio sobre HDMI e faixa de preço, subperguntas sem resposta e repetições, o que exige correções antes de publicar.",
+ "erros": [],
+ "avisos": [
+  "duas frases seguidas começam igual: \"- melhor para quem\"",
+  "subperguntas sem resposta: 5 de 14: Quer entrar de vez no mundo dos projetores sem stress?; Qual projetor funciona melhor em ambientes escuros?; Qual projetor tem a lâmpada mais durável?; Posso usar esses projetores outdoor?; Qual projetor tem a melhor relação custo-benefício para uso doméstico?",
+  "temas dos concorrentes sem cobertura: 46 de 59: Alinhando as expectativas; Participe da conversa; Ariel Bonfim; Exclusivo para membros; Em alta; Continue lendo",
+  "assunto muito parecido com melhor-projetor-ate-300-reais (canibalização)",
+  "assunto muito parecido com melhor-projetor-ate-400-reais (canibalização)"
+ ],
+ "palavras": 2581,
+ "faixa": {
+  "primeiro": 1014,
+  "min": 1800,
+  "max": 2250
+ },
+ "produtos": 5,
+ "fontes": 1,
+ "links": 7,
+ "trocas": 10,
+ "custo_usd": 0.1302,
+ "creditos_google": 23,
+ "creditos_tavily": 19,
+ "buscas_exa": 0,
+ "creditos_serper": 0,
+ "capa": true,
+ "gerado": "2026-12-23T14:10:48.038Z",
+ "plano": {
+  "leitor": "Casal ou pessoa sozinha montando um cinema em casa barato, que também serve para quem vê futebol e filme com orçamento fechado em R$ 600 e se confunde com anúncios de 4K e lúmens inflados",
+  "angulo": "Entre os projetores Magcubic vistos na faixa, só quem tem resolução nativa e ANSI na ficha merece o topo. O texto separa o que o anúncio promete do que a ficha prova, diz em que sala cada um funciona e mostra que 720p nativo não vira 4K.",
+  "ganhos": [
+   "Ordem pelas fichas: Full HD nativo com brilho ANSI sobe, 720p com '8000 lúmens' sem norma desce, com explicação do porquê",
+   "Mapa promessa x reclamação com como perceber cedo na primeira semana",
+   "Regra de leitura da ficha: nativa x suportada e ANSI x lúmens de anúncio, com link para o detector de 4K falso"
+  ],
+  "secoes": [
+   "Os melhores projetores até R$ 600 em 2026",
+   "O que mais dá defeito nos projetores até R$ 600",
+   "Projetores até R$ 600 que quase entraram (e os que não recomendamos)",
+   "Como escolher o projetor até R$ 600: brilho, resolução e sala",
+   "Como escolhemos os projetores até R$ 600"
+  ],
+  "capa": "home cinema projector"
+ },
+ "descontos": [
+  {
+   "tipo": "sem_resposta",
+   "trecho": "Qual funciona melhor no escuro? O HY320, com 390 lúmens ANSI, o maior valor da lista.",
+   "resolvido": true
+  },
+  {
+   "tipo": "inventado",
+   "trecho": "ele não foi visto dentro dos R$ 600; se aparecer nessa faixa, passa o HY320.",
+   "resolvido": true
+  },
+  {
+   "tipo": "fato_geral",
+   "trecho": "Para esse modelo, a vantagem é ter mais tempo de suporte do que um Android 11, o que só se confirma no anúncio.",
+   "resolvido": true
+  },
+  {
+   "tipo": "contradicao",
+   "trecho": "selo=\"Melhor para quem não quer ajustar foco\"",
+   "resolvido": true
+  },
+  {
+   "tipo": "contradicao",
+   "trecho": "selo=\"Melhor para quem quer sistema mais atualizado\"",
+   "resolvido": true
+  },
+  {
+   "tipo": "escrita",
+   "trecho": "Aparelho que parou de ligar (um relato de)",
+   "resolvido": true
+  },
+  {
+   "tipo": "escrita",
+   "trecho": "**Não recomendamos para este uso:** o HY300 com foco em quem espera ver de dia. O anúncio de \"8000 lúmens\" não tem norma, e a ficha traz 200 lúmens ANSI.",
+   "resolvido": true
+  },
+  {
+   "tipo": "repetida",
+   "trecho": "O anúncio mostra 8000 lúmens, mas a própria ficha traz 200 lúmens ANSI.",
+   "resolvido": false
+  },
+  {
+   "tipo": "falta_tema",
+   "trecho": "Os melhores projetores até R$ 600 em 2026: o que muda entre eles",
+   "resolvido": false
+  }
+ ],
+ "nota_crua": 51,
+ "nota_prometida": 94,
+ "pendencias_do_corretor": [],
+ "trocas_do_corretor": 0,
+ "problemas": [
+  "Resumo e card dizem que o HY310 tem foco 'sem ajuste manual', ok, mas o selo do card diverge do selo do Resumo e do Comparativo",
+  "Selo do HY300 Pro+ diverge do Resumo",
+  "HY300 Pro+ não tem relato de aquecimento próprio na ficha dele como fato; relato de superaquecimento aparece em texto genérico compartilhado, mas é aceitável; porém 'um relato de' na tabela está truncado",
+  "Texto truncado na tabela do HY300 Pro",
+  "Contradição: HY320 Pro dito sem HDMI/USB como motivo, mas a ficha apenas não lista; transformar falta de dado em contra",
+  "Afirma que HY350 não foi visto na faixa, sem apoio; todos os produtos da ficha foram vistos até R$ 600",
+  "Afirmação de HY300 não recomendado repete o card e usa 'com foco em' confuso",
+  "Garantia legal de 90 dias dita como prazo de troca por defeito; ok, mas 'Android 14 mais tempo de suporte' é sem apoio",
+  "Afirmação sem apoio sobre ao ar livre/ vento e filtro; e 'dura anos' sem fonte",
+  "Falta resposta a perguntas: durabilidade da luz, custo-benefício, viagem"
+ ],
+ "problemas_finais": []
+}
