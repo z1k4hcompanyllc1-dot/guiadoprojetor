@@ -29,7 +29,8 @@ interface Props {
 }
 const p = Astro.props;
 const fotoPainel = produtoInfo(p.nome)?.foto || '';
-const id = p.nome.toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g, '').trim().replace(/\s+/g, '-');
+// "+" vira "plus": HY300 Pro e HY300 Pro+ são modelos diferentes e não podem ter o mesmo endereço (igual ao ancoraDe do robô)
+const id = p.nome.replace(/\+/g, ' plus').toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g, '').trim().replace(/\s+/g, '-');
 // Sem marcação Product/Review de propósito: o Google só aceita avaliação de quem usou o produto, e em página de um produto só (22/12/2026).
 ---
 {p.veredito ? (
