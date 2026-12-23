@@ -1,0 +1,89 @@
+{
+ "slug": "melhor-projetor-ate-2000-reais",
+ "keyword": "melhor projetor até 2000 reais",
+ "status": "rascunho",
+ "nota": 96,
+ "motivo": "Há relatos de defeito sem apoio no material, números derivados fora das fichas e várias subperguntas sem resposta.",
+ "erros": [],
+ "avisos": [
+  "subperguntas sem resposta: 6 de 13: Wanbo Vali 1 Pro vale a pena pra sala de apartamento?; ViewSonic PS502W ou Wanbo Vali 1 Pro: qual escolher pra sala iluminada?; Qual o melhor projetor 4K por menos de 2000 euros?; Um projetor que custa menos de 2000 euros pode substituir uma televisão?; Qual projetor requer a menor distância?; Qual projetor é o mais adequado para o PlayStation 5?",
+  "temas dos concorrentes sem cobertura: 60 de 76: Por que a faixa R$ 2.000-4.000 é o ponto doce do projetor doméstico; Wanbo Vali 1 Pro vale a pena pra sala de apartamento?; ViewSonic PS502W ou Wanbo Vali 1 Pro: qual escolher pra sala iluminada?; Vantagens e desvantagens da faixa; Vantagens; Desvantagens"
+ ],
+ "palavras": 2316,
+ "faixa": {
+  "primeiro": 1731,
+  "min": 2077,
+  "max": 2596
+ },
+ "produtos": 5,
+ "fontes": 2,
+ "links": 7,
+ "trocas": 9,
+ "custo_usd": 0.1224,
+ "creditos_google": 30,
+ "creditos_tavily": 24,
+ "buscas_exa": 0,
+ "creditos_serper": 0,
+ "capa": true,
+ "gerado": "2026-12-23T20:42:51.564Z",
+ "plano": {
+  "leitor": "Casal ou pessoa sozinha montando um cinema em casa com orçamento fechado em R$ 2.000, que também se confunde com anúncios de 4K e milhares de lúmens",
+  "angulo": "Com R$ 2.000, o que decide é resolução nativa Full HD e brilho com norma ANSI, não o número de lúmens do anúncio. O nº 1 é o Magcubic HY450 (900 ANSI), seguido pelo HY350 Max, Wanbo T2 Max New, Multilaser PJ003 e Bettdow AC1066, que mostra o contraste entre 12.000 lúmens anunciados e 200 ANSI da ficha.",
+  "ganhos": [
+   "Comparação lado a lado de lúmens anunciados versus ANSI (Bettdow 12.000 x 200 ANSI)",
+   "Mapa de promessa da ficha x queixa na parte 2",
+   "Conta das fichas: peso e Bluetooth"
+  ],
+  "secoes": [
+   "Melhores projetores até 2000 reais: os 5 escolhidos",
+   "O que mais dá defeito nos projetores até 2000 reais",
+   "Projetores até 2000 reais que quase entraram",
+   "Como escolher um projetor até 2000 reais",
+   "Como escolhemos os projetores até 2000 reais"
+  ],
+  "capa": "home cinema projector"
+ },
+ "descontos": [
+  {
+   "tipo": "inventado",
+   "trecho": "Um relato de dificuldade para acertar o foco em parede irregular",
+   "resolvido": true
+  },
+  {
+   "tipo": "inventado",
+   "trecho": "Apps de streaming que não aparecem ou não rodam bem",
+   "resolvido": true
+  },
+  {
+   "tipo": "fato_geral",
+   "trecho": "Os mini projetores de 4K e 12.000 lúmens que aparecem em lojas costumam trazer a mesma promessa do Bettdow AC1066: Full HD ou menos na prática e lúmens sem norma.",
+   "resolvido": true
+  },
+  {
+   "tipo": "fato_geral",
+   "trecho": "Os modelos laser RGB costumam custar bem mais e ficam fora desta faixa.",
+   "resolvido": true
+  },
+  {
+   "tipo": "falta_tema",
+   "trecho": "Wanbo Vali 1 Pro, ViewSonic PS502W, menor distância e PS5 sem resposta direta",
+   "resolvido": false
+  }
+ ],
+ "nota_crua": 58,
+ "nota_prometida": 96,
+ "pendencias_do_corretor": [],
+ "trocas_do_corretor": 0,
+ "problemas": [
+  "Diferença de 300 lúmens não está na ficha (cálculo ok, mas apresentada como fato do card); manter só os números da ficha",
+  "Número derivado fora da ficha",
+  "Número derivado fora da ficha",
+  "Relato inventado, sem apoio no material",
+  "Queixa sem apoio no material",
+  "Marca com presença no Brasil e garantia: afirmação sem apoio",
+  "Segundo contra genérico faltando no HY350 Max",
+  "Afirmação sobre 4K fora do material e sem apoio",
+  "Laser RGB: custo sem apoio"
+ ],
+ "problemas_finais": []
+}
