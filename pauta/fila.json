@@ -1,6 +1,46 @@
 {
   "itens": [
     {
+      "slug": "melhor-projetor-para-sala-de-aula",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor para sala de aula",
+      "status": "pronto",
+      "lote": "volta-as-aulas-23/12"
+    },
+    {
+      "slug": "melhor-mini-projetor-para-professor",
+      "silo": "mini-projetor",
+      "tipo": "top",
+      "keyword": "melhor mini projetor para professor",
+      "status": "pronto",
+      "lote": "volta-as-aulas-23/12"
+    },
+    {
+      "slug": "melhor-projetor-para-apresentacao",
+      "silo": "projetor",
+      "tipo": "top",
+      "keyword": "melhor projetor para apresentação de slides",
+      "status": "pronto",
+      "lote": "volta-as-aulas-23/12"
+    },
+    {
+      "slug": "quantos-lumens-para-sala-de-aula",
+      "silo": "duvidas",
+      "tipo": "guia",
+      "keyword": "quantos lúmens para sala de aula",
+      "status": "pronto",
+      "lote": "volta-as-aulas-23/12"
+    },
+    {
+      "slug": "como-passar-slide-no-projetor",
+      "silo": "duvidas",
+      "tipo": "guia",
+      "keyword": "como passar slide no projetor",
+      "status": "pronto",
+      "lote": "volta-as-aulas-23/12"
+    },
+    {
       "slug": "melhor-projetor",
       "silo": "projetor",
       "tipo": "top",
@@ -1360,14 +1400,6 @@
       "silo": "duvidas",
       "tipo": "guia",
       "keyword": "projetor não abre netflix",
-      "status": "pronto",
-      "lote": "mapa-18/12"
-    },
-    {
-      "slug": "melhor-projetor-para-dar-aula",
-      "silo": "projetor",
-      "tipo": "top",
-      "keyword": "melhor projetor para dar aula",
       "status": "pronto",
       "lote": "mapa-18/12"
     },
