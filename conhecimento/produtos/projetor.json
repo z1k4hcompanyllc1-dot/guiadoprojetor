@@ -616,9 +616,7 @@
    "Correção de keystone": "Vertical ±40° (automática)"
   },
   "url": "https://www.benq.com/pt-br/projector/business/mx560/spec.html",
-  "relatos": [
-   "Considerando especificações e feedbacks de usuários, aqui estão cenários reais e o que esperar do BenQ MX560C no dia a dia. A nota média de 4.2 baseada em 44 avaliações indica satisfação geral, mas existem relatos pontuais importantes: alguns compradores relataram problemas com a lâmpada logo após o começo do uso, e há avaliações negativas mencionando devolução por defeito. Esses relatos reforçam"
-  ],
+  "relatos": [],
   "origem": "fabricante",
   "lidoEm": "2026-12-23",
   "preco": 2924,
@@ -2995,13 +2993,76 @@
    "Garantia": "Projetor: 2 anos; Fonte de luz: 1 ano ou 1.000 horas (o que ocorrer primeiro)",
    "Peso da embalagem / unidade": "1 unidade"
   },
-  "relatos": [
-   "Considerando especificações e feedbacks de usuários, aqui estão cenários reais e o que esperar do BenQ MX560C no dia a dia. A nota média de 4.2 baseada em 44 avaliações indica satisfação geral, mas existem relatos pontuais importantes: alguns compradores relataram problemas com a lâmpada logo após o começo do uso, e há avaliações negativas mencionando devolução por defeito. Esses relatos reforçam "
-  ],
+  "relatos": [],
   "relatosEm": "2026-12-24",
   "origem": "loja",
   "lidoEm": "2026-12-24",
   "fonteNorma": "https://www.benq.com/content/dam/newb2b/id-id/brosur/SpecSheet/MX560C%20Specsheet.pdf",
+  "oficialEm": "2026-12-24",
+  "oficialTent": 1
+ },
+ {
+  "nome": "Epson Lifestudio Pop Plus EF-62",
+  "specs": {
+   "Tecnologia Laser 3LCD": "Imagens com cores 3x mais brilhantes e vivas, eliminando o efeito de arco-íris para maior conforto visual.",
+   "Google TV Integrado": "Acesse nativamente Netflix, YouTube e Disney+ com controle por voz via Google Assistant.",
+   "Resolução Nativa": "4K PRO-UHD (com Pixel-Shifting)",
+   "Relação de Contraste": "200.000:1",
+   "Tamanho da Imagem": "30 a 150 polegadas",
+   "Distância de Projeção": "0.65 m a 3.38 m",
+   "Correção Keystone": "Automática Vertical e Horizontal",
+   "Foco": "Eletrônico assistido"
+  },
+  "relatos": [],
+  "relatosEm": "2026-12-24",
+  "origem": "loja",
+  "lidoEm": "2026-12-24",
+  "oficialEm": "2026-12-24",
+  "oficialTent": 1
+ },
+ {
+  "nome": "Optoma UHD38x True",
+  "specs": {
+   "Optoma UHD38x 3D DLP Projector - 16": "9",
+   "Batteries Included": "Yes",
+   "USB": "Yes",
+   "HDMI": "Yes",
+   "Lamp Type": "Lamp",
+   "Lamp Power": "240 W",
+   "Economy Mode Lamp Life": "10000 Hour",
+   "Number of Lamps": "1",
+   "Native Aspect Ratio16": "9"
+  },
+  "relatos": [
+   "Desligue o projetor pressionando o botão “power” no controle remoto ou no teclado do projetor. Deixe o projetor esfriar por pelo menos 30 minutos. [Como a lâmpada estará quente pelo uso anterior, deixe-a esfriar] Se você continuar com este problema no seu projetor depois de seguir estas etapas, preencha o nosso formulário de suporte, e um ticket será criado para que um agente entre em contato com "
+  ],
+  "relatosEm": "2026-12-24",
+  "origem": "loja",
+  "lidoEm": "2026-12-24",
+  "oficialEm": "2026-12-24",
+  "oficialTent": 1
+ },
+ {
+  "nome": "Hisense C2 Ultra",
+  "specs": {
+   "Brilho (norma)": "3.000 lúmens ANSI",
+   "Laser TV Console Dimensions": "9.7\" x 11.3\" x 9.7\"",
+   "Laser TV Console Weight": "13.9 lbs",
+   "Laser Life": "25,000+ Hours",
+   "Optical Throw Ratio": "0.9-1.5：1",
+   "Standby consumption": "<0.5W",
+   "Bluetooth ®": "Yes",
+   "HDMI": "2xHDMI2.1(ALLM)",
+   "USB": "2x USB 3.0",
+   "HDMI eARC": "Yes",
+   "HDMI CEC": "Yes"
+  },
+  "url": "https://www.hisense.com/mu/en/laser-cinema/c2-ultra-65-300-triple-laser-smart-mini-projector",
+  "relatos": [],
+  "relatosEm": "2026-12-24",
+  "origem": "fabricante",
+  "lidoEm": "2026-12-24",
+  "fonteNorma": "https://www.hisense.com/mu/en/laser-cinema/c2-ultra-65-300-triple-laser-smart-mini-projector",
   "oficialEm": "2026-12-24",
   "oficialTent": 1
  }
