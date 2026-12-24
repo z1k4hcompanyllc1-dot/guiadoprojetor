@@ -225,7 +225,8 @@
   "origem": "fabricante",
   "lidoEm": "2026-12-23",
   "preco": 4274,
-  "precoEm": "2026-12-23"
+  "precoEm": "2026-12-23",
+  "relatosEm": "2026-12-24"
  },
  {
   "nome": "Epson EF-22",
@@ -847,6 +848,7 @@
  {
   "nome": "Optoma HD146X",
   "specs": {
+   "Brilho (norma)": "3.600 lúmens ANSI",
    "Tipo": "Projetor de sala",
    "Resolução nativa": "1920 x 1080 (Full HD)",
    "Brilho anunciado (sem norma)": "3.600 lúmens",
@@ -865,11 +867,18 @@
    "Voltagem": "Bivolt automático (100 a 240 V)"
   },
   "url": "https://www.optomausa.com/product/hd146x",
-  "relatos": [],
+  "relatos": [
+   "Could you please test it while it's upside down on the table? I worked on this for hours and have never encountered such a unique problem before. I have set up many projectors.Are the sensors electronic rather than mechanical? If the issue occurs when the device is physically upside down, regardless of the settings, it indicates an internal hardware failure. This could be due to a faulty solder co",
+   "Desligue o projetor pressionando o botão “power” no controle remoto ou no teclado do projetor. Deixe o projetor esfriar por pelo menos 30 minutos. [Como a lâmpada estará quente pelo uso anterior, deixe-a esfriar] Se você continuar com este problema no seu projetor depois de seguir estas etapas, preencha o nosso formulário de suporte, e um ticket será criado para que um agente entre em contato com "
+  ],
   "origem": "fabricante",
   "lidoEm": "2026-12-23",
   "preco": 6443,
-  "precoEm": "2026-12-23"
+  "precoEm": "2026-12-23",
+  "relatosEm": "2026-12-24",
+  "fonteNorma": "https://region-resource.optoma.com/products/import/Documents/9217e8bc-5b2c-4f17-9abd-8f9332f254c9.pdf",
+  "oficialEm": "2026-12-24",
+  "oficialTent": 1
  },
  {
   "nome": "Optoma UHD35",
@@ -1736,7 +1745,8 @@
   "relatos": [],
   "origem": "fabricante",
   "lidoEm": "2026-12-23",
-  "url": "https://magcubic.com/pages/compare-all-magcubic-projectors"
+  "url": "https://magcubic.com/pages/compare-all-magcubic-projectors",
+  "relatosEm": "2026-12-24"
  },
  {
   "nome": "Magcubic HY310",
@@ -2369,9 +2379,14 @@
    "Peso": "3,3 kg",
    "Voltagem": "100 a 240 V"
   },
-  "relatos": [],
+  "relatos": [
+   "StopCorruption Onlyonrequest: Common Negative Feedback Low Brightness: A consistent complaint across many models is that the projectors are only suitable for use in dimly lit or dark rooms. The image gets washed out easily even with minimal ambient light. Keystone and Focus Issues: Many users experience problems with keystone correction and autofocus features not working as expected or advertised."
+  ],
   "origem": "loja",
-  "lidoEm": "2026-12-23"
+  "lidoEm": "2026-12-23",
+  "relatosEm": "2026-12-24",
+  "oficialEm": "2026-12-24",
+  "oficialTent": 1
  },
  {
   "nome": "Dangbei Atom",
