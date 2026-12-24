@@ -1411,8 +1411,45 @@
       "silo": "projetor",
       "tipo": "top",
       "keyword": "melhor projetor para ps5",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "rascunho",
+      "lote": "mapa-18/12",
+      "title": "Melhor Projetor para PS5 em 2026: 12 Opções Reais",
+      "nota": 22,
+      "erros": [
+        "card de Magcubic HY300 Pro com número que não está na fonte: 4",
+        "card de Optoma UHD38x True sem veredito ou com menos de 3 linhas em dados",
+        "nota do revisor: 22 (Há afirmações sem apoio ou contraditas pelo material (Optoma 1.4a, HY300 Pro como não recomendado sem relato repetido, EF-12 com Android TV), além de repetições e itens de escrita.)"
+      ],
+      "palavras": 5070,
+      "fontes": 3,
+      "custo_usd": 0.2696,
+      "gerado": "2026-12-24T11:26:31.456Z",
+      "h2s": [
+        "Os melhores projetores para PS5 em 2026",
+        "O que mais dá defeito nos projetores para PS5",
+        "Projetores para PS5 que quase entraram",
+        "Como escolher o melhor projetor para PS5",
+        "PS5 em 4K e 120 Hz no projetor",
+        "HDMI 2.0 x 2.1, VRR e HDR no PS5",
+        "Input lag, modo jogo e som no projetor para PS5",
+        "Como escolhemos os projetores para PS5"
+      ],
+      "lista": [
+        "Optoma HD146X",
+        "Epson Home Cinema 2350",
+        "Epson Home Cinema 1080",
+        "Epson Home Cinema 880",
+        "Epson Home Cinema 2250",
+        "Epson EpiqVision Flex CO-FH02",
+        "Epson EF-11",
+        "Magcubic HY320",
+        "Epson EpiqVision Flex CO-W01",
+        "Magcubic HY300 Pro",
+        "Optoma UHD38x True",
+        "Magcubic HY300"
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "imagem_id": 2567207
     },
     {
       "slug": "mini-projetor-aoc-e-bom",
