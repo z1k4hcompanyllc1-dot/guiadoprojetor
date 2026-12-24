@@ -1223,8 +1223,42 @@
       "silo": "projetor",
       "tipo": "top",
       "keyword": "melhor projetor para substituir tv",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "rascunho",
+      "lote": "mapa-18/12",
+      "title": "Melhor projetor para substituir TV em 2026: 11 modelos",
+      "nota": 57,
+      "erros": [
+        "nota do revisor: 57 (Há contrastes com dado não apoiado pela ficha, repetição no contra do HY300 e frases soltas ou confusas.)"
+      ],
+      "palavras": 5519,
+      "fontes": 7,
+      "custo_usd": 0.2873,
+      "gerado": "2026-12-24T07:55:30.768Z",
+      "h2s": [
+        "Os melhores projetores para substituir a TV em 2026",
+        "Projetor 4K ou 8K: o que a resolução nativa muda",
+        "Magcubic HY300 ou HY320: qual escolher",
+        "Epson ou BenQ: qual escolher",
+        "O que mais dá defeito nos projetores para substituir a TV",
+        "Projetores que quase entraram (e os que não recomendamos)",
+        "Como escolher o projetor para substituir a TV",
+        "Como escolhemos os projetores para substituir a TV"
+      ],
+      "lista": [
+        "Epson EF-12",
+        "XGIMI MoGo 3 Pro",
+        "LG CineBeam HU70LA",
+        "BenQ GV31",
+        "Samsung The Freestyle 2ª geração",
+        "Magcubic HY320",
+        "Magcubic HY300",
+        "Optoma HD28HDR",
+        "Epson PowerLite E20",
+        "BenQ MS550",
+        "EPSON PowerLite W01"
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "imagem_id": 1285691
     },
     {
       "slug": "o-que-e-lumens-ansi",
