@@ -1596,8 +1596,39 @@
       "silo": "projetor",
       "tipo": "top",
       "keyword": "melhor projetor android",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "rascunho",
+      "lote": "mapa-18/12",
+      "title": "Melhor Projetor Android 2026: 7 Opções Comparadas",
+      "nota": 31,
+      "erros": [
+        "nota do revisor: 31 (Artigo sólido e bem estruturado, mas com afirmações sem apoio no material (Bluetooth 5.4, 90 dias e Wi-Fi), uma contradição sobre quais modelos passam de 2.500 lúmens, e repetições.)"
+      ],
+      "palavras": 4648,
+      "fontes": 2,
+      "custo_usd": 0.2291,
+      "gerado": "2026-12-24T14:28:32.909Z",
+      "h2s": [
+        "Melhor projetor Android: as 7 escolhas",
+        "Resolução nativa x suportada no projetor Android",
+        "Brilho e lúmens no projetor Android",
+        "O que avaliar ao escolher um projetor Android",
+        "Sistema, Wi-Fi 6 e Bluetooth no projetor Android",
+        "Portabilidade, foco e correção de imagem",
+        "O que mais dá defeito nos projetores Android",
+        "Projetores Android que quase entraram",
+        "Como escolhemos os projetores Android"
+      ],
+      "lista": [
+        "Epson Home Cinema 2350",
+        "Epson EpiqVision Flex CO-FH02",
+        "Magcubic HY350",
+        "Magcubic HY320",
+        "Magcubic HY320 Mini",
+        "Magcubic HY300 Pro",
+        "Magcubic HY300"
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "imagem_id": 8569119
     },
     {
       "slug": "contraste-de-projetor-o-que-significa",
