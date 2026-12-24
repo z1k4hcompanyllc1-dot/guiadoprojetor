@@ -188,8 +188,43 @@
       "silo": "projetor",
       "tipo": "top",
       "keyword": "melhor projetor custo benefício",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "rascunho",
+      "lote": "mapa-18/12",
+      "title": "Melhor projetor custo-benefício 2026: 10 escolhas",
+      "nota": 46,
+      "erros": [
+        "nota do revisor: 46 (Há relatos e recursos sem apoio no material, contradições de brilho (a lista de 10 já tem modelos de 600, 3.000 e 1.500 lúmens como 'maior'), e repetições, o que derruba a nota.)"
+      ],
+      "palavras": 4098,
+      "fontes": 5,
+      "custo_usd": 0.2434,
+      "gerado": "2026-12-24T02:17:37.030Z",
+      "h2s": [
+        "O que mais dá defeito nos projetores custo-benefício",
+        "Projetores custo-benefício que quase entraram",
+        "Como escolher um projetor custo-benefício",
+        "720p ou 1080p: qual resolução escolher?",
+        "Projetor com suporte a 4K é igual a projetor 4K?",
+        "Quantos lúmens ANSI um projetor precisa em casa?",
+        "Projetor roda Netflix e substitui uma smart TV?",
+        "Qual a distância para uma imagem de 100 polegadas?",
+        "Preciso comprar uma tela de projeção?",
+        "Como escolhemos os projetores custo-benefício"
+      ],
+      "lista": [
+        "Magcubic HY350",
+        "Epson EpiqVision Flex CO-FH02",
+        "LG CineBeam Q HU710PB",
+        "Magcubic HY320",
+        "Samsung The Freestyle 2ª geração",
+        "Magcubic HY300 Pro",
+        "LG CineBeam HU70LA",
+        "BenQ MS550",
+        "Bettdow AC1066",
+        "Epson Lifestudio Pop"
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "imagem_id": 2891854
     },
     {
       "slug": "projetor-benq-e-bom",
