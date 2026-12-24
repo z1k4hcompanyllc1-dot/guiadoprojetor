@@ -1534,8 +1534,39 @@
       "silo": "projetor",
       "tipo": "top",
       "keyword": "melhor projetor portátil",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "rascunho",
+      "lote": "mapa-18/12",
+      "title": "Melhor projetor portátil 2026: 7 modelos comparados",
+      "nota": 44,
+      "erros": [
+        "nota do revisor: 44 (Há um número sem apoio na ficha (40 anos de luz), contradições internas (brilho para sala clara, relatos do Freestyle, contra de keystone no HY300) e repetições de ideias; os demais pontos estão corretos.)"
+      ],
+      "palavras": 4732,
+      "fontes": 4,
+      "custo_usd": 0.2399,
+      "gerado": "2026-12-24T13:30:12.401Z",
+      "h2s": [
+        "Ranking dos projetores portáteis: como ler a ordem desta lista",
+        "Melhor projetor portátil: os 7 que entram na lista",
+        "O que mais dá defeito nos projetores portáteis",
+        "Projetores portáteis que quase entraram",
+        "Como escolher um projetor portátil",
+        "Como escolhemos os projetores portáteis",
+        "Como definimos a ordem dos projetores portáteis",
+        "Perguntas sobre projetor portátil: ANSI lumens, 4K, foco, Google TV e iPhone",
+        "Outros guias de Tecnologia e fontes consultadas"
+      ],
+      "lista": [
+        "Epson EF-11",
+        "Magcubic HY320",
+        "Xiaomi Smart Projector L1",
+        "Bettdow AC1066",
+        "Magcubic HY320 Mini",
+        "Magcubic HY300",
+        "Samsung The Freestyle"
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "imagem_id": 814835
     },
     {
       "slug": "projetor-magcubic-e-bom",
