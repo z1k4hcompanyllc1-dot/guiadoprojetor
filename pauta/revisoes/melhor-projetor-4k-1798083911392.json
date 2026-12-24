@@ -1,0 +1,127 @@
+{
+ "slug": "melhor-projetor-4k",
+ "keyword": "melhor projetor 4k",
+ "status": "rascunho",
+ "nota": 88,
+ "motivo": "O texto tem boa base, mas traz afirmações sem apoio na ficha, uma escolha 'barata' que é Full HD nativo, falta de contras e de respostas a subperguntas, e passa do limite de palavras.",
+ "erros": [],
+ "avisos": [
+  "longo: 4681 palavras (máximo 3854); corte repetição",
+  "menos de 2 contras em BenQ X3100i",
+  "menos de 2 contras em BenQ X3000i",
+  "menos de 2 contras em BenQ TK700STi",
+  "menos de 2 contras em BenQ W2720i",
+  "menos de 2 contras em Epson Lifestudio Pop Plus EF-62",
+  "subperguntas sem resposta: 5 de 15: Projetores 4K funcionam bem em ambientes com luz?; Projetores 4K são compatíveis com consoles e streaming?; Projetores 4K portáteis oferecem boa qualidade?; Mini projetores 4K sao bons para o dia a dia?; qual o melhor projetor 4k do mercado",
+  "temas dos concorrentes sem cobertura: 10 de 30: Taxa de Contraste; Recursos Adicionais; Recursos que facilitam a vida; 1º – JMGO N1S Ultimate; 3º – Formovie Theater; 4º – AWOL Aetherion Pro"
+ ],
+ "palavras": 4681,
+ "faixa": {
+  "primeiro": 2123,
+  "min": 2548,
+  "max": 3854
+ },
+ "produtos": 10,
+ "fontes": 3,
+ "links": 6,
+ "trocas": 13,
+ "custo_usd": 0.1827,
+ "creditos_google": 37,
+ "creditos_tavily": 36,
+ "buscas_exa": 0,
+ "creditos_serper": 0,
+ "capa": true,
+ "gerado": "2026-12-24T03:45:11.390Z",
+ "plano": {
+  "leitor": "Casal ou pessoa sozinha montando um cinema em casa e quem quer jogar no console, confusos com anúncios de 'projetor 4K' e lúmens inflados. Querem saber qual 4K é de verdade, se dá para usar com luz e o que escolher.",
+  "angulo": "Separar 4K nativo de 4K por pixel shift e de 'aceita 4K', usar só brilho com norma, dizer o tipo de sala de cada um e avisar o que falta (apps, Netflix). Ordem própria: nativo com ANSI no topo, pixel shift depois.",
+  "ganhos": [
+   "Mapa 'nativo x pixel shift x aceita 4K' dos 10 modelos da lista",
+   "Conta das fichas: peso e Bluetooth",
+   "Tabela de defeitos com promessa da ficha x relato do LG CineBeam HU70LA",
+   "Guia de sala (escura, meia-luz, clara) por modelo com brilho ANSI"
+  ],
+  "secoes": [
+   "Melhor projetor 4K: como escolher entre nativo e pixel shift",
+   "Projetor 4K funciona com luz acesa e na sala clara",
+   "O que mais dá defeito nos projetores 4K",
+   "Projetores 4K que quase entraram (e os que não recomendamos)",
+   "Streaming, console e Wi-Fi no projetor 4K",
+   "Projetor 4K portátil e mini projetor 4K valem a pena",
+   "Como escolhemos os melhores projetores 4K"
+  ],
+  "capa": "home theater projector"
+ },
+ "descontos": [
+  {
+   "tipo": "inventado",
+   "trecho": "Ultra curta distância, sem sombra de gente",
+   "resolvido": true
+  },
+  {
+   "tipo": "inventado",
+   "trecho": "Zoom de distância muito amplo",
+   "resolvido": true
+  },
+  {
+   "tipo": "inventado",
+   "trecho": "Laser de longa duração",
+   "resolvido": true
+  },
+  {
+   "tipo": "fato_geral",
+   "trecho": "Isso o põe entre os mais claros desta lista e ele aguenta sala com alguma luz.",
+   "resolvido": true
+  },
+  {
+   "tipo": "falta_tema",
+   "trecho": "Projetores 4K funcionam bem em ambientes com luz? (sem resposta direta sobre portáteis, consoles, mini e melhor do mercado)",
+   "resolvido": false
+  },
+  {
+   "tipo": "falta_tema",
+   "trecho": "Taxa de contraste e recursos adicionais não têm seção própria",
+   "resolvido": false
+  },
+  {
+   "tipo": "repetida",
+   "trecho": "Os relatos pedem cuidado com apps. Em um deles, o Disney+ não instalou.",
+   "resolvido": false
+  },
+  {
+   "tipo": "repetida",
+   "trecho": "Parte, porque a Netflix só funciona em projetores de marcas parceiras; se o app não aparecer, ligue um streaming stick ou o celular por HDMI.",
+   "resolvido": false
+  },
+  {
+   "tipo": "escrita",
+   "trecho": "Das fichas que reunimos, só 4 informam peso, e 2 citam Bluetooth. Ficha curta pede conferência no anúncio.",
+   "resolvido": true
+  },
+  {
+   "tipo": "escrita",
+   "trecho": "Melhor para quem quer 4K sem gastar muito: Epson Home Cinema 2350",
+   "resolvido": true
+  }
+ ],
+ "nota_crua": 37,
+ "nota_prometida": 88,
+ "pendencias_do_corretor": [],
+ "trocas_do_corretor": 0,
+ "problemas": [
+  "Ordem da lista: a abertura chama de 'mais claros' e o 2º da lista (X3100i) é o mais brilhante; 'mais nove opções' ok, mas 'entre os mais claros' é superlativo vago; ajustar",
+  "FAQ: BenQ X3100i não é a nº 2 por 'luz que não precisa de troca' com dado de LG errado; LG tem 30.000 h na ficha, ok. Mas afirma X3100i 'até 20.000' e 'ou mais' misturado; ajuste simples",
+  "Resumo: 'Melhor para quem quer 4K sem gastar muito' sugere preço/economia sem fonte e o 2350 é Full HD nativo; também sugere 4K nativo",
+  "Selo/comparativo promete 'acessível' sem fonte de preço",
+  "Selo do 2350 com 'acessível'",
+  "Afirmação sem apoio: Wi-Fi só no TK700STi; o texto também fala 'só têm Wi-Fi ... com Bluetooth' confuso",
+  "Frase confusa/dado interno irrelevante e sigla sem explicar",
+  "Afirmação sem apoio sobre 'mais leve' e mini projetor; também 'Ninguém aqui é mini' ok. Ajuste do peso: TK700STi e TK700 têm 3,1 kg, LG 3,2 kg",
+  "Sem apoio: sombra de gente e 'melhor custo-benefício' sem preço; e 'Lâmpada de até 4.000 h menor' ok. Corrigir 'sem sombra' sem fonte",
+  "Sem apoio: 'zoom muito amplo' e distância; ficha traz 1,15 a 24 m",
+  "Sem apoio: 'Sem efeito arco-íris' é do material (ficha EF-62 diz eliminando); ok. 'Laser de longa duração' LS11000 sem vida na ficha",
+  "Seção 'Melhor projetor 4K: como escolher' H2 não pede nada novo; subpergunta mini projetor/dia a dia sem resposta clara: dizer que não há mini na lista",
+  "Atraso Bluetooth do TK700STi: fujaSe afirma como certo para o aparelho"
+ ],
+ "problemas_finais": []
+}
