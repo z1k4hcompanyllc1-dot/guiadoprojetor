@@ -272,8 +272,41 @@
       "silo": "projetor",
       "tipo": "top",
       "keyword": "projetor bom e barato",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "rascunho",
+      "lote": "mapa-18/12",
+      "title": "Projetor bom e barato 2026: 8 modelos que valem a compra",
+      "nota": 54,
+      "erros": [
+        "card de Bettdow AC1066 com número que não está na fonte: 2",
+        "nota do revisor: 54 (Há afirmações sem apoio no material (anúncios de 300 lúmens, comparação com celular, dicas de HDMI), uma coluna de ficha com promessa inventada, repetições e frases confusas.)"
+      ],
+      "palavras": 4682,
+      "fontes": 2,
+      "custo_usd": 0.2331,
+      "gerado": "2026-12-24T02:50:39.724Z",
+      "h2s": [
+        "Defeitos: o que mais dá problema nos projetores bons e baratos",
+        "Projetores bons e baratos que quase entraram (e o que evitar)",
+        "Como escolher um projetor bom e barato sem se arrepender",
+        "Tela e parede: como escolher uma tela para projetor bom e barato",
+        "Sala clara: quais características importam em um projetor para ambientes mais iluminados",
+        "LCD ou DLP: qual a diferença num projetor barato",
+        "Uso em aula, igreja e escritório com projetor barato",
+        "Projetor barato dura? Confiabilidade a longo prazo nos projetores bons e baratos",
+        "Como escolhemos os projetores bons e baratos"
+      ],
+      "lista": [
+        "Magcubic HY320",
+        "Epson EpiqVision Flex CO-FH02",
+        "Epson Home Cinema 2350",
+        "Magcubic HY320 Mini",
+        "Magcubic HY300",
+        "Magcubic HY300 Pro",
+        "Bettdow AC1066",
+        "Exbom PJ-Q72"
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "imagem_id": 3645127
     },
     {
       "slug": "projetor-hy300-e-bom",
