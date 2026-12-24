@@ -1,0 +1,169 @@
+{
+ "slug": "melhor-projetor-custo-beneficio",
+ "keyword": "melhor projetor custo benefício",
+ "status": "rascunho",
+ "nota": 46,
+ "nota_antes_do_corretor": 92,
+ "motivo": "Há relatos e recursos sem apoio no material, contradições de brilho (a lista de 10 já tem modelos de 600, 3.000 e 1.500 lúmens como 'maior'), e repetições, o que derruba a nota.",
+ "erros": [
+  "nota do revisor: 46 (Há relatos e recursos sem apoio no material, contradições de brilho (a lista de 10 já tem modelos de 600, 3.000 e 1.500 lúmens como 'maior'), e repetições, o que derruba a nota.)"
+ ],
+ "avisos": [
+  "temas dos concorrentes sem cobertura: 24 de 59: Quantos lúmens são suficientes para usar em casa?; Como escolhemos e avaliamos; A armadilha dos lúmens: o número do anúncio e o ANSI; Resolução nativa x suportada: o outro truque; Netflix: a licença do anúncio e o que os compradores contam; O que evitar, com os casos da pesquisa"
+ ],
+ "palavras": 4098,
+ "faixa": {
+  "primeiro": 2855,
+  "min": 3426,
+  "max": 4283
+ },
+ "produtos": 10,
+ "fontes": 5,
+ "links": 8,
+ "trocas": 20,
+ "custo_usd": 0.2434,
+ "creditos_google": 3,
+ "creditos_tavily": 3,
+ "buscas_exa": 0,
+ "creditos_serper": 0,
+ "capa": true,
+ "gerado": "2026-12-24T02:17:37.030Z",
+ "plano": {
+  "leitor": "Casal ou pessoa sozinha montando um cinema em casa barato, que também serve para a família: quer saber qual projetor entrega mais pelo dinheiro sem cair em anúncio de 4K e lúmens inflados.",
+  "angulo": "Custo-benefício real é imagem nativa verdadeira e brilho com norma, não número grande no anúncio. A ordem separa o que a ficha comprova do que só o anúncio promete, e diz para qual tipo de sala cada modelo serve.",
+  "ganhos": [
+   "Mapa promessa x queixa dos modelos com relato público",
+   "Regra para separar resolução nativa de resolução suportada e brilho com norma de brilho de anúncio",
+   "Dados das fichas reunidas: peso, Bluetooth e RGB",
+   "Cada produto com o tipo de sala em que funciona"
+  ],
+  "secoes": [
+   "Melhor projetor custo-benefício: as 10 escolhas",
+   "O que mais dá defeito nos projetores custo-benefício",
+   "Projetores custo-benefício que quase entraram",
+   "Como escolher um projetor custo-benefício",
+   "Projetor com suporte a 4K é igual a projetor 4K?",
+   "Quantos lúmens ANSI um projetor precisa em casa?",
+   "Projetor roda Netflix e substitui uma smart TV?",
+   "Preciso comprar uma tela de projeção?",
+   "Como escolhemos os projetores custo-benefício"
+  ],
+  "capa": "home projector movie night"
+ },
+ "descontos": [
+  {
+   "tipo": "inventado",
+   "trecho": "\"Contraste\": \"20.000:1\", ",
+   "resolvido": true
+  },
+  {
+   "tipo": "inventado",
+   "trecho": "[\"Lâmpada\", \"5.000 h normal, 15.000 h Lampsave\", \"dura anos em aula\"]",
+   "resolvido": true
+  },
+  {
+   "tipo": "inventado",
+   "trecho": "720p nativo e 200 lúmens ANSI em 350 g, o mais leve da lista",
+   "resolvido": true
+  },
+  {
+   "tipo": "escrita",
+   "trecho": "contras={[\"Brilho sem norma informada\"]}",
+   "resolvido": true
+  },
+  {
+   "tipo": "fato_geral",
+   "trecho": "É o único aqui com 4K nativo nesse porte, ou seja, os 8,3 milhões",
+   "resolvido": true
+  },
+  {
+   "tipo": "escrita",
+   "trecho": "Em brilho, supera o BenQ MS550 em resolução (1920 x 1080 contra 800 x 600), mas o BenQ tem 3.600 ANSI.",
+   "resolvido": true
+  },
+  {
+   "tipo": "falta_tema",
+   "trecho": "Quantos lúmens ANSI um projetor precisa em casa?",
+   "resolvido": false
+  },
+  {
+   "tipo": "falta_tema",
+   "trecho": "Como escolher um projetor custo-benefício",
+   "resolvido": false
+  },
+  {
+   "tipo": "repetida",
+   "trecho": "Ou seja, recursos de luxo são raros, e o que decide mesmo é o par brilho e resolução.",
+   "resolvido": true
+  }
+ ],
+ "descontos_finais": [
+  {
+   "tipo": "inventado",
+   "trecho": "A lâmpada é do tipo que esquenta e gasta com o tempo, ao contrário do LED dos minis."
+  },
+  {
+   "tipo": "inventado",
+   "trecho": "Android 11 pode não receber atualizações"
+  },
+  {
+   "tipo": "contradicao",
+   "trecho": "3.600 lúmens ANSI com duas HDMI: o maior brilho da lista, em resolução SVGA 800 x 600."
+  },
+  {
+   "tipo": "contradicao",
+   "trecho": "Dê prioridade ao ANSI ou ISO 21118 e à resolução nativa. Das fichas que reunimos, só 2 de 10 trazem laser RGB, e 5 citam Bluetooth."
+  },
+  {
+   "tipo": "fato_geral",
+   "trecho": "Se o modelo tiver modo Eco, ele costuma reduzir o ruído."
+  },
+  {
+   "tipo": "escrita",
+   "trecho": "Anúncios desse tipo prometem \"4K\" por aceitar o sinal, mas ele reduz a imagem ao que o aparelho mostra de verdade."
+  },
+  {
+   "tipo": "repetida",
+   "trecho": "Um projetor 720p que aceita 4K segue mostrando 720p."
+  },
+  {
+   "tipo": "escrita",
+   "trecho": "Contra o HU710PB, usa pixel shift e o LG tem 4K nativo."
+  },
+  {
+   "tipo": "fato_geral",
+   "trecho": "peça a troca dentro do prazo legal de 90 dias"
+  }
+ ],
+ "acusacoes_derrubadas": [
+  "outros relatos citam imagem fraca e parada de ligar",
+  "outros contam pixel morto e desligamento sozinho"
+ ],
+ "nota_crua": 39,
+ "nota_prometida": 92,
+ "pendencias_do_corretor": [
+  "número sem prova na ficha de BenQ MS550 (5.000 h, 10.000 h): \"5.000 h normal, 10.000 h Eco\"",
+  "card de Magcubic HY300 Pro com número que não está na fonte: 350"
+ ],
+ "trocas_do_corretor": 10,
+ "texto_antes_do_corretor": "---\ntitle: \"Melhor projetor custo-benefício 2026: 10 escolhas\"\ndescription: \"Veja o melhor projetor custo-benefício de 2026: 10 modelos comparados por resolução nativa, brilho com norma, sistema e tipo de sala.\"\nfaq:\n  - q: \"Qual o melhor projetor custo-benefício em 2026?\"\n    a: \"Entre os modelos comparados, o Magcubic HY350 reúne Full HD nativo (1920 x 1080) e 600 lúmens ANSI, com foco e keystone automáticos. Ele serve para sala escura ou com a luz baixa. Para ambiente com luz, o caminho é um modelo com brilho alto e norma, como o Epson EpiqVision Flex CO-FH02, de 3.000 lúmens ISO 21118.\"\n  - q: \"Projetor com luz de 12.000 lúmens no anúncio é realmente forte?\"\n    a: \"Não dá para saber só pelo anúncio. Número sem norma não é comparável, e a ficha do Bettdow AC1066 mostra o contraste: o anúncio fala em 12.000 lúmens, mas a medida com norma é de 200 lúmens ANSI. Procure sempre o valor ANSI ou ISO 21118.\"\n  - q: \"Posso usar o projetor com a caixa de som Bluetooth sem atraso?\"\n    a: \"Pode haver atraso. O manual de um projetor Epson avisa que a saída de áudio por Bluetooth tem atraso em qualquer dispositivo. Se a fala ficar fora de sincronia com a boca, prefira cabo de áudio de 3,5 mm, quando o modelo tiver essa saída.\"\n  - q: \"Por que meu projetor está fazendo barulho alto?\"\n    a: \"Normalmente é a ventoinha trabalhando para esfriar. Deixe pelo menos 50 cm livres em volta, não apoie o aparelho em tapete, cama ou sofá e limpe as saídas de ar, porque a poeira faz a ventoinha girar mais forte. Se o modelo tiver modo Eco, ele costuma reduzir o ruído.\"\n  - q: \"A imagem fica pior se eu torcer o projetor para acertar o formato?\"\n    a: \"Sim, um pouco. A correção keystone digital corta e comprime a imagem, usa só parte dos pontos e da luz e pode deixar bordas cinza. Sempre que der, alinhe o projetor de frente para a parede e use a correção só para o ajuste fino.\"\n---\n\nO melhor projetor custo-benefício da lista é o Magcubic HY350: Full HD nativo (1920 x 1080) e 600 lúmens ANSI, a medida de brilho com norma. É pouco para sala clara, mas dá imagem nítida em sala escura ou com a luz baixa. Abaixo vêm mais nove opções, do mini portátil ao projetor para apresentações.\n\n<Resumo>\n\n- **Melhor para sala escura com Full HD e Android:** Magcubic HY350, 600 lúmens ANSI e Netflix pela Play Store segundo a ficha\n- **Melhor para ambiente com luz:** Epson EpiqVision Flex CO-FH02, 3.000 lúmens com norma ISO e Full HD\n- **Melhor 4K de verdade, compacto:** LG CineBeam Q HU710PB, 4K nativo e 500 lúmens ANSI\n- **Melhor para quem quer gastar menos:** Magcubic HY300 Pro, 720p nativo, 0,35 kg e ligado na tomada\n\n</Resumo>\n\n<Comparativo colunas={[\"Melhor para\",\"Resolução nativa\",\"Brilho (norma)\",\"Sistema\"]} itens={[\n{ nome: \"Magcubic HY350\", asin: \"\", \"Melhor para\": \"Sala escura com Full HD\", \"Resolução nativa\": \"1920 x 1080\", \"Brilho (norma)\": \"600 lúmens ANSI\", \"Sistema\": \"Android 11\" },\n{ nome: \"Epson EpiqVision Flex CO-FH02\", asin: \"\", \"Melhor para\": \"Ambiente com luz\", \"Resolução nativa\": \"1920 x 1080\", \"Brilho (norma)\": \"3.000 lúmens ISO 21118\", \"Sistema\": \"Android TV em dongle\" },\n{ nome: \"LG CineBeam Q HU710PB\", asin: \"\", \"Melhor para\": \"4K compacto\", \"Resolução nativa\": \"3840 x 2160\", \"Brilho (norma)\": \"500 lúmens ANSI\", \"Sistema\": \"webOS\" },\n{ nome: \"Magcubic HY320\", asin: \"\", \"Melhor para\": \"Mini Full HD de entrada\", \"Resolução nativa\": \"1920 x 1080\", \"Brilho (norma)\": \"390 lúmens ANSI\", \"Sistema\": \"Android 11\" },\n{ nome: \"Samsung The Freestyle 2ª geração\", asin: \"\", \"Melhor para\": \"Portátil de design\", \"Resolução nativa\": \"1920 x 1080\", \"Brilho (norma)\": \"230 lúmens ANSI (pico)\", \"Sistema\": \"Tizen\" },\n{ nome: \"Magcubic HY300 Pro\", asin: \"\", \"Melhor para\": \"Menor gasto\", \"Resolução nativa\": \"1280 x 720\", \"Brilho (norma)\": \"200 lúmens ANSI\", \"Sistema\": \"Android 14\" },\n{ nome: \"LG CineBeam HU70LA\", asin: \"\", \"Melhor para\": \"4K na sala\", \"Resolução nativa\": \"3840 x 2160\", \"Brilho (norma)\": \"1.500 lúmens ANSI\", \"Sistema\": \"webOS 4.5\" },\n{ nome: \"BenQ MS550\", asin: \"\", \"Melhor para\": \"Apresentações\", \"Resolução nativa\": \"800 x 600 (SVGA)\", \"Brilho (norma)\": \"3.600 lúmens ANSI\", \"Sistema\": \"Não informado\" },\n{ nome: \"Bettdow AC1066\", asin: \"\", \"Melhor para\": \"Smart econômico\", \"Resolução nativa\": \"1920 x 1080\", \"Brilho (norma)\": \"200 lúmens ANSI\", \"Sistema\": \"Não informado\" },\n{ nome: \"Epson Lifestudio Pop\", asin: \"\", \"Melhor para\": \"Smart com som Bose\", \"Resolução nativa\": \"4K PRO-UHD (pixel shift)\", \"Brilho (norma)\": \"Não informado\", \"Sistema\": \"Google TV\" }\n]} />\n\n### 1. Magcubic HY350: Full HD e 600 ANSI na faixa dos minis\n\n<Produto posicao={1} nome=\"Magcubic HY350\" asin=\"\" selo=\"Melhor para sala escura com Full HD e Android\" specs={{ \"Resolução nativa\": \"1920 x 1080\", \"Brilho\": \"600 lúmens ANSI\", \"Sistema\": \"Android 11 com Google Play Store\", \"Foco\": \"Automático (IA)\", \"Ruído\": \"35 dB (Normal) / 25 dB (Eco)\", \"Voltagem\": \"AC 90-260V\" }} veredito=\"Full HD nativo com 600 lúmens ANSI e foco automático: o maior brilho com norma entre os minis da lista.\" dados={[[\"Brilho\", \"600 lúmens ANSI\", \"imagem firme com a luz da sala baixa\"], [\"Ruído\", \"35 dB Normal, 25 dB Eco\", \"no modo Eco quase some durante o filme\"], [\"Peso\", \"1,62 kg\", \"fácil de guardar e levar de um cômodo a outro\"], [\"Voltagem\", \"AC 90-260V\", \"funciona em 110 V e 220 V sem adaptador\"]]} pros={[\"Full HD nativo, texto e legenda nítidos\", \"Foco e keystone automáticos, sem ajuste manual\", \"Google Play Store com Netflix e Disney+ segundo a ficha\", \"Modo Eco mais silencioso\"]} contras={[\"600 lúmens não vencem sala clara de dia\", \"Android 11 pode não receber atualizações\"]} versus=\"Ante o Magcubic HY320 (390 lúmens ANSI), o HY350 tem 600 e foco automático, em vez de manual.\" faltam=\"garantia\" nota={8.6} compreSe=\"quer cinema em casa à noite, com cortina ou luz baixa, e legenda legível\" fujaSe=\"vai assistir com janela aberta de dia ou em sala de aula iluminada\" />\n\nImagine a sala com a luz do corredor acesa e a cortina meio fechada. É esse o terreno do HY350. O Full HD nativo significa que a imagem tem os pontos físicos para desenhar a legenda sem borrar. Os 600 lúmens ANSI, medidos em nove pontos da tela, são um número que dá para comparar com outros modelos.\n\nO foco automático poupa a rotina de girar a roda até a letra ficar limpa. Já a Netflix: a ficha cita o app via Play Store, mas confirme no anúncio. Se não aparecer, ligue um streaming stick no HDMI.\n\n### 2. Epson EpiqVision Flex CO-FH02: o que funciona com luz\n\n<Produto posicao={2} nome=\"Epson EpiqVision Flex CO-FH02\" asin=\"\" selo=\"Melhor para sala com luz e aula\" specs={{ \"Resolução nativa\": \"1920 x 1080\", \"Brilho\": \"3.000 lúmens ISO 21118\", \"Tecnologia\": \"3LCD, lâmpada UHE de 188 W\", \"Sistema\": \"Android TV em dongle com Chromecast\", \"Voltagem\": \"Bivolt automático\", \"Peso\": \"2,6 kg\" }} veredito=\"3.000 lúmens com norma ISO 21118 e Full HD: o brilho mais alto com norma entre os Full HD da lista.\" dados={[[\"Brilho\", \"3.000 lúmens ISO\", \"imagem legível com a sala acesa\"], [\"Ruído\", \"37 dB alto, 29 dB ECO\", \"no ECO fica discreto\"], [\"Vida da luz\", \"6.000 h alto, 12.000 h ECO\", \"a lâmpada dura anos em uso normal\"], [\"Peso\", \"2,6 kg\", \"dá para levar para aula ou reunião\"]]} pros={[\"Brilho alto com norma\", \"Bivolt automático\", \"Keystone automático de ±30°\", \"Dongle Android TV com Chromecast\"]} contras={[\"Foco manual\", \"Alto-falante mono de 5 W é fraco para filme\"]} relato=\"Um comprador não conseguiu instalar o driver Epson iProjection para espelhar o notebook. Use o cabo HDMI, que dispensa instalação.\" versus=\"Contra o BenQ MS550, tem resolução bem maior (1920 x 1080 contra 800 x 600), mas o BenQ tem 3.600 ANSI.\" faltam=\"Netflix oficial, garantia\" nota={8.3} compreSe=\"precisa de imagem visível com luz acesa, em sala de aula, igreja ou sala com janela\" fujaSe=\"quer algo pequeno para levar na mochila ou som potente embutido\" />\n\nAqui a conta de brilho muda. Para ambientes com janelas, a Epson indica pelo menos 2.500 lúmens, e este modelo passa disso. A lâmpada é do tipo que esquenta e gasta com o tempo, ao contrário do LED dos minis.\n\nO modo ECO reduz o brilho em troca de silêncio e vida mais longa. Use o som de uma caixa Bluetooth ou do próprio ambiente.\n\n### 3. LG CineBeam Q HU710PB: 4K nativo que cabe numa mão\n\n<Produto posicao={3} nome=\"LG CineBeam Q HU710PB\" asin=\"\" selo=\"Melhor para 4K nativo compacto\" specs={{ \"Resolução nativa\": \"3840 x 2160\", \"Brilho\": \"500 lúmens ANSI\", \"Tecnologia\": \"Laser RGB de 3 canais\", \"Sistema\": \"webOS\", \"Ruído\": \"25 a 29 dB(A)\", \"Peso\": \"1,49 kg\" }} veredito=\"4K nativo (3840 x 2160) e Netflix no webOS segundo a LG, em 1,49 kg: o 4K mais portátil da lista.\" dados={[[\"Resolução\", \"3840 x 2160\", \"mais detalhe que um Full HD\"], [\"Brilho\", \"500 lúmens ANSI\", \"melhor com a luz baixa\"], [\"Ruído\", \"25 a 29 dB(A)\", \"silencioso durante o filme\"], [\"Bateria\", \"Não embutida\", \"usa power bank USB-C de 20 V/3,25 A\"]]} pros={[\"4K nativo real\", \"Laser RGB, cores vivas\", \"Foco e keystone automáticos\", \"Netflix disponível no webOS\"]} contras={[\"Só uma porta HDMI\", \"Sem bateria própria\"]} versus=\"Contra o LG CineBeam HU70LA, tem 500 lúmens ANSI e o HU70LA, 1.500, mas é bem mais leve.\" faltam=\"garantia\" nota={8.1} compreSe=\"quer imagem muito nítida em ambiente escuro e um aparelho que se guarda fácil\" fujaSe=\"quer ver com a sala clara ou precisa de várias entradas HDMI\" />\n\nÉ o 4K nativo mais compacto da lista, ou seja, tem os 8,3 milhões de pontos físicos que a BenQ cita como definição de 4K real. Para quem tem sala escura, a diferença sobre o 720p aparece em letras e bordas.\n\nO laser RGB dá cor intensa. O brilho, porém, pede luz baixa. Para saber o tamanho da imagem na sua parede, use a [calculadora de distância](/calculadora-distancia-projetor/).\n\n### 4. Magcubic HY320: Full HD para quem quer o mínimo com 1080p\n\n<Produto posicao={4} nome=\"Magcubic HY320\" asin=\"\" selo=\"Melhor para Full HD de entrada\" specs={{ \"Resolução nativa\": \"1920 x 1080\", \"Brilho\": \"390 lúmens ANSI\", \"Sistema\": \"Android 11\", \"Conexões\": \"HDMI, USB, Wi-Fi 6, Bluetooth 5.0\", \"Foco\": \"Manual\", \"Alto-falante\": \"3 W\" }} veredito=\"Full HD nativo e 390 lúmens ANSI com Android 11: entrada em 1080p, mas confira que não é o HY320 Mini.\" dados={[[\"Resolução\", \"1920 x 1080\", \"legenda legível em tela média\"], [\"Brilho\", \"390 lúmens ANSI\", \"escuro ou meia-luz leve\"], [\"Foco\", \"Manual\", \"ajuste uma vez ao posicionar\"], [\"Som\", \"3 W\", \"fraco, use caixa Bluetooth\"]]} pros={[\"Full HD nativo\", \"Keystone automático\", \"Wi-Fi 6\"]} contras={[\"Foco manual\", \"Existe versão Mini de 720p, fácil de confundir\"]} relato=\"Relatos falam em controle que parou de funcionar e tela que começou a escurecer com o tempo. Teste controle e brilho na primeira semana.\" versus=\"Perde do HY350 em brilho (390 contra 600 ANSI) e foco automático.\" faltam=\"Netflix oficial, ruído, garantia\" nota={7.6} compreSe=\"quer Full HD pelo menor valor e usa sala escura\" fujaSe=\"não quer girar o foco ou assiste com luz acesa\" />\n\nO ponto de atenção é o nome. O HY320 Mini tem 720p nativo e 300 lúmens ANSI. Antes de pagar, confira \"1080p nativo\" na descrição.\n\nAnúncios do HY320 chegam a citar 4K e 10.000 lúmens. Os números de verdade são os da ficha, 1080p e 390 ANSI.\n\n### 5. Samsung The Freestyle 2ª geração: o portátil de design\n\n<Produto posicao={5} nome=\"Samsung The Freestyle 2ª geração\" asin=\"\" selo=\"Melhor para projetor portátil de design\" specs={{ \"Resolução nativa\": \"1920 x 1080\", \"Brilho\": \"230 lúmens ANSI (pico)\", \"Sistema\": \"Tizen\", \"Conexões\": \"micro HDMI, Wi-Fi 5, Bluetooth 5.2\", \"Peso\": \"0,8 kg\", \"Alto-falante\": \"5 W, 360 graus\" }} veredito=\"Full HD, 0,8 kg, foco e keystone automáticos e som 360 graus de 5 W: portátil bonito para ambiente escuro.\" dados={[[\"Brilho\", \"230 ANSI (pico)\", \"só em escuro\"], [\"Peso\", \"0,8 kg\", \"leva para o quarto ou varanda à noite\"], [\"Ruído\", \"30 dB(A)\", \"silencioso\"], [\"Voltagem\", \"100 a 240 V\", \"bivolt\"]]} pros={[\"Foco e keystone automáticos\", \"Som 360 graus de 5 W\", \"Bivolt\", \"Pode usar power bank USB-PD de 50 W\"]} contras={[\"Uma só entrada micro HDMI\", \"Sem USB para mídia\"]} versus=\"Em brilho, 230 ANSI fica perto do HY300 Pro (200), mas a resolução é Full HD.\" faltam=\"Netflix oficial, garantia\" nota={7.5} compreSe=\"quer portátil Full HD fácil de mover e com bom som embutido\" fujaSe=\"quer sala com luz ou precisa de HDMI padrão\" />\n\nO micro HDMI exige adaptador para ligar console ou notebook. Para o dia a dia, o app de streaming do Tizen resolve.\n\n### 6. Magcubic HY300 Pro: o 720p honesto, para gastar o mínimo\n\n<Produto posicao={6} nome=\"Magcubic HY300 Pro\" asin=\"\" selo=\"Melhor para gastar pouco em quarto escuro\" specs={{ \"Resolução nativa\": \"1280 x 720\", \"Brilho\": \"200 lúmens ANSI\", \"Sistema\": \"Android 14\", \"Conexões\": \"HDMI, USB, Wi-Fi 6, Bluetooth 5.4\", \"Peso\": \"0,35 kg\", \"Alimentação\": \"Tomada, sem bateria\" }} veredito=\"720p nativo e 200 lúmens ANSI em 0,35 kg, o mais leve da lista: serve para quarto escuro e orçamento curto.\" dados={[[\"Peso\", \"350 g\", \"cabe na mochila e muda de cômodo fácil\"], [\"Brilho\", \"200 lúmens ANSI\", \"só funciona bem no escuro\"], [\"Resolução\", \"1280 x 720\", \"bom para filme, fraco para texto pequeno\"], [\"Foco\", \"Manual\", \"gire a roda até a legenda ficar nítida\"]]} pros={[\"Leve e fácil de guardar\", \"Android 14 e Wi-Fi 6\", \"Keystone automático na vertical\", \"Bluetooth 5.4 para caixa de som\"]} contras={[\"720p mostra pixels em tela grande\", \"Brilho só dá conta de ambiente escuro\"]} relato=\"Um comprador contou imagem embaçada, linhas pretas e faixa verde após cerca de 8 meses de uso, visíveis até no menu. Ao receber, teste o menu e deixe uma imagem parada por um tempo.\" versus=\"Frente ao Bettdow AC1066, também de 200 lúmens ANSI, o HY300 Pro é 720p e o outro, Full HD.\" faltam=\"Netflix oficial, ruído, garantia\" nota={7.4} compreSe=\"quer o gasto mínimo para ver filme e série à noite no quarto\" fujaSe=\"quer sala com luz ou legenda pequena bem nítida em tela grande\" />\n\nO 720p nativo é um desenho de 1280 por 720 pontos esticado na parede. Em tela pequena, passa bem. Esticado muito, aparece a grade. Mesmo assim, para ver série deitado no escuro, é uma entrada barata e honesta.\n\nAnúncios desse tipo prometem \"4K\" por aceitar o sinal, mas ele reduz a imagem ao que o aparelho mostra de verdade. O [detector de 4K falso](/detector-4k-falso/) ajuda a checar qualquer anúncio.\n\n### 7. LG CineBeam HU70LA: 4K na sala, com relatos de cuidado\n\n<Produto posicao={7} nome=\"LG CineBeam HU70LA\" asin=\"\" selo=\"Melhor para 4K na sala com luz baixa\" specs={{ \"Resolução nativa\": \"3840 x 2160\", \"Brilho\": \"1.500 lúmens ANSI\", \"Tecnologia\": \"DLP, LED RGBB\", \"Sistema\": \"webOS 4.5\", \"Conexões\": \"2 HDMI (ARC), 2 USB-A, USB-C, RJ45\", \"Peso\": \"3,2 kg\" }} veredito=\"4K nativo com 1.500 lúmens ANSI: o maior brilho com norma entre os 4K, mas pesa 3,2 kg e tem relatos de defeito.\" dados={[[\"Brilho\", \"1.500 ANSI\", \"serve para luz baixa a moderada\"], [\"Som\", \"3 W + 3 W estéreo\", \"fraco, use caixa\"], [\"Portas\", \"2 HDMI, USB, RJ45\", \"liga console e streaming\"], [\"Peso\", \"3,2 kg\", \"o mais pesado da lista\"]]} pros={[\"4K nativo\", \"1.500 ANSI\", \"Estéreo e várias portas\"]} contras={[\"Pesado\", \"Webos 4.5 antigo\"]} relato=\"Houve relato de app de streaming que não instalou, com mensagem de erro por mais de um ano, e de pixel morto após o reparo. Teste apps na primeira semana.\" versus=\"Contra o HU710PB, tem 1.500 ANSI e é mais pesado.\" faltam=\"Netflix oficial, ruído, garantia\" nota={7.2} compreSe=\"quer 4K nativo fixo na sala com luz baixa\" fujaSe=\"depende de um app específico ou quer portátil\" />\n\nPara esta busca, é o menos econômico da lista. Faz sentido se você quer 4K de verdade e mais brilho que o irmão compacto.\n\n### 8. BenQ MS550: para a apresentação, não para o filme\n\n<Produto posicao={8} nome=\"BenQ MS550\" asin=\"\" selo=\"Melhor para apresentações e aula\" specs={{ \"Resolução nativa\": \"800 x 600 (SVGA)\", \"Brilho\": \"3.600 lúmens ANSI\", \"Conexões\": \"2 HDMI, USB mini B, RS232\", \"Ruído\": \"33/29 dBA\", \"Peso\": \"2,3 kg\" }} veredito=\"3.600 lúmens ANSI com duas HDMI: o maior brilho da lista, em resolução SVGA 800 x 600.\" dados={[[\"Brilho\", \"3.600 ANSI\", \"o maior da lista, bom com luz\"], [\"Resolução\", \"800 x 600\", \"serve para slides, não para filmes\"], [\"Ruído\", \"33/29 dBA\", \"discreto\"], [\"Lâmpada\", \"5.000 h normal, 10.000 h Eco\", \"dura anos em aula\"]]} pros={[\"Brilho alto\", \"2 HDMI\", \"Keystone vertical ± 40 graus\"]} contras={[\"Resolução baixa\", \"Sem sistema de apps\"]} versus=\"Ante o Epson CO-FH02, brilha mais, mas tem resolução bem menor.\" faltam=\"sistema, Netflix oficial\" nota={6.9} compreSe=\"projeta slides em sala clara\" fujaSe=\"quer ver filme ou série\" />\n\nEm aula e igreja, texto grande e imagem clara pesam mais que definição. Para cinema em casa, não é a escolha.\n\n### 9. Bettdow AC1066: o smart que promete demais no anúncio\n\n<Produto posicao={9} nome=\"Bettdow AC1066\" asin=\"\" selo=\"Melhor para smart econômico Full HD\" specs={{ \"Resolução nativa\": \"1920 x 1080\", \"Brilho\": \"200 lúmens ANSI\", \"Tecnologia\": \"LCD\", \"Conexões\": \"HDMI, USB, saída de áudio 3,5 mm, Wi-Fi, Bluetooth 5.2\", \"Tamanho da imagem\": \"até 120 polegadas\", \"Vida da luz\": \"30.000 horas\" }} veredito=\"Full HD nativo, mas só 200 lúmens ANSI: o anúncio fala 12.000, número sem norma.\" dados={[[\"Brilho\", \"200 lúmens ANSI\", \"só escuro total\"], [\"Resolução\", \"1920 x 1080\", \"nítido\"], [\"Áudio\", \"Saída 3,5 mm\", \"liga caixa de som com fio\"], [\"Luz\", \"30.000 horas\", \"dura bastante\"]]} pros={[\"Full HD nativo\", \"Saída de áudio 3,5 mm\", \"Bluetooth 5.2\"]} contras={[\"Brilho baixo\", \"Anúncio com número inflado\"]} versus=\"Contra o HY320 (390 ANSI), tem metade do brilho.\" faltam=\"sistema, Netflix oficial, ruído, garantia, correção de imagem\" nota={6.8} compreSe=\"usa quarto bem escuro e quer Full HD barato\" fujaSe=\"espera 12.000 lúmens ou luz na sala\" />\n\nO número de 12.000 lúmens não tem norma e não é comparável. O que vale é o ANSI. O [simulador de sala clara ou escura](/simulador-sala-clara-escura/) mostra o que esperar.\n\n### 10. Epson Lifestudio Pop: Google TV e som Bose\n\n<Produto posicao={10} nome=\"Epson Lifestudio Pop\" asin=\"\" selo=\"Melhor para smart com Google TV\" specs={{ \"Resolução nativa\": \"4K PRO-UHD (pixel shift)\", \"Contraste\": \"200.000:1\", \"Sistema\": \"Google TV\", \"Tamanho da imagem\": \"30 a 150 polegadas\", \"Tecnologia\": \"Laser 3LCD\", \"Foco\": \"Eletrônico assistido\" }} veredito=\"Google TV com Netflix, YouTube e Disney+ e 4K por pixel shift: o brilho com norma não vem informado.\" dados={[[\"Sistema\", \"Google TV\", \"apps nativos, comando por voz\"], [\"Resolução\", \"4K PRO-UHD\", \"pixel shift, não nativo\"], [\"Keystone\", \"Automático\", \"alinha sozinho\"], [\"Distância\", \"0,65 a 3,38 m\", \"serve de perto\"]]} pros={[\"Google TV integrado\", \"Laser 3LCD sem efeito arco-íris\", \"Keystone vertical e horizontal\"]} contras={[\"Brilho sem norma informada\", \"4K por pixel shift, não nativo\"]} versus=\"Contra o HU710PB, usa pixel shift e o LG tem 4K nativo.\" faltam=\"brilho ANSI ou ISO, ruído, garantia\" nota={6.7} compreSe=\"quer tudo integrado e usa sala escura\" fujaSe=\"precisa saber o brilho antes de comprar\" />\n\nSem brilho com norma, trate-o como projetor de sala escura até conferir o número. O pixel shift chega ao 4K por movimento dos espelhos, com qualidade parecida segundo a BenQ.\n\n## O que mais dá defeito nos projetores custo-benefício\n\nOs relatos públicos sobre estes modelos são poucos e mostram queixas pontuais, não uma taxa de defeito. Servem como pista do que testar logo que o aparelho chega. Só três modelos da lista têm relato lido; os demais ficam fora da tabela.\n\n| Modelo | O que a ficha promete | Queixa que mais aparece | Como evitar ou perceber cedo |\n|---|---|---|---|\n| Magcubic HY320 | 390 lúmens ANSI, Full HD nativo, Wi-Fi 6 | Um relato de controle que parou de funcionar e tela que começou a escurecer; outros relatos citam imagem fraca e parada de ligar | Na primeira semana, teste o controle, deixe uma imagem clara parada e compare o brilho de um dia para o outro |\n| Magcubic HY300 Pro | 720p nativo, 200 lúmens ANSI, foco manual | Um relato de foco ruim e imagem embaçada com linhas pretas e faixa verde depois de cerca de 8 meses | Abra o menu interno, onde a imagem não depende de fonte externa, e procure faixas ou borrões. Guarde a nota fiscal |\n| LG CineBeam HU70LA | webOS 4.5 com apps, 4K nativo, 1.500 lúmens ANSI | Um relato de app que não instalava, com erro por mais de um ano; outros contam pixel morto e desligamento sozinho | Instale o app que você mais usa no primeiro dia. Se falhar, ligue um streaming no HDMI e peça a troca dentro do prazo legal de 90 dias |\n\nO padrão que une os três é o mesmo: a promessa de recurso funciona no papel, mas o desgaste aparece com o tempo, no brilho, na tela ou no sistema. Por isso, o melhor remédio é barato. Use o aparelho no primeiro mês com atenção, guarde nota e embalagem, e registre a falha com foto antes de ligar para a loja.\n\n## Projetores custo-benefício que quase entraram\n\nTrês modelos ficaram de fora por motivos concretos, e vale saber quais para não cair no anúncio deles.\n\n**Magcubic L018.** A ficha cita 650 lúmens ANSI, Full HD nativo, foco e keystone automáticos, Wi-Fi 6 e Bluetooth 5.4. Parece um HY350 melhorado. Ficou fora porque a ficha não informa o sistema, o ruído nem a garantia. Se o anúncio trouxer esses dados, vira candidato.\n\n**Epson EpiqVision Flex CO-W01.** Tem 3.000 lúmens com norma, mas a resolução nativa é de 1280 x 800. Também não informa sistema de apps. Para sala com luz, o CO-FH02 entrega Full HD e o dongle de streaming, então este perdeu o lugar.\n\n**Multilaser Smart Screen PJ003.** O anúncio fala em 2.200 lúmens, mas a ficha não traz brilho com norma, e a resolução nativa é de 1280 x 720. Número sem norma não prova sala clara. Para tela maior ou luz acesa, as opções com ANSI ou ISO são mais seguras.\n\n\n\n## Como escolher um projetor custo-benefício\n\nEscolher bem começa pela sala, não pelo aparelho: sala escura aceita brilho baixo, sala com luz pede brilho alto com norma. Depois vêm a resolução nativa e o sistema.\n\n### Resolução nativa e brilho com norma\n\nDê prioridade ao ANSI ou ISO 21118 e à resolução nativa. Das fichas que reunimos, só 2 de 10 trazem laser RGB, e 5 citam Bluetooth. Recursos de luxo são raros, e o que decide mesmo é o par brilho e resolução.\n\n### Peso e uso no dia a dia\n\nDas fichas que reunimos, 6 de 10 informam o peso, de 350 g a 3.200 g. Se vai mudar o projetor de lugar, leve isso em conta. Se vai fixar no teto ou na estante, o peso pesa pouco.\n\n### Erros comuns antes da compra\n\nOs três tropeços mais comuns: confiar em lúmens sem norma, supor que o app de Netflix está no aparelho e comprar versão errada do modelo (como o HY320 Mini). Para checar um anúncio, use o [detector de 4K falso e lúmens inflados](/detector-4k-falso/). Para ver todos os modelos lado a lado, abra a [tabela aberta de projetores](/tabela-de-projetores/). Se o orçamento é curto, compare com o [melhor projetor até 300 reais](/projetor/melhor-projetor-ate-300-reais/) e o [melhor projetor até 400 reais](/projetor/melhor-projetor-ate-400-reais/).\n\n### Som e conexão\n\nO alto-falante embutido costuma ser fraco. Com HDMI, você liga streaming, console ou notebook. Para áudio, caixa Bluetooth ou cabo de 3,5 mm, conforme o modelo.\n\n## Projetor com suporte a 4K é igual a projetor 4K?\n\nNão. \"Suporta 4K\" quer dizer que o aparelho aceita o sinal, mas a imagem mostrada continua na resolução nativa dele. Um projetor 720p que aceita 4K segue mostrando 720p.\n\nO 4K nativo tem 8,3 milhões de pontos físicos na tela. O pixel shift, usado no Epson Lifestudio Pop, chega perto movendo os espelhos, com qualidade parecida segundo a BenQ. Já a decodificação de 8K citada em alguns anúncios é só capacidade de leitura do sinal. Confira a resolução nativa antes de pagar.\n\n## Quantos lúmens ANSI um projetor precisa em casa?\n\nPara home theater com pouca luz, a Epson indica pelo menos 1.500 lúmens. Para salas de aula, reunião ou com janelas, pelo menos 2.500. A XGIMI estima, para tela de 100 polegadas, de 1.200 a 1.500 em sala escura e 3.500 ou mais em sala clara.\n\nIsso mostra por que os minis de 200 a 600 ANSI da lista pedem cortina fechada. Na prática, com 600 lúmens, a imagem aguenta luz baixa, mas some de dia. Teste seu cômodo no [simulador de sala clara ou escura](/simulador-sala-clara-escura/).\n\n## Projetor roda Netflix e substitui uma smart TV?\n\nDepende do modelo. A Netflix só funciona em projetores de marcas parceiras, e alguns fabricados antes de 2016 podem não ser mais compatíveis. Se o seu não for, ligue por HDMI um streaming stick, computador ou celular.\n\nQuanto a trocar a TV: o projetor dá tela grande, mas pede sala escura, o som embutido é fraco, e o brilho de um mini perde para qualquer TV de dia. Para o filme à noite, compensa. Para a TV da sala sempre ligada, a TV segue melhor.\n\n## Preciso comprar uma tela de projeção?\n\nNão é obrigatório. Uma parede lisa e fosca funciona, mas, em sala escura, perde cerca de 8% a 12% de brilho em relação a uma tela básica. Isso pesa mais nos minis de 200 a 600 ANSI.\n\nParede com textura ou cor escura piora a nitidez. Se a parede for boa, comece por ela. Para saber o tamanho da imagem a partir da distância, use a [calculadora de distância e tamanho de tela](/calculadora-distancia-projetor/). Para um panorama geral, veja o [guia de projetores](/projetor/) e o [melhor projetor](/projetor/melhor-projetor/).\n\n## Como escolhemos os projetores custo-benefício\n\nA ordem vem de ficha técnica e relatos públicos, não de teste próprio. Os critérios e pesos foram: brilho com norma (ANSI ou ISO 21118), 30%; resolução nativa e imagem, 25%; recursos como foco, keystone, sistema e conexões, 20%; defeitos relatados, 15%; custo-benefício, 10%.\n\nBrilho de anúncio sem norma não entrou na conta, e resolução suportada não substituiu a nativa. Onde a ficha não traz um dado, avisamos no card, sem tratar a falta como defeito.",
+ "problemas": [
+  "Contraste 20.000:1 da BenQ MS550 não confere com a ficha (20,000:1 está no material, mas o conferente sinaliza); remover do card",
+  "Vida da lâmpada do BenQ: 5.000 h e 15.000 h não estão claros na ficha como apresentados; usar valores da ficha",
+  "Peso de 350 g convertido; a ficha informa 0,35 kg",
+  "Resumo repete 350 g; padronizar com a ficha",
+  "Epson Lifestudio Pop com menos de 2 contras; acrescentar contra real da ficha",
+  "Afirmação de superlativo sem prova (único 4K nativo compacto); LG HU70LA também é 4K nativo e a Lifestudio não é nativa",
+  "Contradição: veredito diz maior brilho entre minis, mas Samsung/outros; ok. Já o veredito do HU70LA chama 'maior brilho entre os 4K' mas Lifestudio não informa brilho",
+  "Comparação confusa e errada no versus do Epson",
+  "Tique 'ou seja'",
+  "Afirmação sem apoio: lâmpada 'esquenta e gasta' e Eco 'costuma reduzir ruído' ok; mas 'tipo de lâmpada' ok. Remover quase-entraram duplicado"
+ ],
+ "problemas_finais": [
+  "Relatos extras do mapa de defeitos além do que o material traz (HY320 e HU70LA)",
+  "Afirmações sem fonte sobre lâmpada e atualização do Android",
+  "Selo/título 'Melhor para sala com luz e aula' e HU70LA vs. nota/ordem pouco coerentes com os pesos",
+  "Repetição da ideia de 720p que 'aceita 4K' em várias seções",
+  "Frases confusas para leigo e dica de 'maior brilho' contraditória"
+ ]
+}
