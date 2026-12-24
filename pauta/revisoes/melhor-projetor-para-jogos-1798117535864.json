@@ -1,0 +1,175 @@
+{
+ "slug": "melhor-projetor-para-jogos",
+ "keyword": "melhor projetor para jogos",
+ "status": "rascunho",
+ "nota": 38,
+ "nota_antes_do_corretor": 79,
+ "motivo": "Há afirmações sem apoio na ficha, contradições sobre sala clara, repetições e a ordem da lista não segue bem os pesos.",
+ "erros": [
+  "nota do revisor: 38 (Há afirmações sem apoio na ficha, contradições sobre sala clara, repetições e a ordem da lista não segue bem os pesos.)"
+ ],
+ "avisos": [
+  "duas frases seguidas começam igual: \"- melhor para jogar\"",
+  "temas dos concorrentes sem cobertura: 23 de 39: O Auto HDR do Xbox funciona em qualquer um desses projetores?; Projetor vs TV: o custo da tela gigante; Cuidado com os modelos de projetores ‘baratinhos ‘; Instalação e limitações do projetor; Qual TV Samsung combina com a sua rotina? Veja o que avaliar na hora de escolher o aparelho além das polegadas; Conheça o 'segredo' que ajuda o seu celular a durar muito mais"
+ ],
+ "palavras": 4247,
+ "faixa": {
+  "primeiro": 2995,
+  "min": 3594,
+  "max": 4493
+ },
+ "produtos": 6,
+ "fontes": 4,
+ "links": 8,
+ "trocas": 26,
+ "custo_usd": 0.2275,
+ "creditos_google": 18,
+ "creditos_tavily": 17,
+ "buscas_exa": 0,
+ "creditos_serper": 0,
+ "capa": true,
+ "gerado": "2026-12-24T13:05:35.864Z",
+ "plano": {
+  "leitor": "Quem joga no console (PS5, Xbox, Switch) e quer saber atraso (input lag) e se o 4K é real, com orçamento apertado e sem ser entendido de tecnologia.",
+  "angulo": "Para jogar, o que decide é o atraso entre apertar o botão e ver a ação, e se o 4K é de verdade. Separamos quem tem esse número e brilho medido por norma de quem só promete no anúncio.",
+  "ganhos": [
+   "Mapa de promessa x reclamação nos modelos com relatos",
+   "Conta das fichas: pesos e Bluetooth, com aviso do atraso do som por Bluetooth",
+   "Aviso de que keystone aumenta o atraso, que pesa em jogo"
+  ],
+  "secoes": [
+   "Melhores projetores para jogos em 2026: comparativo",
+   "Os melhores projetores para jogos em 2026",
+   "O que mais dá defeito nos projetores para jogos",
+   "Projetores para jogos que quase entraram (e os que não recomendamos)",
+   "Como escolher o melhor projetor para jogos",
+   "Como escolhemos os projetores para jogos"
+  ],
+  "capa": "gaming projector living room"
+ },
+ "descontos": [
+  {
+   "tipo": "inventado",
+   "trecho": "Luz de até 15.000 h no modo Dynamic",
+   "resolvido": true
+  },
+  {
+   "tipo": "inventado",
+   "trecho": "Lâmpada de 240 W com 10.000 horas no modo Eco; a ficha que reunimos não traz resolução, brilho nem atraso.",
+   "resolvido": true
+  },
+  {
+   "tipo": "sem_resposta",
+   "trecho": "O Xbox Series X roda 4K a 120 Hz nesses projetores?",
+   "resolvido": false
+  },
+  {
+   "tipo": "falta_tema",
+   "trecho": "Auto HDR, Dolby Vision, ALLM, Series S e Designed for Xbox sem seção",
+   "resolvido": false
+  },
+  {
+   "tipo": "falta_tema",
+   "trecho": "Qual projetor tem o alto-falante mais forte",
+   "resolvido": false
+  },
+  {
+   "tipo": "escrita",
+   "trecho": "quer 4K nativo ou jogar a mais de 60 Hz",
+   "resolvido": true
+  },
+  {
+   "tipo": "repetida",
+   "trecho": "Lúmens de anúncio sem norma não se comparam, e os de LED não convertem direto em ANSI.",
+   "resolvido": false
+  }
+ ],
+ "descontos_finais": [
+  {
+   "tipo": "inventado",
+   "trecho": "Teclado de ajuste vertical de keystone de ±40°"
+  },
+  {
+   "tipo": "contradicao",
+   "trecho": "O Optoma HD146X é o projetor para quem pensa em futebol e jogos de manhã, com a janela entreaberta."
+  },
+  {
+   "tipo": "contradicao",
+   "trecho": "Os dois funcionam melhor com pouca luz no ambiente."
+  },
+  {
+   "tipo": "fato_geral",
+   "trecho": "Um atraso dessa ordem equivale a mais ou menos um quadro de espera, que a maioria dos jogadores casuais nem percebe."
+  },
+  {
+   "tipo": "fato_geral",
+   "trecho": "O keystone automático aumenta o atraso, segundo a BenQ"
+  },
+  {
+   "tipo": "repetida",
+   "trecho": "O mesmo vale para 4K: se aceita 4K mas tem lente 720p, a imagem na parede é 720p."
+  },
+  {
+   "tipo": "repetida",
+   "trecho": "Se o 4K for só \"suportado\", a imagem real será a nativa."
+  },
+  {
+   "tipo": "repetida",
+   "trecho": "Se o orçamento é curto, vale juntar mais um pouco e olhar os [projetores até 400 reais](/projetor/melhor-projetor-ate-400-reais/) antes de fechar."
+  },
+  {
+   "tipo": "escrita",
+   "trecho": "O LG CineBeam HU70LA brilha em filmes, com 4K nativo e LED duradouro."
+  },
+  {
+   "tipo": "escrita",
+   "trecho": "Dois modelos ficaram de fora por motivos concretos, e um deles não recomendamos para este uso."
+  },
+  {
+   "tipo": "falta_tema",
+   "trecho": "Falta tratar de forma própria como escolher a melhor tela para projetor, além da menção à parede lisa."
+  },
+  {
+   "tipo": "inventado",
+   "trecho": "Pela conta, só o Optoma HD146X chega perto do segundo nível."
+  }
+ ],
+ "acusacoes_derrubadas": [
+  "Tem 3.600 lúmens ANSI, a maior medida norma da lista, e isso ajuda a manter cor com luz no ambiente."
+ ],
+ "nota_crua": 49,
+ "nota_prometida": 79,
+ "pendencias_do_corretor": [
+  "Revisor apontou: a dúvida principal da busca (a da palavra-chave) ficou sem resposta no artigo inteiro; pergunta secundária sem resposta é falta_tema: O Xbox Series X roda 4K a 120 Hz nesses projetores?",
+  "Revisor apontou: tema importante que o 1º colocado cobre e aqui falta ou ficou raso: Auto HDR, Dolby Vision, ALLM, Series S e Designed for Xbox sem seção",
+  "Revisor apontou: tema importante que o 1º colocado cobre e aqui falta ou ficou raso: Qual projetor tem o alto-falante mais forte",
+  "Revisor apontou: ideia repetida (conte cada repetição): Lúmens de anúncio sem norma não se comparam, e os de LED não convertem direto em ANSI.",
+  "Revisor apontou: Respostas às dúvidas do Xbox: 4K/120Hz, Auto HDR, Dolby Vision, ALLM, Series S x Series X e certificação Designed for Xbox (dizer que as fichas não informam e como conferir)",
+  "Revisor apontou: Qual alto-falante é o mais forte (comparar 5 W, 3 W+3 W, etc.) e vida útil das lâmpadas em seção própria",
+  "Revisor apontou: Como escolher mini projetor custo-benefício, projetor portátil e tela para projetor; vantagens e desvantagens dos projetores",
+  "Revisor apontou: 15.000 h no modo Dynamic não está no material como dado confiável do artigo; remover do pró",
+  "Revisor apontou: Fuja se cita 60 Hz sem apoio na ficha do HD146X",
+  "Revisor apontou: 10.000 horas do UHD38x sem prova na ficha usada pelo conferente"
+ ],
+ "trocas_do_corretor": 16,
+ "texto_antes_do_corretor": "---\ntitle: \"Melhor projetor para jogos 2026: 6 opções comparadas\"\ndescription: \"Melhor projetor para jogos em 2026: veja o atraso de imagem, a resolução real e o brilho medido de 6 modelos, e escolha sem cair em promessa de anúncio.\"\nfaq:\n  - q: \"Qual o melhor projetor para jogos em 2026?\"\n    a: \"Entre os seis desta lista, o BenQ TK700 é a escolha mais completa: 4K nativo, 3.200 ANSI lúmens e atraso de 4,2 ms em 1080p a 240 Hz. Para gastar menos, o Optoma HD146X tem 1080p nativo, 3.600 lúmens ANSI e 16 ms de atraso. Os dois funcionam melhor com pouca luz no ambiente.\"\n  - q: \"O Xbox Series X roda 4K a 120 Hz nesses projetores?\"\n    a: \"Nas fichas desta lista, nenhum modelo informa 4K a 120 Hz. O BenQ TK700 traz 16,7 ms em 4K a 60 Hz e modos de 120 e 240 Hz só em 1080p. Se esse recurso é importante para você, confira a taxa exata no anúncio antes de comprar.\"\n  - q: \"Preciso de um projetor com Netflix para jogar?\"\n    a: \"Não. Para jogar, o console ligado no HDMI faz todo o trabalho. A Netflix só funciona em projetores de marcas parceiras; se o app não rodar, ligue no HDMI um celular, computador ou streaming stick compatível e assista por ele.\"\n  - q: \"Dá para jogar de dia com a janela aberta?\"\n    a: \"Depende do brilho medido por norma e da luz do cômodo. Das fichas desta lista, o Optoma HD146X tem o maior valor, 3.600 lúmens ANSI, e o BenQ TK700 tem 3.200. Os modelos Magcubic, com 200 e 300 lúmens ANSI, ficam restritos ao quarto escuro.\"\n  - q: \"Projetor de 4K barato tem 4K de verdade?\"\n    a: \"Só se a ficha disser resolução nativa de 3.840 x 2.160, que equivale a 8,3 milhões de pontos físicos. Quando o anúncio diz apenas que o aparelho aceita ou suporta 4K, ele recebe o sinal e reduz para a resolução da lente, como os 720p do Magcubic HY300.\"\n---\n\nO **BenQ TK700** é o melhor projetor para jogos desta lista: tem 4K nativo, 3.200 lúmens ANSI e atraso de 4,2 ms em 1080p a 240 Hz. Isso significa resposta rápida entre o botão e a tela. Ele pede sala com pouca luz. Para gastar menos, o Optoma HD146X é Full HD e tem 16 ms de atraso.\n\n<Resumo>\n\n- **Melhor para jogar em 4K com resposta rápida:** BenQ TK700, 4K nativo e atraso de 4,2 ms em 1080p a 240 Hz\n- **Melhor para jogar em Full HD gastando menos:** Optoma HD146X, 1080p nativo, 3.600 lúmens ANSI e 16 ms de atraso\n- **Melhor para ver filme e usar apps sem console:** LG CineBeam HU70LA, 4K nativo com webOS\n- **Melhor para começar sem gastar muito:** Magcubic HY320 Mini, com 720p nativo, Android 11 e keystone automático\n\n</Resumo>\n\n<Comparativo colunas={[\"Melhor para\",\"Resolução nativa\",\"Brilho (norma)\",\"Sistema\"]} itens={[\n{ nome: \"BenQ TK700\", asin: \"\", \"Melhor para\": \"Jogar em 4K com resposta rápida\", \"Resolução nativa\": \"3840 x 2160 (4K UHD)\", \"Brilho (norma)\": \"3.200 ANSI lúmens\", \"Sistema\": \"Não informado\" },\n{ nome: \"Optoma HD146X\", asin: \"\", \"Melhor para\": \"Jogar em Full HD gastando menos\", \"Resolução nativa\": \"1920 x 1080 (Full HD)\", \"Brilho (norma)\": \"3.600 lúmens ANSI\", \"Sistema\": \"Não informado\" },\n{ nome: \"LG CineBeam HU70LA\", asin: \"\", \"Melhor para\": \"Filmes e apps com 4K\", \"Resolução nativa\": \"3840 x 2160 (4K UHD)\", \"Brilho (norma)\": \"1.500 ANSI lúmens\", \"Sistema\": \"webOS 4.5\" },\n{ nome: \"Optoma UHD38x\", asin: \"\", \"Melhor para\": \"Quem quer lâmpada de longa duração\", \"Resolução nativa\": \"Não informado\", \"Brilho (norma)\": \"Não informado\", \"Sistema\": \"Não informado\" },\n{ nome: \"Magcubic HY320 Mini\", asin: \"\", \"Melhor para\": \"Começar com o mínimo\", \"Resolução nativa\": \"1280 x 720 (720p)\", \"Brilho (norma)\": \"300 lúmens ANSI\", \"Sistema\": \"Android 11\" },\n{ nome: \"Magcubic HY300\", asin: \"\", \"Melhor para\": \"Quarto escuro e tela pequena\", \"Resolução nativa\": \"1280 x 720 (720p)\", \"Brilho (norma)\": \"200 lúmens ANSI\", \"Sistema\": \"Android 11\" }\n]} />\n\n## Os melhores projetores para jogos em 2026\n\nPara jogar, três números mandam: o atraso de imagem (o tempo entre apertar o controle e ver o personagem mexer), a resolução nativa (os pontos reais da lente, não os que o aparelho apenas aceita) e o brilho medido por norma. Seguem os seis modelos, do mais completo ao mais simples. Para conferir anúncios suspeitos, use o [detector de 4K falso e lúmens inflados](/detector-4k-falso/).\n\n### 1. BenQ TK700: o atraso mais baixo da lista\n\n<Produto posicao={1} nome=\"BenQ TK700\" asin=\"\" selo=\"Melhor para jogar em 4K com resposta rápida\" specs={{ \"Resolução nativa\": \"3840 x 2160 (4K UHD)\", \"Brilho (norma)\": \"3.200 ANSI lúmens\", \"Tecnologia\": \"DLP, lâmpada\", \"Conexões\": \"2 HDMI 2.0b, USB-A, RS232, saída de áudio, eARC\", \"Alto-falante\": \"5 W\", \"Voltagem\": \"Bivolt automático (100 a 240 V)\" }} veredito=\"4K nativo e 4,2 ms de atraso em 1080p a 240 Hz: a combinação mais rápida desta lista para jogar.\" dados={[[\"Atraso (input lag)\", \"16,7 ms em 4K 60 Hz; 4,2 ms em 1080p 240 Hz\", \"Em 4K o atraso é bom; em 1080p fica ainda mais rápido\"], [\"Brilho\", \"3.200 ANSI lúmens\", \"Com norma, dá para comparar; funciona melhor com pouca luz\"], [\"Ruído\", \"34 dB típico, 28 dB no ECO\", \"No modo ECO a ventoinha quase some no jogo\"], [\"Vida útil da luz\", \"Até 4.000 h normal, 10.000 h ECO\", \"Dá anos de jogo; a lâmpada se troca depois\"]]} pros={[\"4K nativo, com 8,3 milhões de pontos reais, sem depender de anúncio\",\"Taxa de atualização de 23 a 120 Hz, com modos a 120 e 240 Hz em 1080p\",\"Dois HDMI 2.0b e saída eARC, boas para console e barra de som\",\"Bivolt automático, sem adaptador\"]} contras={[\"Não traz sistema com apps na ficha: precisa de console ou streaming no HDMI\",\"Peso de 3,1 kg e lâmpada que precisa de troca no futuro\"]} versus=\"Contra o Optoma HD146X, que tem 3.600 lúmens ANSI e 16 ms em Full HD, o TK700 ganha em 4K nativo e em 4,2 ms a 240 Hz.\" faltam=\"Sistema (apps), Netflix oficial e garantia\" nota={9.0} compreSe=\"joga no console em sala escura ou com cortina e quer 4K de verdade com resposta rápida\" fujaSe=\"quer ver apps direto no aparelho, sem ligar console, TV box ou streaming stick\" />\n\nO TK700 faz sentido quando o console é o centro da sala. Você liga o PS5, Xbox ou Switch no HDMI e joga. O atraso de 16,7 ms em 4K 60 Hz é o mesmo do 1080p 60 Hz; só cai para 4,2 ms quando a imagem e o jogo trabalham em 1080p a 240 Hz.\n\nAtenção ao keystone, a correção que \"desentorta\" a imagem quando o aparelho fica inclinado. A BenQ avisa que usá-la aumenta o atraso. Deixe o projetor de frente para a parede e desligue o recurso. A [calculadora de distância e tamanho de tela](/calculadora-distancia-projetor/) ajuda a achar o ponto certo.\n\n### 2. Optoma HD146X: Full HD brilhante e barato de manter\n\n<Produto posicao={2} nome=\"Optoma HD146X\" asin=\"\" selo=\"Melhor para jogar em Full HD gastando menos\" specs={{ \"Resolução nativa\": \"1920 x 1080 (Full HD)\", \"Brilho (norma)\": \"3.600 lúmens ANSI\", \"Tecnologia\": \"DLP, lâmpada de 240 W\", \"Conexões\": \"HDMI 1.4a, USB-A (energia), saída de áudio\", \"Alto-falante\": \"1 de 5 W\", \"Voltagem\": \"Bivolt automático (100 a 240 V)\" }} veredito=\"1080p nativo, 3.600 lúmens ANSI e 16 ms de atraso: a opção de jogo mais em conta da lista com brilho medido.\" dados={[[\"Atraso (input lag)\", \"16 ms\", \"Resposta boa para jogos de ação e esporte\"], [\"Brilho\", \"3.600 lúmens ANSI\", \"Boa folga para sala com luz moderada\"], [\"Ruído\", \"26 a 28 dB\", \"Ventoinha discreta durante a partida\"], [\"Peso\", \"2,8 kg\", \"O mais leve da lista com peso informado\"]]} pros={[\"Brilho medido por norma, maior que o do TK700\",\"Teclado de ajuste vertical de keystone de ±40°\",\"Voltagem bivolt automática\",\"Lâmpada de 240 W com modos de brilho Bright, Eco e Dynamic\"]} contras={[\"Só HDMI 1.4a e resolução Full HD; o TK700 informa 4K a 60 Hz\",\"Relatos citam dificuldade ao usar o aparelho de cabeça para baixo, em montagem no teto\"]} relato=\"Um comprador conta que passou horas tentando fazer o projetor funcionar de cabeça para baixo, em mesa. Se for instalar no teto, teste a inversão de imagem logo na primeira semana.\" versus=\"Contra o BenQ TK700, o HD146X tem 1080p nativo e 16 ms de atraso, enquanto o TK700 tem 4K nativo e 4,2 ms em 1080p a 240 Hz.\" faltam=\"Sistema (apps), Netflix oficial e garantia\" nota={8.4} compreSe=\"quer jogar em Full HD com sala parcialmente clara e orçamento mais curto\" fujaSe=\"quer 4K nativo ou uma ficha que informe taxas de atualização acima do Full HD comum\" />\n\nO HD146X é o projetor para quem pensa em futebol e jogos de manhã, com a janela entreaberta. Tem 3.600 lúmens ANSI, a maior medida norma da lista, e isso ajuda a manter cor com luz no ambiente. Confira no [simulador de sala clara ou escura](/simulador-sala-clara-escura/) como ele se comporta no seu cômodo.\n\nSeu ponto fraco é o HDMI 1.4a. Para Full HD a 60 Hz basta, mas quem quer mais taxa de atualização deve olhar o TK700. A saída de áudio permite ligar caixa de som por cabo, que evita o atraso do Bluetooth.\n\n### 3. LG CineBeam HU70LA: 4K bonito, mas mais para filme\n\n<Produto posicao={3} nome=\"LG CineBeam HU70LA\" asin=\"\" selo=\"Melhor para filmes e apps em 4K\" specs={{ \"Resolução nativa\": \"3840 x 2160 (4K UHD)\", \"Brilho (norma)\": \"1.500 ANSI lúmens\", \"Tecnologia\": \"DLP, LED de 4 canais (RGBB)\", \"Sistema\": \"webOS 4.5\", \"Vida útil da luz\": \"30.000 horas\", \"Peso\": \"3,2 kg\" }} veredito=\"4K nativo e webOS com apps; o brilho de 1.500 ANSI lúmens pede sala escura e o atraso não vem informado.\" dados={[[\"Sistema\", \"webOS 4.5\", \"Abre apps de streaming sem aparelho extra, se compatíveis\"], [\"Brilho\", \"1.500 ANSI lúmens\", \"Funciona melhor com cortina fechada\"], [\"Vida útil da luz\", \"30.000 horas\", \"LED que dura muito mais que lâmpada\"], [\"Foco\", \"Motorizado, ajuste manual\", \"Foco ajustado no controle, sem girar anel\"]]} pros={[\"4K nativo com webOS integrado\",\"LED de 30.000 horas, sem troca de lâmpada\",\"Alto-falantes estéreo de 3 W + 3 W, USB-C e saída óptica\",\"Contraste de 150.000:1\"]} contras={[\"A ficha não traz atraso de imagem, número central para jogar\",\"Brilho de 1.500 ANSI lúmens é o menor dos 4K da lista\"]} relato=\"Relatos falam de pixel morto (um ponto branco na tela) com menos de um mês, de aparelho que desliga sozinho e de aplicativo que não instala, como o Disney+, com mensagem de erro. Teste os apps e olhe a tela por pontos fixos na primeira semana.\" versus=\"Contra o BenQ TK700, o HU70LA tem webOS 4.5 e 1.500 ANSI lúmens, enquanto o TK700 tem 3.200 ANSI lúmens e atraso informado.\" faltam=\"Netflix oficial, ruído e garantia\" nota={7.2} compreSe=\"quer um projetor de 4K para filme e série em sala escura, com apps no próprio aparelho\" fujaSe=\"quer jogar e precisa conhecer o atraso, ou tem sala com luz\" />\n\nO HU70LA brilha em filmes, com 4K nativo e LED duradouro. Para jogo, falta o número que decide: sem atraso informado, conecte o console e teste os modos de imagem. Se tiver tela muito clara, ele sofre. Use o webOS para streaming e deixe o console no HDMI.\n\n### 4. Optoma UHD38x: lâmpada que dura, mas ficha curta\n\n<Produto posicao={4} nome=\"Optoma UHD38x\" asin=\"\" selo=\"Melhor para quem quer lâmpada de longa duração\" specs={{ \"Tecnologia\": \"DLP, lâmpada de 240 W\", \"Formato da imagem\": \"16:9\", \"Vida útil no modo Eco\": \"10.000 horas\", \"Conexões\": \"HDMI e USB\", \"3D\": \"Sim\", \"Lâmpadas\": \"1\" }} veredito=\"Lâmpada de 240 W; a ficha que reunimos não traz resolução, brilho nem atraso.\" dados={[[\"Lâmpada\", \"240 W\", \"Peça que se troca com o uso\"], [\"Lâmpada\", \"240 W, uma unidade\", \"Peça de reposição comum nesta linha\"], [\"Conexões\", \"HDMI e USB\", \"Console no HDMI sem complicação\"], [\"Formato\", \"16:9\", \"Bate com a tela dos jogos\"]]} pros={[\"Lâmpada única de 240 W\",\"Aceita 3D, segundo a ficha\"]} contras={[\"A ficha não traz resolução, brilho, atraso nem sistema: confira todos no anúncio antes de comprar\",\"Sem brilho com norma, não dá para dizer se serve fora do escuro\"]} faltam=\"Brilho com norma ANSI ou ISO, sistema (apps), Netflix oficial, ruído, garantia, correção de imagem\" nota={6.0} compreSe=\"já conhece a linha Optoma e só quer confirmar os dados no anúncio antes de decidir\" fujaSe=\"quer escolher só pelos números da ficha, que aqui estão incompletos\" />\n\nComo o brilho não vem medido na ficha, trate-o como projetor para sala escura até prova em contrário. Antes de comprar, procure no anúncio o atraso e a resolução nativa. Se o 4K for só \"suportado\", a imagem real será a nativa.\n\n### 5. Magcubic HY320 Mini: o mais simples para começar\n\n<Produto posicao={5} nome=\"Magcubic HY320 Mini\" asin=\"\" selo=\"Melhor para começar jogando com o mínimo\" specs={{ \"Resolução nativa\": \"1280 x 720 (720p)\", \"Brilho (norma)\": \"300 lúmens ANSI\", \"Tecnologia\": \"LCD com LED\", \"Sistema\": \"Android 11\", \"Conexões\": \"HDMI, USB, Wi-Fi 6 e Bluetooth 5.0\", \"Correção de keystone\": \"Automática\" }} veredito=\"720p nativo e 300 lúmens ANSI: serve para jogo casual em quarto escuro, sem expectativa de 4K.\" dados={[[\"Resolução nativa\", \"1280 x 720 (720p)\", \"Imagem menos nítida que Full HD em tela grande\"], [\"Brilho\", \"300 lúmens ANSI\", \"Só funciona bem com o quarto escuro\"], [\"Distância\", \"1 a 4 m\", \"Cabe em quarto, sem precisar de sala grande\"], [\"Alto-falante\", \"3 W\", \"Som fraco: use caixa ou fone\"]]} pros={[\"Android 11 com Wi-Fi 6 e Bluetooth 5.0\",\"Foco manual e keystone automático\",\"Entrada HDMI para console\"]} contras={[\"Atraso de imagem não vem informado\",\"O keystone automático aumenta o atraso, segundo a BenQ\"]} versus=\"Contra o Magcubic HY300, o HY320 tem 300 lúmens ANSI e HY300 tem 200, ambos 720p.\" faltam=\"Netflix oficial, ruído e garantia\" nota={5.5} compreSe=\"quer um projetor de entrada, para jogo leve em quarto bem escuro\" fujaSe=\"quer sala com luz, imagem nítida em tela grande ou jogo de ação rápida\" />\n\nO HY320 é uma porta de entrada. Para jogar, ligue o console no HDMI e desligue o keystone automático. Netflix e outros apps exigem cuidado: a Netflix só funciona em projetores de marcas parceiras, e se o app não rodar, ligue um streaming stick no HDMI.\n\nSe o Bluetooth for usado com caixa de som, espere atraso do áudio. Para jogo, cabo é mais seguro.\n\n### 6. Magcubic HY300: o que o anúncio promete e o que entrega\n\n<Produto posicao={6} nome=\"Magcubic HY300\" asin=\"\" selo=\"Melhor para quarto escuro e tela pequena\" specs={{ \"Resolução nativa\": \"1280 x 720 (720p)\", \"Brilho (norma)\": \"200 lúmens ANSI\", \"Tecnologia\": \"LED\", \"Sistema\": \"Android 11\", \"Conexões\": \"HDMI, USB, Bluetooth e Wi-Fi 6\", \"Vida útil da luz\": \"50.000 horas\" }} veredito=\"720p nativo e 200 lúmens ANSI medidos: o anúncio de 8.000 lúmens não vale como brilho.\" dados={[[\"Resolução nativa\", \"1280 x 720 (720p)\", \"Aceita 4K, mas mostra 720p\"], [\"Brilho\", \"200 lúmens ANSI\", \"Só para quarto escuro e tela pequena\"], [\"Vida útil da luz\", \"50.000 horas\", \"O LED não deve ser o problema\"], [\"Sistema\", \"Android 11\", \"Apps no aparelho, sem garantia de Netflix\"]]} pros={[\"LED com 50.000 horas\",\"Android 11 com Wi-Fi 6 e Bluetooth\",\"Aceita console por HDMI\"]} contras={[\"O anúncio fala em 8.000 lúmens, mas a medida com norma é 200 ANSI\",\"Atraso de imagem não vem informado\"]} relato=\"Relatos falam de imagem torta com correção automática que não funciona, aparelho que só liga a ventoinha, imagem embaçada após cerca de um mês e erro de HDMI sem sinal. Teste todas as entradas na primeira semana e guarde a nota.\" versus=\"Contra o Magcubic HY320 Mini, o HY300 tem 200 lúmens ANSI e o HY320 tem 300.\" faltam=\"Netflix oficial, ruído, garantia e correção de imagem\" nota={4.8} compreSe=\"quer só testar projetor em quarto escuro e aceita 720p\" fujaSe=\"acredita nos 8.000 lúmens do anúncio ou quer jogar com sala clara\" />\n\nO HY300 mostra bem a pegadinha comum: o anúncio diz 8.000 lúmens, mas a medida com norma é 200 ANSI. Lúmens de anúncio sem norma não se comparam, e os de LED não convertem direto em ANSI. O mesmo vale para 4K: se aceita 4K mas tem lente 720p, a imagem na parede é 720p.\n\nPara quem tem pouco a gastar, olhe o [guia de projetores até 300 reais](/projetor/melhor-projetor-ate-300-reais/) antes. Para o conjunto geral, veja o [guia do melhor projetor](/projetor/melhor-projetor/).\n\n## Melhores projetores para jogos em 2026: comparativo rápido\n\nO BenQ TK700 lidera pelo atraso e pelo 4K nativo, e o Optoma HD146X vence em brilho medido. Já os dois Magcubic ficam no quarto escuro. Nas fichas que reunimos, só 3 dos 6 aparelhos informam o peso, e o mais leve entre eles é o Optoma HD146X, com 2,8 kg; o mais pesado é o LG CineBeam HU70LA, com 3,2 kg. Apenas 3 citam Bluetooth.\n\n### Atraso de imagem: quem informa e quem deixa em branco\n\nAtraso é o tempo entre apertar o botão e ver a ação, e quanto menor, melhor. O BenQ TK700 informa 16,7 ms em 4K a 60 Hz e 4,2 ms em 1080p a 240 Hz. O Optoma HD146X informa 16 ms. Os outros quatro não trazem esse número. Sem ele, a escolha vira aposta.\n\nUma conta simples ajuda: a 60 quadros por segundo, cada quadro dura cerca de 16,7 ms. Um atraso dessa ordem equivale a mais ou menos um quadro de espera, que a maioria dos jogadores casuais nem percebe. O problema aparece quando o aparelho passa de vários quadros.\n\n### Som por Bluetooth: o atraso que atrapalha o jogo\n\nSe você ligar uma caixa de som por Bluetooth, o áudio chega atrasado. O manual de um projetor Epson avisa que isso acontece com qualquer dispositivo Bluetooth. Em filme, dá para compensar; em jogo, o tiro ou o chute soa depois de acontecer. A saída é cabo. O Optoma HD146X e o BenQ TK700 têm saída de áudio, e o TK700 ainda traz eARC para barra de som. O alto-falante embutido de 5 W aparece nos dois; o HY320 tem 3 W e o HU70LA, 3 W + 3 W em estéreo.\n\n### Lâmpada ou LED: quanto tempo dura a luz\n\nA lâmpada do BenQ TK700 dura até 4.000 horas no modo normal e 10.000 no ECO. No Optoma HD146X, até 4.000 no modo Bright, 10.000 no Eco e 15.000 no Dynamic. O Optoma UHD38x informa lâmpada de 240 W, sem horas de duração na ficha. LED dura mais: 30.000 horas no LG HU70LA e 50.000 no Magcubic HY300. Três horas de jogo por dia somam cerca de mil por ano, então 4.000 horas dão alguns anos.\n\n## O que mais dá defeito nos projetores para jogos\n\nSó dois modelos desta lista têm relatos públicos suficientes para um mapa de defeitos: o LG CineBeam HU70LA e o Magcubic HY300. São queixas de compradores, não taxa de defeito. Servem como indício do que conferir na primeira semana, quando ainda dá para trocar.\n\n| Modelo | O que a ficha promete | Queixa que mais aparece | Como evitar ou perceber cedo |\n|---|---|---|---|\n| LG CineBeam HU70LA | webOS 4.5 com apps; LED de 30.000 horas | Aplicativo que não instala, como o Disney+, com mensagem de erro (um relato de) | Abra os apps que você usa assim que ligar. Se faltar algum, ligue um streaming stick no HDMI |\n| Magcubic HY300 | Android 11; 50.000 horas de luz | Ventoinha barulhenta, aparelho que não liga, foco ruim e erro de app (um relato de cada) | Teste ligar, focar e abrir um app no primeiro dia. Guarde a nota fiscal |\n| Magcubic HY300 | Brilho de 200 lúmens ANSI | Imagem embaçada cerca de um mês depois da compra (um relato de) | Se a imagem perder nitidez sem motivo, acione a garantia legal de 90 dias do Código de Defesa do Consumidor |\n\nO padrão que une os dois é o aplicativo e o conjunto de recursos \"tudo em um\". Quanto mais o projetor promete rodar sozinho, mais pontos de falha existem. Quem joga em console usa só o HDMI, e isso protege você: o app do aparelho fica em segundo plano. Em um relato do HU70LA, o problema virou um pixel morto, um ponto branco que ficou na tela. Olhe uma imagem toda preta logo na chegada para achar pontos fixos.\n\n## Projetores para jogos que quase entraram (e os que não recomendamos)\n\nDois modelos ficaram de fora por motivos concretos, e um deles não recomendamos para este uso.\n\n**Epson EpiqVision Ultra LS800.** A ficha é boa: Full HD, 4.000 lúmens em branco (ISO 21118), Android TV com Chromecast e uma entrada HDMI de resposta rápida para jogos. Ficou de fora porque é de ultra curta distância, pensado para ficar rente à parede, e pesa 12,3 kg. É outro tipo de compra, mais próxima de uma TV de parede do que de um projetor para quem quer gastar pouco.\n\n**Magcubic HY300 Pro.** Tem Android 14, Bluetooth 5.4 e 200 lúmens ANSI, mas é 720p nativo, igual ao HY300. Um relato fala de imagem embaçada e faixa verde após cerca de 8 meses. Para jogar, o HY320 Mini informa 300 lúmens ANSI na ficha, mais que os 200 do HY300 Pro.\n\n**Não recomendamos para jogos: Magcubic HY300.** Ele está na lista como alerta. Com 200 lúmens ANSI e 720p, serve só para quarto escuro e tela pequena. Os relatos citam imagem torta com correção automática que falha, ventoinha ruidosa e HDMI sem sinal. Se o console é o objetivo, comece pelo Optoma HD146X.\n\n## Como escolher o melhor projetor para jogos\n\nEscolher bem é cruzar três perguntas: a sala tem luz, o console joga em qual resolução e quanto atraso você aceita. As respostas apontam quase sozinhas para um dos seis modelos.\n\n### Como escolher pela resolução nativa: o 4K de verdade\n\nResolução nativa são os pontos físicos da lente. Um projetor 4K nativo tem 8,3 milhões de pontos, diz a BenQ. Outro caminho é o pixel shift, que move os espelhos para chegar ao mesmo número, com qualidade parecida segundo a BenQ. Um projetor 720p que \"aceita 4K\" recebe o sinal e o reduz. A Epson orienta usar a resolução nativa para o melhor resultado, porque as outras são redimensionadas. Na dúvida, passe o modelo pelo [detector de 4K falso](/detector-4k-falso/).\n\n### Como escolher o brilho: lúmens com norma e luz da sala\n\nLúmens ANSI medem o brilho médio em 9 regiões da tela. Os \"lúmens de LED\" de anúncio medem a luz na origem, e a XGIMI afirma que não há conversão padrão entre eles. Para uma tela de 100 polegadas, a XGIMI estima 1.200 a 1.500 ANSI em sala escura, 2.000 a 2.500 com luz moderada e 3.500 ou mais em sala clara. Pela conta, só o Optoma HD146X chega perto do segundo nível. Teste no [simulador de sala clara ou escura](/simulador-sala-clara-escura/).\n\n### Como escolher entre projetor e TV para jogar\n\nProjetor vale quando você quer tela muito grande e aceita escurecer o ambiente. A TV segue melhor para jogar de dia sem cortina. Se a sua sala é clara o dia todo, escolha TV e economize a dor de cabeça. Você também precisa de parede lisa e fosca: a XGIMI estima perda de 8% a 12% de brilho frente a uma tela básica, em sala escura.\n\n### Como escolher o tamanho da imagem e a distância\n\nA razão de projeção diz quanto de distância a lente pede para cada tamanho de tela. No Optoma HD146X ela é de 1,47 a 1,62:1. No BenQ TK700, de 1,127 a 1,46:1. No Magcubic HY320 Mini, de 0,9:1. Quanto menor o número, mais perto da parede ele fica. Faça o cálculo com o modelo e o cômodo na [calculadora de distância e tamanho de tela](/calculadora-distancia-projetor/).\n\n### Como escolher um projetor mais em conta sem se arrepender\n\nQuem tem pouco a gastar deve evitar o aparelho que promete tudo. O Magcubic HY320 Mini e o HY300 são 720p e funcionam só no escuro. Se o orçamento é curto, vale juntar mais um pouco e olhar os [projetores até 400 reais](/projetor/melhor-projetor-ate-400-reais/) antes de fechar. Ligue o console no HDMI e evite keystone: a BenQ avisa que ele aumenta o atraso, corta e comprime a imagem e pode deixar bordas cinza.\n\n## Como escolhemos os projetores para jogos\n\nA ordem vem de ficha técnica e relatos públicos, não de teste próprio. Os critérios e pesos foram: brilho com norma (ANSI ou ISO) 30%, resolução nativa e imagem 25%, recursos como foco, keystone, sistema e conexões 20%, defeitos relatados 15% e custo-benefício 10%. Atraso de imagem e a presença de HDMI entraram dentro dos recursos. Modelo sem dado ficou onde a ficha o coloca, com aviso do que falta. Para ver todos lado a lado, consulte a [tabela aberta de projetores](/tabela-de-projetores/) e o [guia de projetores](/projetor/).",
+ "problemas": [
+  "15.000 h no modo Dynamic não está no material como dado confiável do artigo; remover do pró",
+  "Fuja se cita 60 Hz sem apoio na ficha do HD146X",
+  "10.000 horas do UHD38x sem prova na ficha usada pelo conferente",
+  "10.000 horas sem prova (pró)",
+  "10.000 horas sem prova na tabela de dados",
+  "UHD38x tem só um contra; falta o segundo",
+  "10.000 h do UHD38x repetido no comparativo de lâmpadas",
+  "Afirma que o UHD38x aparece muito nas conversas, sem apoio",
+  "Compara com HY300 Pro dizendo que brilhos não mudam e usa HY320 como se fosse melhor; texto confuso",
+  "Falta explicar a sigla e a dúvida do Xbox: 4K/120Hz, ALLM, Auto HDR, Dolby Vision não aparecem; ao menos esclarecer HDMI 1.4a e 4K60 incorreto"
+ ],
+ "problemas_finais": [
+  "Optoma HD146X é indicado para sala parcialmente clara com 3.600 ANSI, mas a ficha do material não sustenta sala clara além da conta do XGIMI",
+  "Algumas repetições de explicação sobre 4K suportado versus nativo e sobre keystone",
+  "Seção Xbox responde muito com não informado, com pouco ganho prático",
+  "Ordem dos produtos coloca o UHD38x (sem dados) acima de modelos com ficha completa",
+  "Tela para projetor tratada de forma rasa"
+ ]
+}
