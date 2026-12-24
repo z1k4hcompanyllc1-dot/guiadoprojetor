@@ -1349,8 +1349,38 @@
       "silo": "projetor",
       "tipo": "top",
       "keyword": "melhor projetor para xbox",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "rascunho",
+      "lote": "mapa-18/12",
+      "title": "Melhor projetor para Xbox 2026: 5 modelos comparados",
+      "nota": 64,
+      "erros": [
+        "card de Magcubic HY300 com número que não está na fonte: 4",
+        "nota do revisor: 64 (Há afirmações contraditórias sobre a vida útil do Optoma HD146X (a ficha traz 4.000/10.000/15.000 h e o texto manda consultar o manual), a ordem dos pesos tem dúvida e há repetições e uma frase de fonte atribuída ao modelo errado.)"
+      ],
+      "palavras": 3978,
+      "fontes": 3,
+      "custo_usd": 0.2084,
+      "gerado": "2026-12-24T11:01:34.651Z",
+      "h2s": [
+        "Melhor projetor para Xbox em 2026: as 5 escolhas",
+        "Os melhores projetores para Xbox em 2026, um a um",
+        "O que mais dá defeito nos projetores para Xbox",
+        "Projetores para Xbox que quase entraram (e os que não recomendamos)",
+        "Como escolher um projetor para Xbox",
+        "Modos de vídeo do Xbox e o limite do projetor",
+        "Auto HDR, Dolby Vision e ALLM no projetor",
+        "Selo Designed for Xbox, som e vida útil da lâmpada",
+        "Como escolhemos os projetores para Xbox"
+      ],
+      "lista": [
+        "Epson Home Cinema 2350",
+        "Optoma HD146X",
+        "Epson EpiqVision Flex CO-FH02",
+        "Optoma UHD38x",
+        "Magcubic HY300"
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "imagem_id": 1285690
     },
     {
       "slug": "quantos-lumens-para-assistir-de-dia",
