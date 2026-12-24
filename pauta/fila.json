@@ -88,8 +88,43 @@
       "silo": "projetor",
       "tipo": "top",
       "keyword": "melhor projetor para apresentação de slides",
-      "status": "pronto",
-      "lote": "volta-as-aulas-23/12"
+      "status": "rascunho",
+      "lote": "volta-as-aulas-23/12",
+      "title": "Melhor projetor para apresentação de slides 2026",
+      "nota": 11,
+      "erros": [
+        "nota do revisor: 11 (Há vários detalhes sem apoio na ficha (40° do TH575, keystone e foco do HY350, afirmações sobre anúncios), além de contradição de lúmens e repetições.)"
+      ],
+      "palavras": 5363,
+      "fontes": 6,
+      "custo_usd": 0.2801,
+      "gerado": "2026-12-24T01:54:48.525Z",
+      "h2s": [
+        "Os 11 melhores projetores para apresentação de slides",
+        "Melhor projetor para apresentação de slides: escolhas rápidas",
+        "O que mais dá defeito nos projetores para apresentação de slides",
+        "Projetores para apresentação que quase entraram (e os que não recomendamos)",
+        "Quantos lúmens para apresentação com janelas e luz do dia",
+        "Full HD ou 4K para slides: qual resolução vale",
+        "Projetor smart, celular e Netflix: o que serve para apresentar",
+        "Como escolher o projetor de apresentação sem se arrepender",
+        "Como escolhemos os projetores para apresentação de slides"
+      ],
+      "lista": [
+        "BenQ TH575",
+        "Epson PowerLite E20",
+        "Epson EF-12",
+        "Epson EF-22",
+        "Magcubic HY350",
+        "LG CineBeam Q HU710PB",
+        "Magcubic HY320",
+        "Samsung The Freestyle 2ª geração",
+        "Acer X1126AH",
+        "Magcubic HY300",
+        "Exbom PJ-Q72"
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "imagem_id": 814832
     },
     {
       "slug": "quantos-lumens-para-sala-de-aula",
