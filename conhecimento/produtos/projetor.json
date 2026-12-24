@@ -673,7 +673,8 @@
   "url": "https://www.benq.com/en-us/projector/portable/gv31/spec.html",
   "relatos": [],
   "origem": "fabricante",
-  "lidoEm": "2026-12-23"
+  "lidoEm": "2026-12-23",
+  "relatosEm": "2026-12-24"
  },
  {
   "nome": "BenQ GV50",
@@ -868,8 +869,7 @@
   },
   "url": "https://www.optomausa.com/product/hd146x",
   "relatos": [
-   "Could you please test it while it's upside down on the table? I worked on this for hours and have never encountered such a unique problem before. I have set up many projectors.Are the sensors electronic rather than mechanical? If the issue occurs when the device is physically upside down, regardless of the settings, it indicates an internal hardware failure. This could be due to a faulty solder co",
-   "Desligue o projetor pressionando o botão “power” no controle remoto ou no teclado do projetor. Deixe o projetor esfriar por pelo menos 30 minutos. [Como a lâmpada estará quente pelo uso anterior, deixe-a esfriar] Se você continuar com este problema no seu projetor depois de seguir estas etapas, preencha o nosso formulário de suporte, e um ticket será criado para que um agente entre em contato com "
+   "Could you please test it while it's upside down on the table? I worked on this for hours and have never encountered such a unique problem before. I have set up many projectors.Are the sensors electronic rather than mechanical? If the issue occurs when the device is physically upside down, regardless of the settings, it indicates an internal hardware failure. This could be due to a faulty solder co"
   ],
   "origem": "fabricante",
   "lidoEm": "2026-12-23",
@@ -3049,9 +3049,7 @@
    "Number of Lamps": "1",
    "Native Aspect Ratio16": "9"
   },
-  "relatos": [
-   "Desligue o projetor pressionando o botão “power” no controle remoto ou no teclado do projetor. Deixe o projetor esfriar por pelo menos 30 minutos. [Como a lâmpada estará quente pelo uso anterior, deixe-a esfriar] Se você continuar com este problema no seu projetor depois de seguir estas etapas, preencha o nosso formulário de suporte, e um ticket será criado para que um agente entre em contato com"
-  ],
+  "relatos": [],
   "relatosEm": "2026-12-24",
   "origem": "loja",
   "lidoEm": "2026-12-24",
