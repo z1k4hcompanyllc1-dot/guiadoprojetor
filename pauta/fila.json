@@ -1290,8 +1290,36 @@
       "silo": "projetor",
       "tipo": "top",
       "keyword": "melhor projetor para assistir futebol",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "rascunho",
+      "lote": "mapa-18/12",
+      "title": "Melhor projetor para assistir futebol em 2026: 8 opções",
+      "nota": 46,
+      "erros": [
+        "nota do revisor: 46 (Há dados e recursos sem apoio na ficha (ruído, keystone, foco do L018, vida útil), contradições internas e repetições evidentes.)"
+      ],
+      "palavras": 3840,
+      "fontes": 3,
+      "custo_usd": 0.2163,
+      "gerado": "2026-12-24T09:01:36.226Z",
+      "h2s": [
+        "O que mais dá defeito nos projetores para assistir futebol",
+        "Projetores para futebol que quase entraram",
+        "Como escolher o melhor projetor para futebol",
+        "Projetor ou TV para futebol",
+        "Como escolhemos os projetores para futebol"
+      ],
+      "lista": [
+        "Epson Home Cinema 2350",
+        "Epson EpiqVision Flex CO-FH02",
+        "Epson EpiqVision Flex CO-W01",
+        "Magcubic L018",
+        "Magcubic HY320",
+        "Wanbo Cube 2 Pro",
+        "Wanbo Vali 1 Pro",
+        "Magcubic HY300 Ultra"
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "imagem_id": 8375142
     },
     {
       "slug": "xgimi-halo-plus-vale-a-pena",
