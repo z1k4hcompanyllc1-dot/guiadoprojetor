@@ -1,0 +1,102 @@
+{
+ "slug": "melhor-projetor-para-assistir-de-dia",
+ "keyword": "melhor projetor para assistir de dia",
+ "status": "rascunho",
+ "nota": 96,
+ "motivo": "Há dados sem apoio (entradas HDMI do 880, prazo de 7 dias), afirmação contraditória de brilho e temas de busca sem cobertura.",
+ "erros": [],
+ "avisos": [
+  "temas dos concorrentes sem cobertura: 16 de 29: 10 melhores restaurantes de Sumaré em 2025; Gravidez silenciosa: Conheça os sintomas e saiba como identificar; Como configurar um Firestick com seu projetor; Melhores projetores para streaming com Firestick; Considerações finais; As pessoas também leem"
+ ],
+ "palavras": 3844,
+ "faixa": {
+  "primeiro": 1092,
+  "min": 1800,
+  "max": 3854
+ },
+ "produtos": 10,
+ "fontes": 2,
+ "links": 5,
+ "trocas": 11,
+ "custo_usd": 0.1701,
+ "creditos_google": 26,
+ "creditos_tavily": 23,
+ "buscas_exa": 0,
+ "creditos_serper": 0,
+ "capa": true,
+ "gerado": "2026-12-24T05:44:36.166Z",
+ "plano": {
+  "leitor": "Casal ou pessoa sozinha montando um cinema em casa e família que quer ver filme, série e futebol de dia, com luz entrando pela janela. Dúvida central: qual projetor aguenta sala com claridade sem eu me arrepender?",
+  "angulo": "Brilho só vale com norma (ISO 21118/ANSI) e resolução nativa decide a nitidez. A lista é de projetores com brilho medido em norma, ordenados por quem entrega imagem Full HD e recursos de streaming, e avisa que sala totalmente clara ainda pede cortina ou tela adequada.",
+  "ganhos": [
+   "Mapa de qual projetor serve para qual tipo de sala (escura, meia-luz, clara) usando as faixas de brilho da XGIMI e da Epson",
+   "Alerta de resolução nativa x aceita: XGA e WXGA continuam XGA e WXGA mesmo aceitando Full HD",
+   "Conta com as fichas: peso informado em 8 das 10 e Bluetooth em 3 das 10, e o que isso muda",
+   "Dica de Netflix: onde o sistema do projetor não ajuda, ligar um streaming no HDMI"
+  ],
+  "secoes": [
+   "Os melhores projetores para assistir de dia em 2026",
+   "O que conferir quando o projetor para assistir de dia chegar",
+   "Projetores que quase entraram (e os que não recomendamos para assistir de dia)",
+   "Como escolher o projetor para assistir de dia",
+   "Como escolhemos os projetores para assistir de dia"
+  ],
+  "capa": "living room projector"
+ },
+ "descontos": [
+  {
+   "tipo": "inventado",
+   "trecho": "[\"Conexões\", \"1 HDMI, Wi-Fi só com módulo opcional\", \"Uma entrada só: troque o cabo ou use um hub\"]",
+   "resolvido": true
+  },
+  {
+   "tipo": "contradicao",
+   "trecho": "### 1. Epson Home Cinema 1080: o mais brilhante dos Full HD em sala de casa",
+   "resolvido": true
+  },
+  {
+   "tipo": "contradicao",
+   "trecho": "É o que melhor segura a imagem em sala clara.",
+   "resolvido": true
+  },
+  {
+   "tipo": "fato_geral",
+   "trecho": "Pelo Código de Defesa do Consumidor, compra pela internet pode ser devolvida em 7 dias.",
+   "resolvido": true
+  },
+  {
+   "tipo": "falta_tema",
+   "trecho": "Como instalar um projetor corretamente, epson ou benq, led e bettdow x magcubic sem resposta",
+   "resolvido": false
+  },
+  {
+   "tipo": "fato_geral",
+   "trecho": "Quase sempre o Bluetooth em projetor atrasa o som em relação à imagem;",
+   "resolvido": true
+  },
+  {
+   "tipo": "repetida",
+   "trecho": "Das fichas que reunimos, o peso aparece em 8 das 10, e o mais leve é o CO-W01, com 2,4 kg, mas com resolução WXGA.",
+   "resolvido": true
+  }
+ ],
+ "nota_crua": 59,
+ "nota_prometida": 96,
+ "pendencias_do_corretor": [],
+ "trocas_do_corretor": 0,
+ "problemas": [
+  "Palavra-chave ausente no 1º parágrafo; abertura precisa da busca em forma natural",
+  "Afirma que o CO-FH02 tem 'Chromecast' ok, mas selo 'projetor leve' repete; já a frase sobre 2,6 kg 'leve' é opinião. Principal: o veredito do 1080 diz 'mais brilhante dos Full HD' no título, contradito pelo LS300 (3.600) e LS800 (4.000)",
+  "Contradição: 'em sala clara' sem 3.500 lúmens; LS800 é 'o que melhor segura em sala clara' mas a lista diz Home Cinema 1080 é a nº1; e afirmação sem ressalva",
+  "Contradição: Wi-Fi/HDMI do 880. A ficha lista 'HDMI' sem número; dizer 'uma entrada' e '1080 tem segunda HDMI' é inferência (a ficha do 1080 diz 2 HDMI, a do 880 só HDMI)",
+  "Número de entradas do 880 sem apoio",
+  "Contra sem apoio na ficha",
+  "Afirmação sem apoio sobre o 880",
+  "Contradição com ficha: 2350 lista 2 HDMI e o 2250 só HDMI; versus afirma 2350 lista duas entradas e 'Alcance 1,01 a 12,7 m de diagonal' é imagem, não alcance",
+  "Sem apoio: fala em 'Fire Stick' sem explicar e FAQ do Firestick sem tópico de configuração; Netflix 'Quase sempre' bluetooth generaliza",
+  "Garantia/devolução sem fonte do material (7 dias)",
+  "Afirma que X49 tem brilho parecido com 880 e 'não recomendamos' fica ok; mas trecho de 'Dois modelos' contradiz 'um deles'",
+  "Tamanho de tela de 100 polegadas inclui recomendação Epson de 2.500 sem condição; e promessa 'Boa luz para sala com meia-luz' ok. Corrigir contraditório 'Melhor imagem de dia entre os Full HD' é opinião aceitável. Ajustar repetição da conta de peso"
+ ],
+ "problemas_finais": []
+}
