@@ -596,7 +596,8 @@
   "url": "https://www.benq.com/pt-br/projector/business/mw560/spec.html",
   "relatos": [],
   "origem": "fabricante",
-  "lidoEm": "2026-12-23"
+  "lidoEm": "2026-12-23",
+  "relatosEm": "2026-12-24"
  },
  {
   "nome": "BenQ MX560",
@@ -1314,7 +1315,8 @@
   "url": "https://www.viewsonic.com/global/products/projectors/PA503S",
   "relatos": [],
   "origem": "fabricante",
-  "lidoEm": "2026-12-23"
+  "lidoEm": "2026-12-23",
+  "relatosEm": "2026-12-24"
  },
  {
   "nome": "ViewSonic PA503W",
@@ -3034,7 +3036,7 @@
    "Native Aspect Ratio16": "9"
   },
   "relatos": [
-   "Desligue o projetor pressionando o botão “power” no controle remoto ou no teclado do projetor. Deixe o projetor esfriar por pelo menos 30 minutos. [Como a lâmpada estará quente pelo uso anterior, deixe-a esfriar] Se você continuar com este problema no seu projetor depois de seguir estas etapas, preencha o nosso formulário de suporte, e um ticket será criado para que um agente entre em contato com "
+   "Desligue o projetor pressionando o botão “power” no controle remoto ou no teclado do projetor. Deixe o projetor esfriar por pelo menos 30 minutos. [Como a lâmpada estará quente pelo uso anterior, deixe-a esfriar] Se você continuar com este problema no seu projetor depois de seguir estas etapas, preencha o nosso formulário de suporte, e um ticket será criado para que um agente entre em contato com"
   ],
   "relatosEm": "2026-12-24",
   "origem": "loja",
@@ -3063,6 +3065,47 @@
   "origem": "fabricante",
   "lidoEm": "2026-12-24",
   "fonteNorma": "https://www.hisense.com/mu/en/laser-cinema/c2-ultra-65-300-triple-laser-smart-mini-projector",
+  "oficialEm": "2026-12-24",
+  "oficialTent": 1
+ },
+ {
+  "nome": "EPSON Powerlite W01",
+  "specs": {
+   "Garantia": "24 Meses",
+   "Resolução nativa": "WXGA",
+   "Ruído do ventilador": "29 dB/38 dB",
+   "Distância focal": "16,4mm",
+   "Tamanho da imagem": "25\" à 378\" (0,91m-10,42m)",
+   "Correção de Keystone": "Vertical: +-30 graus , Horizontal: +-30 graus",
+   "HDMI": "x 1",
+   "USB Tipo B": "x 1"
+  },
+  "relatos": [],
+  "relatosEm": "2026-12-24",
+  "origem": "loja",
+  "lidoEm": "2026-12-24",
+  "oficialEm": "2026-12-24",
+  "oficialTent": 1
+ },
+ {
+  "nome": "Benq MW550",
+  "specs": {
+   "Resolução nativa": "WXGA (1280 x 800) (site do fabricante)",
+   "Brilho (ANSI lumens)": "3600",
+   "Throw Ratio": "1,55 a 1,7",
+   "Ajuste de Keystone": "Vertical: ± 40 graus",
+   "Tamanho da imagem": "30 \"~ 300\"",
+   "HDMI": "x 2",
+   "Tipo USB Mini B": "x 1",
+   "RS232 (DB-9pin)": "x 1",
+   "Ruído Acústico (Typ./Eco.)": "33/29 dBA (modo Normal / Eco)"
+  },
+  "relatos": [
+   "Qualquer reclamação dentro do prazo da garantia deve ser acompanhada da prova de compra. Na eventualidade de este produto apresentar qualquer defeito durante o prazo da garantia, a exclusiva obrigação da BenQ e o exclusivo recurso do cliente será a substituição de todas as peças defeituosas (mão-de-obra incluída). Para obter assistência dentro do prazo da garantia, deve comunicar imediatamente os "
+  ],
+  "relatosEm": "2026-12-24",
+  "origem": "loja",
+  "lidoEm": "2026-12-24",
   "oficialEm": "2026-12-24",
   "oficialTent": 1
  }
