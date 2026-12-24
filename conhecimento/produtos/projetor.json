@@ -247,9 +247,12 @@
    "Voltagem": "Bivolt automático (100 a 240 V)"
   },
   "url": "https://files.support.epson.com/docid/cpd6/cpd64711/source/specifications/reference/ef21_22/spex_general_ef21_22.html",
-  "relatos": [],
+  "relatos": [
+   "Custo: O frete será calculado conforme a tabela de frete da Loja Epson. Informações adicionais: Em alguns casos, os pedidos poderão ser entregues numa agência dos Correios, conforme as condições específicas detalhadas. Produto: Trocas e devoluções seguem a política da Loja Epson. Produtos com defeito podem ser trocados em até 7 dias úteis. Brinde: Não poderá ser trocado ou devolvido, exceto em cas"
+  ],
   "origem": "fabricante",
-  "lidoEm": "2026-12-23"
+  "lidoEm": "2026-12-23",
+  "relatosEm": "2026-12-24"
  },
  {
   "nome": "Epson Lifestudio EF-30",
@@ -521,7 +524,8 @@
   "origem": "fabricante",
   "lidoEm": "2026-12-23",
   "preco": 6504,
-  "precoEm": "2026-12-23"
+  "precoEm": "2026-12-23",
+  "relatosEm": "2026-12-24"
  },
  {
   "nome": "BenQ TH671ST",
@@ -2716,7 +2720,10 @@
   },
   "relatos": [],
   "origem": "loja",
-  "lidoEm": "2026-12-23"
+  "lidoEm": "2026-12-23",
+  "relatosEm": "2026-12-24",
+  "oficialEm": "2026-12-24",
+  "oficialTent": 1
  },
  {
   "nome": "Salange HY350",
@@ -2927,6 +2934,75 @@
   "origem": "fabricante",
   "lidoEm": "2026-12-23",
   "oficialEm": "2026-12-23",
+  "oficialTent": 1
+ },
+ {
+  "nome": "Epson EpiqVision LS300",
+  "specs": {
+   "Tecnologia Epson 3LCD MicroLaser": "projete a menos de 40cm com brilho excepcional* e maior densidade de preto",
+   "Android TV e Chromecast Built-in": "interface simples para acesso a diversos canais de streaming e compartilhamento de conteúdos sem fios a partir de dispositivos móveis",
+   "Resolução nativa": "FULL HD",
+   "Ruído do ventilador": "25 dB/37 dB",
+   "Distância focal": "3,7mm",
+   "Tamanho da imagem": "61\" à 120\" (0,35m-0,71m)",
+   "Correção de Keystone": "Correção digital de imagem de 8 pontos",
+   "HDMI": "x 2 (HDCP 2.3) (Suporta ARC)",
+   "Vida útil da fonte de iluminação": "20.000 hrs",
+   "Peso (Sem Embalagem) - Kg": "9,3 KG",
+   "Peso (Com Embalagem) - Kg": "14,58 KG"
+  },
+  "relatos": [],
+  "relatosEm": "2026-12-24",
+  "origem": "loja",
+  "lidoEm": "2026-12-24",
+  "oficialEm": "2026-12-24",
+  "oficialTent": 1
+ },
+ {
+  "nome": "Intelbras PFL6520",
+  "specs": {
+   "Índice de contraste de 1000": "1 é básico; pretensões a altas diferenças de preto e brilho profundo podem não ser satisfeitas.",
+   "Resolução nativa": "1920 x 1080 (Full HD)",
+   "Brilho branco máximo (ANSI)": "750 lúmens ANSI",
+   "Vida útil da fonte de luz": "30.000 horas (LED)",
+   "Voltagem": "110 V / 220 V",
+   "Peso": "2,75 kg"
+  },
+  "relatos": [
+   "Adquiri o projetor Intelbras PFL6520, que apresentou defeito e passou por assistência técnica (OS *). Diante da reincidência do problema",
+   "O aparelho vinha sendo utilizado em ambiente residencial, porém, repentinamente, apresentou a falha crônica amplamente documentada nesta",
+   "Compramos um projetor conforme nota fiscal, e o equipamento apresenta um problema que impede sua utilização nas aulas. ... Intelbras PFL6520 e",
+   "4. Projetor Intelbras 7400 lumens, Wi-Fi, Bluetooth - PFL6520 Portas de entrada: HDMI x2 / USB 2.0 x2 / AV x1 Controle remoto: Infravermelho (IR) e Bluetooth (BT) Dimenses (A x L x P): 109 mm x 278,5 mm x 246,1 mm Reinvente a forma de apresentar e consumir contedos com o Projetor Intelbras PFL6520, combinando alta performance visual, conectividade moderna e durabilidade superior. Garantia de 12 me"
+  ],
+  "relatosEm": "2026-12-24",
+  "origem": "loja",
+  "lidoEm": "2026-12-24",
+  "oficialEm": "2026-12-24",
+  "oficialTent": 1
+ },
+ {
+  "nome": "BenQ MX560C",
+  "specs": {
+   "Brilho (norma)": "4.000 lúmens ANSI",
+   "Melhor soundbar até 1000 reais": "10 modelos, ótimas opções",
+   "Melhor soundbar 5.1": "Top 10 bem avaliados",
+   "Resolução nativa": "XGA 1024 x 768",
+   "Vida útil da lâmpada": "Até 15.000 horas",
+   "Tamanho da imagem": "Dados fornecidos indicam tanto até 150 polegadas quanto 60 polegadas (verificar versão/datasheet)",
+   "Distância de projeção": "Mínima 2,39 m — Máxima 5,97 m",
+   "Peso": "2,3 kg",
+   "Voltagem": "240 V",
+   "Garantia": "Projetor: 2 anos; Fonte de luz: 1 ano ou 1.000 horas (o que ocorrer primeiro)",
+   "Peso da embalagem / unidade": "1 unidade"
+  },
+  "relatos": [
+   "Considerando especificações e feedbacks de usuários, aqui estão cenários reais e o que esperar do BenQ MX560C no dia a dia. A nota média de 4.2 baseada em 44 avaliações indica satisfação geral, mas existem relatos pontuais importantes: alguns compradores relataram problemas com a lâmpada logo após o começo do uso, e há avaliações negativas mencionando devolução por defeito. Esses relatos reforçam "
+  ],
+  "relatosEm": "2026-12-24",
+  "origem": "loja",
+  "lidoEm": "2026-12-24",
+  "fonteNorma": "https://www.benq.com/content/dam/newb2b/id-id/brosur/SpecSheet/MX560C%20Specsheet.pdf",
+  "oficialEm": "2026-12-24",
   "oficialTent": 1
  }
 ]
