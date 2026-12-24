@@ -45,8 +45,43 @@
       "silo": "mini-projetor",
       "tipo": "top",
       "keyword": "melhor mini projetor para professor",
-      "status": "pronto",
-      "lote": "volta-as-aulas-23/12"
+      "status": "rascunho",
+      "lote": "volta-as-aulas-23/12",
+      "title": "Melhor mini projetor para professor em 2026: 10 opções",
+      "nota": 14,
+      "erros": [
+        "nota do revisor: 14 (Há comparações e relatos sem apoio na ficha, contradição de brilho e repetições, apesar da boa estrutura geral.)"
+      ],
+      "palavras": 5597,
+      "fontes": 4,
+      "custo_usd": 0.2709,
+      "gerado": "2026-12-24T00:50:47.673Z",
+      "h2s": [
+        "Melhor mini projetor para professor: as 10 escolhas de 2026",
+        "O que mais dá defeito nos mini projetores para professor",
+        "Mini projetores para professor que quase entraram (e os que não recomendamos)",
+        "Como escolher o melhor mini projetor para professor",
+        "Mini projetor para sala de aula clara: quantos lúmens fazem diferença",
+        "Resolução nativa e 4K no mini projetor para professor",
+        "Conectar o mini projetor ao notebook e ao celular",
+        "Quanto dura o mini projetor e a luz dele",
+        "Mini projetor substitui a TV? E TV aberta, funciona?",
+        "Como escolhemos os mini projetores para professor"
+      ],
+      "lista": [
+        "Epson EF-12",
+        "Epson EF-11",
+        "Wanbo T6 Max",
+        "Wanbo T2 Max New",
+        "Magcubic HY320 Pro",
+        "Magcubic HY320",
+        "Samsung The Freestyle 2ª geração",
+        "Magcubic HY320 Mini",
+        "Magcubic HY300 Pro",
+        "Magcubic HY300"
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "imagem_id": 91862
     },
     {
       "slug": "melhor-projetor-para-apresentacao",
