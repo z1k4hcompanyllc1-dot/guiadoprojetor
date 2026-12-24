@@ -905,8 +905,38 @@
       "silo": "projetor",
       "tipo": "top",
       "keyword": "melhor projetor 4k",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "rascunho",
+      "lote": "mapa-18/12",
+      "title": "Melhor projetor 4K 2026: 10 modelos com ficha real",
+      "nota": 88,
+      "erros": [],
+      "palavras": 4681,
+      "fontes": 3,
+      "custo_usd": 0.1827,
+      "gerado": "2026-12-24T03:45:11.390Z",
+      "h2s": [
+        "Melhor projetor 4K: como escolher entre nativo e pixel shift",
+        "Projetor 4K funciona com luz acesa e na sala clara",
+        "O que mais dá defeito nos projetores 4K",
+        "Projetores 4K que quase entraram (e os que não recomendamos)",
+        "Streaming, console e Wi-Fi no projetor 4K",
+        "Projetor 4K portátil e mini projetor 4K valem a pena",
+        "Como escolhemos os melhores projetores 4K"
+      ],
+      "lista": [
+        "BenQ TK700",
+        "BenQ X3100i",
+        "BenQ X3000i",
+        "BenQ TK700STi",
+        "BenQ W2720i",
+        "LG CineBeam HU70LA",
+        "BenQ V7050i",
+        "Epson Home Cinema 2350",
+        "Epson Home Cinema LS11000",
+        "Epson Lifestudio Pop Plus EF-62"
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "imagem_id": 814833
     },
     {
       "slug": "samsung-freestyle-2-vale-a-pena",
