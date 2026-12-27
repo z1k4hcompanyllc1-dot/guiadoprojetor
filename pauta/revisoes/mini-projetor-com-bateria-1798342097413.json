@@ -1,0 +1,92 @@
+{
+ "slug": "mini-projetor-com-bateria",
+ "keyword": "mini projetor com bateria",
+ "status": "rascunho",
+ "nota": 100,
+ "motivo": "Texto bom e fiel às fichas, com ajustes: abertura genérica, contradição sobre foco, contras faltando e selo de preço sem apoio.",
+ "erros": [],
+ "avisos": [],
+ "palavras": 2671,
+ "faixa": {
+  "primeiro": 0,
+  "min": 1800,
+  "max": 2410
+ },
+ "produtos": 5,
+ "fontes": 4,
+ "links": 7,
+ "trocas": 9,
+ "custo_usd": 0.1145,
+ "creditos_google": 13,
+ "creditos_tavily": 0,
+ "buscas_exa": 11,
+ "creditos_serper": 0,
+ "capa": true,
+ "gerado": "2026-12-27T03:28:17.412Z",
+ "plano": {
+  "leitor": "Casal ou pessoa sozinha que quer um cinema em casa barato e portátil, e famílias que querem levar o projetor de um cômodo a outro sem tomada por perto; não entende de lúmens e se confunde com anúncios de 4K e 9.000 lúmens.",
+  "angulo": "Mini projetor com bateria: o que a bateria entrega de verdade (cerca de 2h30, o que cobre um filme só se for curto), brilho com norma contra número de anúncio, e qual escolher para sala escura, Netflix sem dor de cabeça e uso levando de lugar em lugar.",
+  "ganhos": [
+   "Conta de ficha: peso das 5 fichas, de 710 g a 1,7 kg, e o que isso muda para quem carrega",
+   "Bateria de cerca de 2,5 horas em todos: o que cabe nesse tempo e quando ligar na tomada",
+   "Selo de brilho só para quem tem norma, com explicação ANSI x ISO sem jargão",
+   "Mapa de Netflix: quais já trazem o app licenciado e como contornar nos outros pelo HDMI"
+  ],
+  "secoes": [
+   "Melhores mini projetores com bateria em 2026",
+   "Mini projetor com bateria: o que conferir quando chegar",
+   "Como escolher um mini projetor com bateria",
+   "Mini projetor com bateria vale a pena?",
+   "Como escolhemos os mini projetores com bateria"
+  ],
+  "capa": "portable projector living room"
+ },
+ "descontos": [
+  {
+   "tipo": "escrita",
+   "trecho": "O melhor mini projetor com bateria para a maioria é o **XGIMI Halo+**: 700 lúmens ISO (medida de brilho com norma), Full HD de verdade e foco automático.",
+   "resolvido": true
+  },
+  {
+   "tipo": "contradicao",
+   "trecho": "Os cinco modelos abaixo têm bateria embutida, Full HD nativo e foco automático ou manual com correção de imagem inclinada.",
+   "resolvido": true
+  },
+  {
+   "tipo": "escrita",
+   "trecho": "contras={[\"Menos brilho que o XGIMI Halo+\"]}",
+   "resolvido": true
+  },
+  {
+   "tipo": "escrita",
+   "trecho": "contras={[\"Brilho baixo: só para ambiente escuro\"]}",
+   "resolvido": true
+  },
+  {
+   "tipo": "inventado",
+   "trecho": "Melhor para começar gastando menos:** Anker Nebula Capsule 3, formato de lata e 200 lúmens ANSI",
+   "resolvido": true
+  },
+  {
+   "tipo": "escrita",
+   "trecho": "o que o fabricante de outra marca já avisa em manual.",
+   "resolvido": true
+  }
+ ],
+ "nota_crua": 75,
+ "nota_prometida": 100,
+ "pendencias_do_corretor": [],
+ "trocas_do_corretor": 0,
+ "problemas": [
+  "Abertura genérica 'para a maioria', sem dizer para quem é nem o que se perde",
+  "Contradição: fala em foco automático em todos, mas o LG tem foco manual",
+  "Dangbei Freedo com só 1 contra",
+  "Capsule 3 com só 1 contra",
+  "Atribui o aviso a outra marca de forma confusa; fonte é manual da Epson",
+  "Tamanho 'folgado' e Netflix 'sem gambiarra' são exagero; 'Nebula Capsule 3 mais em conta' sem dado de preço",
+  "Selo de custo sem apoio em preço",
+  "Afirmação sem apoio sobre Mars 3 Air e Eco",
+  "Comparativo e resumo com 'gastando menos' sem dado"
+ ],
+ "problemas_finais": []
+}
