@@ -2322,8 +2322,31 @@
       "silo": "mini-projetor",
       "tipo": "top",
       "keyword": "mini projetor com bateria",
-      "status": "pronto",
-      "lote": "mapa-18/12"
+      "status": "rascunho",
+      "lote": "mapa-18/12",
+      "title": "Mini projetor com bateria: 5 melhores de 2026",
+      "nota": 100,
+      "erros": [],
+      "palavras": 2671,
+      "fontes": 4,
+      "custo_usd": 0.1145,
+      "gerado": "2026-12-27T03:28:17.412Z",
+      "h2s": [
+        "Melhores mini projetores com bateria em 2026",
+        "Mini projetor com bateria: o que conferir quando chegar",
+        "Como escolher um mini projetor com bateria",
+        "Mini projetor com bateria vale a pena?",
+        "Como escolhemos os mini projetores com bateria"
+      ],
+      "lista": [
+        "XGIMI Halo+",
+        "Dangbei Freedo",
+        "LG CineBeam PF50KS",
+        "Anker Nebula Mars 3 Air",
+        "Anker Nebula Capsule 3"
+      ],
+      "modelo": "claude-sonnet-5-5",
+      "imagem_id": 4542483
     },
     {
       "slug": "vida-util-de-projetor-led",
