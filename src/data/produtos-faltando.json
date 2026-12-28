@@ -1,90 +1,6 @@
 {
   "produtos": [
     {
-      "nome": "Wanbo Cube 2 Pro",
-      "artigo": "projetor/melhor-projetor",
-      "link": "https://www.amazon.com.br/dp/B0FPFW4ZNR?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/61CfnPZvIkL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Epson PowerLite E24",
-      "artigo": "projetor/melhor-projetor",
-      "link": "https://www.amazon.com.br/dp/B0FR713PNT?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/41C2YdLXYpL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Epson EF-30",
-      "artigo": "projetor/melhor-projetor",
-      "link": "https://www.amazon.com.br/dp/B0GPSBT2WW?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/51heUqL9k5L._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Optoma HD146X",
-      "artigo": "projetor/melhor-projetor",
-      "link": "https://www.amazon.com.br/dp/B0842QPR1Z?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/51Y-grNSm6L._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Magcubic HY300",
-      "artigo": "projetor/melhor-projetor",
-      "link": "https://www.amazon.com.br/dp/B0H5TXSGT5?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/61lKh1Jx1BL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Magcubic HY300 Pro+",
-      "artigo": "projetor/melhor-projetor",
-      "link": "https://www.amazon.com.br/dp/B0FXY61DPR?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/51SepIiKHyL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Magcubic HY300 Ultra",
-      "artigo": "projetor/melhor-projetor",
-      "link": "https://www.amazon.com.br/dp/B0FXY99DFM?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/51VroqqF90L._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Optoma GT2000HDR",
-      "artigo": "projetor/melhor-projetor",
-      "link": "https://www.amazon.com.br/dp/B0C5BBCXRK?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/51Q6IGqCCPL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Magcubic HY350GT",
-      "artigo": "projetor/melhor-projetor",
-      "link": "https://www.amazon.com.br/dp/B0FW4PPKLP?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/61b0Ok8UcDL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Dangbei DBOX02 Pro",
-      "artigo": "projetor/melhor-projetor",
-      "link": "https://www.amazon.com.br/dp/B0F7RKFBFY?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/61YGLpzxmkL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "BenQ MW560",
-      "artigo": "projetor/melhor-projetor",
-      "link": "https://www.amazon.com.br/dp/B0FJS4MB6H?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/71mOz9DBQnL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Benq MW550",
-      "artigo": "projetor/melhor-projetor",
-      "link": "https://www.amazon.com.br/dp/B0792PDHRH?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/51-I1DjPeAL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "BenQ eh600 3500-Lumen",
-      "artigo": "projetor/melhor-projetor",
-      "link": "https://www.amazon.com.br/dp/B083491925?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/81aL2z66g1L._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Epson EpiqVision FH02",
-      "artigo": "projetor/melhor-projetor",
-      "link": "https://www.amazon.com.br/dp/B0B9CG7QZK?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/61J2xNHUI9L._AC_SL500_.jpg"
-    },
-    {
       "nome": "Viewsonic Px701HD",
       "artigo": "projetor/melhor-projetor",
       "link": "",
@@ -99,149 +15,11 @@
       "semAmazon": "2026-12-27"
     },
     {
-      "nome": "Wanbo X5 Pro",
-      "artigo": "projetor/melhor-projetor",
-      "link": "https://www.amazon.com.br/dp/B0FMNZM7Z9?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/51BnleWA0CL._AC_SL500_.jpg"
-    },
-    {
       "nome": "Sony Vpl-es5",
       "artigo": "projetor/melhor-projetor-ate-300-reais",
       "link": "",
       "foto": "",
       "semAmazon": "2026-12-27"
-    },
-    {
-      "nome": "Magcubic HY320",
-      "artigo": "projetor/melhor-projetor-ate-500-reais",
-      "link": "https://www.amazon.com.br/dp/B0CSF82437?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/61r7SnXxicL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Magcubic HY310",
-      "artigo": "projetor/melhor-projetor-ate-500-reais",
-      "link": "https://www.amazon.com.br/dp/B0FXYBHN35?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/51-r4-1ICWL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Magcubic HY300 Pro",
-      "artigo": "projetor/melhor-projetor-ate-600-reais",
-      "link": "https://www.amazon.com.br/dp/B0F53F8DB3?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/51jz--WlTWL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Magcubic HY450",
-      "artigo": "projetor/melhor-projetor-ate-1000-reais",
-      "link": "https://www.amazon.com.br/dp/B0FQFMCRQC?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/51Gz2qm24BL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Wanbo T2 Max New",
-      "artigo": "projetor/melhor-projetor-ate-1000-reais",
-      "link": "https://www.amazon.com.br/dp/B09P538KZV?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/41wbDVpJc2L._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Bettdow AC1066",
-      "artigo": "projetor/melhor-projetor-ate-1000-reais",
-      "link": "https://www.amazon.com.br/dp/B0FFYJSTMK?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/61cYL9Ns2WL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Magcubic HY350 Max",
-      "artigo": "projetor/melhor-projetor-ate-1500-reais",
-      "link": "https://www.amazon.com.br/dp/B0G24YK1LH?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/51EMPnVW8-L._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Multilaser Smart Screen PJ003",
-      "artigo": "projetor/melhor-projetor-ate-2000-reais",
-      "link": "https://www.amazon.com.br/dp/B09447VD7G?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/51UygWI0YBL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Epson EpiqVision Flex CO-FH02",
-      "artigo": "projetor/melhor-projetor-ate-3000-reais",
-      "link": "https://www.amazon.com.br/dp/B0B9CG7QZK?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/61J2xNHUI9L._AC_SL500_.jpg"
-    },
-    {
-      "nome": "XGIMI Elfin",
-      "artigo": "projetor/melhor-projetor-ate-3000-reais",
-      "link": "https://www.amazon.com.br/dp/B0F8H5QQNP?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/41JgyjwrKzL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "BenQ MX560",
-      "artigo": "projetor/melhor-projetor-ate-3000-reais",
-      "link": "https://www.amazon.com.br/dp/B0FJS6WY8M?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/71lyau1MRpL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Wanbo T6 Max",
-      "artigo": "projetor/melhor-projetor-ate-3000-reais",
-      "link": "https://www.amazon.com.br/dp/B0BB1T1RRK?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/51Rwpv0lpnL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Epson Lifestudio EF-30",
-      "artigo": "projetor/melhor-projetor-ate-3000-reais",
-      "link": "https://www.amazon.com.br/dp/B0GPSBT2WW?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/51heUqL9k5L._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Samsung The Freestyle 2ª geração",
-      "artigo": "projetor/melhor-projetor-ate-3000-reais",
-      "link": "https://www.amazon.com.br/dp/B0CN914C63?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/61ZK3eHDzEL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Epson Lifestudio Pop",
-      "artigo": "projetor/melhor-projetor-ate-3000-reais",
-      "link": "https://www.amazon.com.br/dp/B0GHG84TJ8?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/41WCvsx6IzL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Magcubic L018",
-      "artigo": "projetor/projetor-4k-ate-1000-reais",
-      "link": "https://www.amazon.com.br/dp/B0DSLLSBDS?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/71cQ7e5MtEL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Epson PowerLite E20",
-      "artigo": "projetor/melhor-projetor-para-sala-de-aula",
-      "link": "https://www.amazon.com.br/dp/B087271SYH?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/51regOb7RzL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "BenQ MS550",
-      "artigo": "projetor/melhor-projetor-para-sala-de-aula",
-      "link": "https://www.amazon.com.br/dp/B07C66FGDM?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/512pfuPW4vL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Epson Home Cinema 2350",
-      "artigo": "projetor/melhor-projetor-para-sala-de-aula",
-      "link": "https://www.amazon.com.br/dp/B0BDR8THMJ?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/71Ku4s0a+mL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "LG CineBeam HU70LA",
-      "artigo": "projetor/melhor-projetor-para-sala-de-aula",
-      "link": "https://www.amazon.com.br/dp/B086NXTWWH?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/419WhoLpWNL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Optoma HD28HDR",
-      "artigo": "projetor/melhor-projetor-para-sala-de-aula",
-      "link": "https://www.amazon.com.br/dp/B084TSNVRJ?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/617ENVHozuL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Epson EF-12",
-      "artigo": "mini-projetor/melhor-mini-projetor-para-professor",
-      "link": "https://www.amazon.com.br/dp/B08GL4QSFH?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/81TzBs+NqlL._AC_SL500_.jpg"
     },
     {
       "nome": "Epson EF-11",
@@ -251,89 +29,11 @@
       "semAmazon": "2026-12-28"
     },
     {
-      "nome": "Magcubic HY320 Pro",
-      "artigo": "mini-projetor/melhor-mini-projetor-para-professor",
-      "link": "https://www.amazon.com.br/dp/B0CSF82437?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/61r7SnXxicL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Magcubic HY320 Mini",
-      "artigo": "mini-projetor/melhor-mini-projetor-para-professor",
-      "link": "https://www.amazon.com.br/dp/B0D41QKY31?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/51nGFR3cxyL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "BenQ TH575",
-      "artigo": "projetor/melhor-projetor-para-apresentacao",
-      "link": "https://www.amazon.com.br/dp/B0B4J28NTR?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/71rd32RbfGL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Epson EF-22",
-      "artigo": "projetor/melhor-projetor-para-apresentacao",
-      "link": "https://www.amazon.com.br/dp/B0DGK1QN4S?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/61gYsT9ue9L._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Magcubic HY350",
-      "artigo": "projetor/melhor-projetor-para-apresentacao",
-      "link": "https://www.amazon.com.br/dp/B0CXSPW2S8?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/711YwhNxj6L._AC_SL500_.jpg"
-    },
-    {
-      "nome": "LG CineBeam Q HU710PB",
-      "artigo": "projetor/melhor-projetor-para-apresentacao",
-      "link": "https://www.amazon.com.br/dp/B0CWSKYGBF?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/81qbNi2CrQL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Acer X1126AH",
-      "artigo": "projetor/melhor-projetor-para-apresentacao",
-      "link": "https://www.amazon.com.br/dp/B08FDZ2KLV?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/51LPe428ZFL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Exbom PJ-Q72",
-      "artigo": "projetor/melhor-projetor-para-apresentacao",
-      "link": "https://www.amazon.com.br/dp/B08WH6SR2M?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/31D1KtAsvfL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "BenQ TK700",
-      "artigo": "projetor/melhor-projetor-4k",
-      "link": "https://www.amazon.com.br/dp/B0DNV426RC?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/51578ongL1L._AC_SL500_.jpg"
-    },
-    {
-      "nome": "BenQ X3100i",
-      "artigo": "projetor/melhor-projetor-4k",
-      "link": "https://www.amazon.com.br/dp/B0CK3K8G8J?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/61vT20nsh8L._AC_SL500_.jpg"
-    },
-    {
       "nome": "BenQ X3000i",
       "artigo": "projetor/melhor-projetor-4k",
       "link": "",
       "foto": "",
       "semAmazon": "2026-12-28"
-    },
-    {
-      "nome": "BenQ TK700STi",
-      "artigo": "projetor/melhor-projetor-4k",
-      "link": "https://www.amazon.com.br/dp/B0DNV426RC?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/51578ongL1L._AC_SL500_.jpg"
-    },
-    {
-      "nome": "BenQ W2720i",
-      "artigo": "projetor/melhor-projetor-4k",
-      "link": "https://www.amazon.com.br/dp/B0DPJDK31N?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/71VeEJs7LLL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "BenQ V7050i",
-      "artigo": "projetor/melhor-projetor-4k",
-      "link": "https://www.amazon.com.br/dp/B091WRKPDH?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/511X0z4DLqL._AC_SL500_.jpg"
     },
     {
       "nome": "Epson Home Cinema LS11000",
@@ -343,35 +43,11 @@
       "semAmazon": "2026-12-28"
     },
     {
-      "nome": "Epson Lifestudio Pop Plus EF-62",
-      "artigo": "projetor/melhor-projetor-4k",
-      "link": "https://www.amazon.com.br/dp/B0GHGBHN8K?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/41YJyI8vPqL._AC_SL500_.jpg"
-    },
-    {
       "nome": "Epson Home Cinema 1080",
       "artigo": "projetor/melhor-projetor-para-ambientes-claros",
       "link": "",
       "foto": "",
       "semAmazon": "2026-12-28"
-    },
-    {
-      "nome": "Epson Home Cinema 880",
-      "artigo": "projetor/melhor-projetor-para-ambientes-claros",
-      "link": "https://www.amazon.com.br/dp/B09CLPGXB3?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/713T8WxZyjL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Epson Home Cinema 2250",
-      "artigo": "projetor/melhor-projetor-para-ambientes-claros",
-      "link": "https://www.amazon.com.br/dp/B01MR0EMOV?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/51QU7VZFHuL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Epson EpiqVision Ultra LS800",
-      "artigo": "projetor/melhor-projetor-para-ambientes-claros",
-      "link": "https://www.amazon.com.br/dp/B0BCXTVXMC?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/61uNHcKmnNL._AC_SL500_.jpg"
     },
     {
       "nome": "Epson EpiqVision Ultra LS300",
@@ -381,42 +57,6 @@
       "semAmazon": "2026-12-28"
     },
     {
-      "nome": "ViewSonic PA503S",
-      "artigo": "projetor/melhor-projetor-para-ambientes-claros",
-      "link": "https://www.amazon.com.br/dp/B071G5H5Q1?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/61vSl27yhBL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Epson EpiqVision Flex CO-W01",
-      "artigo": "projetor/melhor-projetor-para-ambientes-claros",
-      "link": "https://www.amazon.com.br/dp/B0FN67ZK97?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/21S9jBYR2cL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Hisense C2 Ultra",
-      "artigo": "projetor/melhor-projetor-para-ambientes-claros",
-      "link": "https://www.amazon.com.br/dp/B0DHHWGY8T?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/71-2K67eotL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Epson EF-21",
-      "artigo": "projetor/melhor-projetor-para-quarto",
-      "link": "https://www.amazon.com.br/dp/B0DGJY6G5C?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/617CVGMoUtL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Wanbo Mozart 1 Pro",
-      "artigo": "projetor/melhor-projetor-para-quarto",
-      "link": "https://www.amazon.com.br/dp/B0DCQ9PZ24?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/61v8kFWRe7L._AC_SL500_.jpg"
-    },
-    {
-      "nome": "XGIMI MoGo 3 Pro",
-      "artigo": "projetor/melhor-projetor-para-substituir-tv",
-      "link": "https://www.amazon.com.br/dp/B0FY6FTVC5?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/61UvHcudLgL._AC_SL500_.jpg"
-    },
-    {
       "nome": "BenQ GV31",
       "artigo": "projetor/melhor-projetor-para-substituir-tv",
       "link": "",
@@ -424,35 +64,11 @@
       "semAmazon": "2026-12-28"
     },
     {
-      "nome": "EPSON PowerLite W01",
-      "artigo": "projetor/melhor-projetor-para-substituir-tv",
-      "link": "https://www.amazon.com.br/dp/B0BDQ84L6Z?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/51TearngufL._AC_SL500_.jpg"
-    },
-    {
       "nome": "Wanbo Vali 1 Pro",
       "artigo": "projetor/melhor-projetor-para-assistir-futebol",
       "link": "",
       "foto": "",
       "semAmazon": "2026-12-28"
-    },
-    {
-      "nome": "Optoma UHD38x",
-      "artigo": "projetor/melhor-projetor-para-xbox",
-      "link": "https://www.amazon.com.br/dp/B0BGVGDB72?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/514Pl58Y9uL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Optoma UHD38x True",
-      "artigo": "projetor/melhor-projetor-para-ps5",
-      "link": "https://www.amazon.com.br/dp/B0BGVGDB72?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/514Pl58Y9uL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Xiaomi Smart Projector L1",
-      "artigo": "projetor/melhor-projetor-portatil",
-      "link": "https://www.amazon.com.br/dp/B0DQ8V34GS?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/51sF7a-bn5L._AC_SL500_.jpg"
     },
     {
       "nome": "Samsung The Freestyle",
@@ -469,29 +85,11 @@
       "semAmazon": "2026-12-28"
     },
     {
-      "nome": "Dangbei Freedo",
-      "artigo": "mini-projetor/mini-projetor-com-bateria",
-      "link": "https://www.amazon.com.br/dp/B0DM635S3N?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/617e4l0Mt+L._AC_SL500_.jpg"
-    },
-    {
       "nome": "LG CineBeam PF50KS",
       "artigo": "mini-projetor/mini-projetor-com-bateria",
       "link": "",
       "foto": "",
       "semAmazon": "2026-12-28"
-    },
-    {
-      "nome": "Anker Nebula Mars 3 Air",
-      "artigo": "mini-projetor/mini-projetor-com-bateria",
-      "link": "https://www.amazon.com.br/dp/B0CKHL1VMM?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/71GLQ-cuaNL._AC_SL500_.jpg"
-    },
-    {
-      "nome": "Anker Nebula Capsule 3",
-      "artigo": "mini-projetor/mini-projetor-com-bateria",
-      "link": "https://www.amazon.com.br/dp/B0BDCQP6ZZ?tag=pixelsetup-20",
-      "foto": "https://m.media-amazon.com/images/I/61JR1fxaLDL._AC_SL500_.jpg"
     }
   ]
 }
